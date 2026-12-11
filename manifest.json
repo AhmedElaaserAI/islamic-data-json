@@ -1,6 +1,6 @@
 {
   "name": "islamic-data-json",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": "https://github.com/AhmedElaaserAI/islamic-data-json",
   "docs_url": "https://AhmedElaaserAI.github.io/islamic-data-json/",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main",
@@ -8,8 +8,8 @@
   "llms_full_txt_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/llms-full.txt",
   "datasets": {
     "tafsir": {
-      "description": "6 Arabic Quran Tafsirs normalized into identical UTF-8 JSON schemas (full books + per-surah splits).",
-      "total_books": 6,
+      "description": "7 Arabic Quran Tafsirs normalized into identical UTF-8 JSON schemas (6 complete 6,236-ayah books + Sheikh Al-Shaarawy 61-surah Khawatir).",
+      "total_books": 7,
       "total_surahs_per_book": 114,
       "total_ayahs_per_book": 6236,
       "schema": "{ metadata: { id, name_ar, name_en, author_ar, author_en, level, total_surahs, total_ayahs }, ayahs: [{ id, surah, ayah, text }] }",
@@ -91,6 +91,19 @@
           "full_size_bytes": 18224967,
           "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_wasit.json",
           "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_wasit/{surah}.json"
+        },
+        {
+          "id": "ar_shaarawy",
+          "name_ar": "تفسير الشعراوي (خواطر الشعراوي)",
+          "name_en": "Tafsir Al-Shaarawy (Khawatir)",
+          "author_ar": "الشيخ محمد متولي الشعراوي",
+          "author_en": "Sheikh Muhammad Metwally Al-Shaarawy",
+          "level": "deep",
+          "total_surahs": 61,
+          "total_ayahs": 4610,
+          "full_size_bytes": 28867369,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_shaarawy.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_shaarawy/{surah}.json"
         }
       ]
     },
@@ -119,6 +132,17 @@
       "categories_index_size_bytes": 15743,
       "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json",
       "categories_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/categories.json"
+    },
+    "audio_tafsir": {
+      "description": "Sheikh Al-Shaarawy audio tafsir episodes catalog (archive.org) and AI-aligned ayah-level seek timestamps.",
+      "total_surahs_covered": 87,
+      "total_episodes": 1117,
+      "total_mapped_ayahs": 19,
+      "episodes_size_bytes": 345956,
+      "timestamps_size_bytes": 5390,
+      "episodes_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_episodes.json",
+      "timestamps_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json",
+      "generator_script": "scripts/build_shaarawy_timestamps.py"
     }
   }
 }

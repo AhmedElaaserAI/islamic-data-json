@@ -308,7 +308,7 @@
     <div class="nav-inner">
       <a class="brand" href="#">
         <span>islamic-data-json</span>
-        <span class="brand-badge">v1.0.0 &bull; UTF-8 CDN</span>
+        <span class="brand-badge">v1.1.0 &bull; UTF-8 CDN</span>
       </a>
       <div class="nav-actions">
         <a class="btn" href="https://github.com/AhmedElaaserAI/islamic-data-json" target="_blank" rel="noopener">GitHub Repo</a>
@@ -324,15 +324,15 @@
         <div>
           <div class="hero-ar arabic">موسوعة البيانات الإسلامية الموحدة للمطورين</div>
           <h1>All-in-One Islamic JSON &amp; CDN API</h1>
-          <p>Zero-key, high-speed jsDelivr CDN endpoints for 6 Arabic Quran Tafsirs, 56 verified Ayah-by-Ayah Audio Reciters, 604 Madinah Mushaf pages, and complete Hisn al-Muslim Adhkar.</p>
+          <p>Zero-key, high-speed jsDelivr CDN endpoints for 7 Arabic Quran Tafsirs (including Al-Shaarawy), 56 verified Ayah-by-Ayah Audio Reciters, Al-Shaarawy Audio Timestamps, 604 Madinah Mushaf pages, and complete Hisn al-Muslim Adhkar.</p>
           <div class="cdn-url-row">
             <code id="manifestUrl">https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/manifest.json</code>
             <button class="copy-btn" data-copy="https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/manifest.json">Copy</button>
           </div>
         </div>
         <div class="stats-grid">
-          <div class="stat-card"><div class="stat-num">6 Books</div><div class="stat-label">Arabic Quran Tafsirs (6,236 ayahs)</div></div>
-          <div class="stat-card"><div class="stat-num">56 Reciters</div><div class="stat-label">Verified Ayah-by-Ayah Audio</div></div>
+          <div class="stat-card"><div class="stat-num">7 Books</div><div class="stat-label">Arabic Quran Tafsirs (+ Al-Shaarawy)</div></div>
+          <div class="stat-card"><div class="stat-num">56+ Audio</div><div class="stat-label">Reciters + Al-Shaarawy Timestamps</div></div>
           <div class="stat-card"><div class="stat-num">604 Pages</div><div class="stat-label">Madinah Mushaf PNGs &amp; Map</div></div>
           <div class="stat-card"><div class="stat-num">132 Chapters</div><div class="stat-label">Hisn al-Muslim (267 Adhkar)</div></div>
         </div>
@@ -373,6 +373,13 @@
           <button class="copy-btn" data-copy="https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json">Copy</button>
         </div>
       </div>
+      <div class="cdn-card">
+        <h3>5. Al-Shaarawy Audio Timestamps &amp; Text Tafsir</h3>
+        <div class="cdn-url-row">
+          <code>https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json</code>
+          <button class="copy-btn" data-copy="https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json">Copy</button>
+        </div>
+      </div>
     </section>
 
     <h2 class="section-title">
@@ -386,6 +393,7 @@
         <button class="tab-btn" data-tab="audio">2. Ayah Audio Player</button>
         <button class="tab-btn" data-tab="mushaf">3. Madinah Mushaf (604)</button>
         <button class="tab-btn" data-tab="adhkar">4. Hisn al-Muslim</button>
+        <button class="tab-btn" data-tab="shaarawy">5. Al-Shaarawy Ayah Audio &amp; Tafsir</button>
       </div>
 
       <!-- Tab 1: Tafsir -->
@@ -398,6 +406,7 @@
             <option value="ar_jalalayn">تفسير الجلالين (ar_jalalayn)</option>
             <option value="ar_ibn_kathir">تفسير ابن كثير (ar_ibn_kathir)</option>
             <option value="ar_wasit">التفسير الوسيط (ar_wasit)</option>
+            <option value="ar_shaarawy">تفسير الشعراوي (ar_shaarawy)</option>
           </select>
           <label>Surah: <input id="tafsirSurah" type="number" min="1" max="114" value="1" style="width:82px" /></label>
           <button id="loadTafsirBtn" class="btn btn-primary" type="button">Fetch Surah</button>
@@ -442,6 +451,17 @@
           <select id="adhkarCategorySelect" style="max-width:420px"></select>
         </div>
         <div id="adhkarPreview" class="preview-box">Loading Hisn al-Muslim...</div>
+      </div>
+
+      <!-- Tab 5: Al-Shaarawy Audio & Text Tafsir -->
+      <div id="tab-shaarawy" class="tab-panel">
+        <div class="controls-row">
+          <select id="shaarawySelect" style="max-width:420px"></select>
+          <button id="shaarawySeekBtn" class="btn btn-primary" type="button">Seek &amp; Play Ayah</button>
+        </div>
+        <div id="shaarawyMeta" style="font-size:0.85rem;color:var(--muted);margin-bottom:0.65rem"></div>
+        <audio id="shaarawyPlayer" controls style="width:100%;margin-bottom:0.75rem"></audio>
+        <div id="shaarawyTextPreview" class="preview-box arabic">Select a mapped ayah to seek audio and view Tafsir Al-Shaarawy text.</div>
       </div>
     </section>
 
@@ -623,10 +643,63 @@
       `).join("");
     }
 
+    // 5. Al-Shaarawy Ayah Audio & Text Tafsir
+    let shaarawyEntries = [];
+    const shaarawyTextCache = {};
+    async function initShaarawy() {
+      try {
+        const ts = await fetchAsset("audio/tafsir/ar_shaarawy_timestamps.json");
+        shaarawyEntries = ts.ayahs || [];
+        const sel = document.getElementById("shaarawySelect");
+        if (!shaarawyEntries.length) {
+          sel.innerHTML = "<option>No timestamps mapped yet</option>";
+          return;
+        }
+        sel.innerHTML = shaarawyEntries.map((e, idx) =>
+          `<option value="${idx}">سورة ${e.surah} : آية ${e.ayah} — ${e.episode_title} (${e.start_sec}s, conf ${e.confidence})</option>`
+        ).join("");
+        sel.addEventListener("change", () => loadShaarawyEntry(Number(sel.value), false));
+        document.getElementById("shaarawySeekBtn").addEventListener("click", () => loadShaarawyEntry(Number(sel.value), true));
+        loadShaarawyEntry(0, false);
+      } catch (e) {
+        document.getElementById("shaarawyMeta").textContent = "Could not load Shaarawy timestamps: " + e.message;
+      }
+    }
+    async function loadShaarawyEntry(idx, autoPlay) {
+      const e = shaarawyEntries[idx];
+      if (!e) return;
+      document.getElementById("shaarawyMeta").textContent =
+        `Episode: ${e.episode_title} | Seek: ${e.start_sec}s - ${e.end_sec}s | Confidence: ${e.confidence}`;
+      const player = document.getElementById("shaarawyPlayer");
+      if (player.src !== e.mp3_url) {
+        player.src = e.mp3_url;
+        player.addEventListener("loadedmetadata", () => {
+          player.currentTime = e.start_sec;
+          if (autoPlay) player.play().catch(() => {});
+        }, { once: true });
+      } else {
+        player.currentTime = e.start_sec;
+        if (autoPlay) player.play().catch(() => {});
+      }
+      const box = document.getElementById("shaarawyTextPreview");
+      try {
+        if (!shaarawyTextCache[e.surah]) {
+          shaarawyTextCache[e.surah] = await fetchAsset(`tafsir/surah/ar_shaarawy/${e.surah}.json`);
+        }
+        const match = (shaarawyTextCache[e.surah].ayahs || []).find((a) => a.ayah === e.ayah);
+        box.innerHTML = match
+          ? `<div class="ayah-badge">تفسير الشعراوي — سورة ${e.surah} : آية ${e.ayah}</div><div>${match.text}</div>`
+          : `<div class="ayah-badge">سورة ${e.surah} : آية ${e.ayah}</div><div>النص غير متاح لهذه الآية في المصدر النصي؛ يتم تشغيل التفسير الصوتي من الحلقة.</div>`;
+      } catch (_) {
+        box.textContent = "النص غير متاح لهذه السورة في المصدر النصي؛ يتم تشغيل التفسير الصوتي من الحلقة.";
+      }
+    }
+
     loadTafsir();
     initAudio();
     initMushaf();
     initAdhkar();
+    initShaarawy();
   </script>
 </body>
 </html>

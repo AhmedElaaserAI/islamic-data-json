@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "id": "ar_shaarawy_timestamps",
+    "name_ar": "تفسير الشيخ الشعراوي صوتياً (مفهرس بالآية)",
+    "name_en": "Sheikh Al-Shaarawy Audio Tafsir (Ayah Timestamps)",
+    "coverage_note_ar": "عينة أولى محققة بالذكاء الاصطناعي (الفاتحة، الكوثر، الكافرون، الناس — 19 آية) مع إمكانية استكمال باقي السور عبر scripts/build_shaarawy_timestamps.py",
+    "total_mapped_ayahs": 19
+  },
+  "ayahs": [
+    {
+      "surah": 1,
+      "ayah": 1,
+      "episode_title": "001_Al-Fatihah_001",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0005.mp3",
+      "start_sec": 1147,
+      "end_sec": 1148,
+      "confidence": 0.75
+    },
+    {
+      "surah": 1,
+      "ayah": 2,
+      "episode_title": "001_Al-Fatihah_002",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0006.mp3",
+      "start_sec": 546,
+      "end_sec": 547,
+      "confidence": 1.0
+    },
+    {
+      "surah": 1,
+      "ayah": 3,
+      "episode_title": "001_Al-Fatihah_001",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0005.mp3",
+      "start_sec": 1147,
+      "end_sec": 1189,
+      "confidence": 0.75
+    },
+    {
+      "surah": 1,
+      "ayah": 4,
+      "episode_title": "001_Al-Fatihah_002",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0006.mp3",
+      "start_sec": 624,
+      "end_sec": 662,
+      "confidence": 1.0
+    },
+    {
+      "surah": 1,
+      "ayah": 5,
+      "episode_title": "001_Al-Fatihah_002",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0006.mp3",
+      "start_sec": 662,
+      "end_sec": 907,
+      "confidence": 0.857
+    },
+    {
+      "surah": 1,
+      "ayah": 6,
+      "episode_title": "001_Al-Fatihah_002",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0006.mp3",
+      "start_sec": 907,
+      "end_sec": 908,
+      "confidence": 1.0
+    },
+    {
+      "surah": 1,
+      "ayah": 7,
+      "episode_title": "001_Al-Fatihah_002",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/0006.mp3",
+      "start_sec": 906,
+      "end_sec": 1236,
+      "confidence": 0.667
+    },
+    {
+      "surah": 108,
+      "ayah": 1,
+      "episode_title": "108_Al-Kauthar(001_002)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1106.mp3",
+      "start_sec": 47,
+      "end_sec": 59,
+      "confidence": 0.667
+    },
+    {
+      "surah": 108,
+      "ayah": 2,
+      "episode_title": "108_Al-Kauthar(002_003)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1107.mp3",
+      "start_sec": 175,
+      "end_sec": 880,
+      "confidence": 0.857
+    },
+    {
+      "surah": 108,
+      "ayah": 3,
+      "episode_title": "108_Al-Kauthar(002_003)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1107.mp3",
+      "start_sec": 880,
+      "end_sec": 1928,
+      "confidence": 1.0
+    },
+    {
+      "surah": 109,
+      "ayah": 2,
+      "episode_title": "109_Al-Kafiren(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1109.mp3",
+      "start_sec": 27,
+      "end_sec": 34,
+      "confidence": 0.647
+    },
+    {
+      "surah": 109,
+      "ayah": 3,
+      "episode_title": "109_Al-Kafiren(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1109.mp3",
+      "start_sec": 34,
+      "end_sec": 35,
+      "confidence": 0.762
+    },
+    {
+      "surah": 109,
+      "ayah": 4,
+      "episode_title": "109_Al-Kafiren(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1109.mp3",
+      "start_sec": 34,
+      "end_sec": 35,
+      "confidence": 0.629
+    },
+    {
+      "surah": 109,
+      "ayah": 5,
+      "episode_title": "109_Al-Kafiren(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1109.mp3",
+      "start_sec": 34,
+      "end_sec": 225,
+      "confidence": 0.762
+    },
+    {
+      "surah": 114,
+      "ayah": 1,
+      "episode_title": "114_An-Nas(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1117.mp3",
+      "start_sec": 10,
+      "end_sec": 155,
+      "confidence": 0.6
+    },
+    {
+      "surah": 114,
+      "ayah": 2,
+      "episode_title": "114_An-Nas(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1117.mp3",
+      "start_sec": 155,
+      "end_sec": 156,
+      "confidence": 0.667
+    },
+    {
+      "surah": 114,
+      "ayah": 3,
+      "episode_title": "114_An-Nas(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1117.mp3",
+      "start_sec": 155,
+      "end_sec": 194,
+      "confidence": 0.667
+    },
+    {
+      "surah": 114,
+      "ayah": 4,
+      "episode_title": "114_An-Nas(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1117.mp3",
+      "start_sec": 194,
+      "end_sec": 195,
+      "confidence": 0.611
+    },
+    {
+      "surah": 114,
+      "ayah": 6,
+      "episode_title": "114_An-Nas(001_006)",
+      "mp3_url": "https://archive.org/download/Islamic_Tape-233_uP_bY_mUSLEm/1117.mp3",
+      "start_sec": 194,
+      "end_sec": 283,
+      "confidence": 0.6
+    }
+  ]
+}

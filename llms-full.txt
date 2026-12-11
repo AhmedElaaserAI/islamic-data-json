@@ -20,7 +20,8 @@ export type TafsirId =
   | "ar_saadi"
   | "ar_jalalayn"
   | "ar_ibn_kathir"
-  | "ar_wasit";
+  | "ar_wasit"
+  | "ar_shaarawy";
 
 export interface TafsirMetadata {
   id: TafsirId;
@@ -28,7 +29,7 @@ export interface TafsirMetadata {
   name_en: string;
   author_ar: string;
   author_en: string;
-  level: "concise" | "intermediate" | "comprehensive";
+  level: "concise" | "intermediate" | "comprehensive" | "deep";
   total_surahs: 114;
   total_ayahs: number;
   surah?: number;
@@ -133,11 +134,13 @@ export interface HisnAlMuslimDocument {
 ### 1. Tafsir Endpoints
 - Full Book: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/{tafsir_id}.json`
 - Per-Surah: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/{tafsir_id}/{surah_1_to_114}.json`
-- Valid `tafsir_id` values: `ar_mukhtasar`, `ar_muyassar`, `ar_saadi`, `ar_jalalayn`, `ar_ibn_kathir`, `ar_wasit`
+- Valid `tafsir_id` values: `ar_mukhtasar`, `ar_muyassar`, `ar_saadi`, `ar_jalalayn`, `ar_ibn_kathir`, `ar_wasit`, `ar_shaarawy` (61 surahs, 4,610 ayahs)
 
-### 2. Audio Recitations Endpoints (56 Verified Reciters)
+### 2. Audio Recitations & Audio Tafsir Endpoints
 - Master Catalog: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters.json`
 - Per-Reciter 6,236-Ayah Map: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters/{reciter_id}.json`
+- Al-Shaarawy Episodes Catalog: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_episodes.json`
+- Al-Shaarawy Ayah Timestamps (`start_sec` / `end_sec`): `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json`
 - Key `reciter_id` examples: `ar_alafasy`, `ar_abdulbasit_murattal`, `ar_abdulbasit_mujawwad`, `ar_abdulbasit_warsh`, `ar_minshawi_murattal`, `ar_minshawi_mujawwad`, `ar_minshawi_muallim`, `ar_husary_murattal`, `ar_husary_mujawwad`, `ar_husary_muallim`, `ar_maher_muaiqly`, `ar_sudais`, `ar_shuraym`, `ar_yasser_dosari`, `ar_nasser_qatami`, `ar_saad_ghamdi`, `ar_shatri`, `ar_ajmy`, `ar_hani_rifai`, `ar_muhammad_ayyub`, `ar_muhammad_jibreel`, `ar_ali_jaber`, `ar_hudhaify`, `ar_fares_abbad`, `ar_basfar`, `ar_juhany`, `ar_bukhatir`, `ar_ayman_sowaid`, `ar_dosary_warsh`, `ar_yassin_warsh`.
 
 ### 3. Madinah Mushaf Pages (604 Pages)

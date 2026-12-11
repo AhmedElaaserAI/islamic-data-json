@@ -39,11 +39,14 @@ A comprehensive, clean, normalized, **UTF-8 (no BOM)** open-source Islamic devel
 | `ar_jalalayn` | تفسير الجلالين | Tafsir al-Jalalayn | المحلي والسيوطي | [`.../surah/ar_jalalayn/{1..114}.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_jalalayn/1.json) | [`.../full/ar_jalalayn.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_jalalayn.json) |
 | `ar_ibn_kathir` | تفسير ابن كثير | Tafsir Ibn Kathir | الحافظ ابن كثير | [`.../surah/ar_ibn_kathir/{1..114}.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_ibn_kathir/1.json) | [`.../full/ar_ibn_kathir.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_ibn_kathir.json) |
 | `ar_wasit` | التفسير الوسيط | Al-Tafsir al-Wasit | الشيخ محمد سيد طنطاوي | [`.../surah/ar_wasit/{1..114}.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_wasit/1.json) | [`.../full/ar_wasit.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_wasit.json) |
+| `ar_shaarawy` | تفسير الشعراوي (خواطر الشعراوي) | Tafsir Al-Shaarawy (Khawatir) | الشيخ محمد متولي الشعراوي | [`.../surah/ar_shaarawy/{surah}.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_shaarawy/1.json) | [`.../full/ar_shaarawy.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_shaarawy.json) |
 
-### 2. Ayah-by-Ayah Quran Audio (`audio/`)
+### 2. Ayah-by-Ayah Quran Audio & Al-Shaarawy Audio Tafsir (`audio/`)
 - **Master Reciters Catalog:** `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters.json`
 - **Per-Reciter 6,236-Ayah Map:** `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters/{reciter_id}.json`
 - **Full Verified Directory (56 Reciters):** See [`audio/RECITERS.md`](audio/RECITERS.md) (includes Alafasy, Abdul Basit Murattal/Mujawwad/Warsh, Minshawi Murattal/Mujawwad/Muallim, Husary Murattal/Mujawwad/Muallim, Maher Al-Muaiqly, Sudais, Shuraym, Yasser Al-Dosari, Nasser Al-Qatami, Saad Al-Ghamdi, Shatri, Ajmy, Hani Ar-Rifai, Muhammad Ayyub, Muhammad Jibreel, Ali Jaber, Hudhaify, Fares Abbad, Basfar, Juhany, Bukhatir, Ayman Sowaid, and Warsh reciters).
+- **Al-Shaarawy Audio Episodes Catalog (`87` Surahs, `1,117` Episodes):** `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_episodes.json`
+- **Al-Shaarawy AI-Aligned Ayah Timestamps (`start_sec` / `end_sec`):** `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json` (reproducible & extendable via [`scripts/build_shaarawy_timestamps.py`](scripts/build_shaarawy_timestamps.py))
 
 ### 3. Madinah Mushaf (`mushaf/`)
 - **Page Image (`1`..`604`):** `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/madinah-pages/{1..604}.png`
@@ -147,8 +150,8 @@ adhkar = requests.get(f"{CDN}/adhkar/hisn-almuslim.json", timeout=15).json()
 
 مستودع مفتوح المصدر وموحّد بترميز (`UTF-8` بدون `BOM`) يجمع أهم البيانات الإسلامية للمطورين عبر شبكة (`jsDelivr CDN`) مجاناً وبدون مفاتيح (`API Keys`):
 
-1. **6 كتب تفسير عربية كاملة (`tafsir/`):** المختصر في التفسير، التفسير الميسر، تفسير السعدي، تفسير الجلالين، تفسير ابن كثير، والتفسير الوسيط لطنطاوي — متوفرة ككتب كاملة ومقسمة لكل سورة (`1..114`) بإجمالي `6,236` آية لكل كتاب.
-2. **تلاوات القرآن آية بآية لـ 56 قارئاً معتمداً (`audio/`):** بروايتي حفص وورش (مرتل، مجود، ومعلم) مع خريطة كاملة للـ `6,236` آية لكل قارئ وتم التحقق من عمل كل الروابط (`HTTP 200`).
+1. **7 كتب تفسير عربية (`tafsir/`):** المختصر في التفسير، التفسير الميسر، تفسير السعدي، تفسير الجلالين، تفسير ابن كثير، التفسير الوسيط لطنطاوي (`6,236` آية لكل كتاب)، بالإضافة إلى **تفسير الشعراوي (خواطر الشعراوي)** (`61` سورة و`4,610` آية) — متوفرة ككتب كاملة ومقسمة بالسور.
+2. **تلاوات القرآن آية بآية لـ 56 قارئاً + خواطر الشعراوي الصوتية (`audio/`):** تلاوات حفص وورش مع فهرس حلقات تفسير الشعراوي (`87` سورة و`1,117` حلقة من `archive.org`) وفهرس التوقيتات الزمنية بالآية (`start_sec` / `end_sec`) عبر (`faster-whisper` + `rapidfuzz`).
 3. **صفحات مصحف المدينة النبوية (`mushaf/`):** جميع الصفحات الـ `604` بصيغة (`PNG`) محسّنة مع ملف فهرسة (`pages-map.json`) يربط كل صفحة بالسورة والآية والجزء.
 4. **كتاب حصن المسلم كاملاً (`adhkar/`):** `132` باباً و`267` ذكراً بالتشكيل وعدد التكرار والمصدر.
 
