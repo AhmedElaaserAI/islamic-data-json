@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "id": "ar_mukhtasar",
+    "name_ar": "المختصر في التفسير",
+    "name_en": "Al-Mukhtasar fi Tafsir al-Quran",
+    "author_ar": "مركز تفسير للدراسات القرآنية",
+    "author_en": "Tafsir Center for Quranic Studies",
+    "level": "concise",
+    "total_surahs": 114,
+    "total_ayahs": 3,
+    "surah": 103
+  },
+  "ayahs": [
+    {
+      "id": 6177,
+      "surah": 103,
+      "ayah": 1,
+      "text": "أقسم سبحانه بوقت العصر."
+    },
+    {
+      "id": 6178,
+      "surah": 103,
+      "ayah": 2,
+      "text": "إن الإنسان لفي نقصان وهلاك."
+    },
+    {
+      "id": 6179,
+      "surah": 103,
+      "ayah": 3,
+      "text": "إلا الذين آمنوا بالله وبرسله، وعملوا الأعمال الصالحات، وأوصى بعضهم بعضًا بالحق، وبالصبر على الحق؛ فالمتصفون بهذه الصفات ناجون في حياتهم الدنيا والآخرة."
+    }
+  ]
+}

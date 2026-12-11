@@ -1,0 +1,176 @@
+# islamic-data-json — Complete AI & Developer Reference (`llms-full.txt`)
+
+Base CDN URL:
+`https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main`
+
+GitHub Repository:
+`https://github.com/AhmedElaaserAI/islamic-data-json`
+
+Live Explorer:
+`https://AhmedElaaserAI.github.io/islamic-data-json/`
+
+---
+
+## TypeScript Interfaces
+
+```ts
+export type TafsirId =
+  | "ar_mukhtasar"
+  | "ar_muyassar"
+  | "ar_saadi"
+  | "ar_jalalayn"
+  | "ar_ibn_kathir"
+  | "ar_wasit";
+
+export interface TafsirMetadata {
+  id: TafsirId;
+  name_ar: string;
+  name_en: string;
+  author_ar: string;
+  author_en: string;
+  level: "concise" | "intermediate" | "comprehensive";
+  total_surahs: 114;
+  total_ayahs: number;
+  surah?: number;
+}
+
+export interface TafsirAyah {
+  id: number; // 1..6236
+  surah: number; // 1..114
+  ayah: number; // 1..N
+  text: string;
+}
+
+export interface TafsirDocument {
+  metadata: TafsirMetadata;
+  ayahs: TafsirAyah[];
+}
+
+export interface ReciterInfo {
+  id: string;
+  name_ar: string;
+  name_en: string;
+  style: "Murattal" | "Mujawwad" | "Muallim";
+  riwayah: "Hafs" | "Warsh";
+  bitrate: string;
+  cdn_base_url: string;
+  url_pattern: string;
+  ayah_map_json_url: string;
+  total_surahs: 114;
+  total_ayahs: 6236;
+}
+
+export interface ReciterCatalog {
+  metadata: {
+    total_reciters: number;
+    source: string;
+    total_ayahs_per_reciter: 6236;
+  };
+  reciters: ReciterInfo[];
+}
+
+export interface ReciterAyahMap {
+  metadata: ReciterInfo;
+  ayahs: Array<{
+    id: number;
+    surah: number;
+    ayah: number;
+    audio_url: string;
+  }>;
+}
+
+export interface MushafPageEntry {
+  page: number; // 1..604
+  surah_start: number; // 1..114
+  surah_name_ar: string;
+  surah_name_en: string;
+  ayah_start: number;
+  juz: number; // 1..30
+  image_path: string;
+  cdn_url: string;
+}
+
+export interface MushafPagesMap {
+  metadata: {
+    id: "madinah_mushaf";
+    name_ar: string;
+    name_en: string;
+    total_pages: 604;
+    resolution: "1200x1941";
+    format: "png";
+    cdn_pattern: string;
+  };
+  pages: MushafPageEntry[];
+}
+
+export interface HisnAlMuslimDocument {
+  metadata: {
+    id: "hisn_almuslim";
+    name_ar: string;
+    name_en: string;
+    author_ar: string;
+    author_en: string;
+    total_categories: number;
+    total_items: number;
+  };
+  categories: Array<{
+    id: number;
+    title_ar: string;
+    items: Array<{
+      id: number;
+      text_ar: string;
+      count: number;
+      reference: string;
+    }>;
+  }>;
+}
+```
+
+---
+
+## CDN Endpoints Reference
+
+### 1. Tafsir Endpoints
+- Full Book: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/{tafsir_id}.json`
+- Per-Surah: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/{tafsir_id}/{surah_1_to_114}.json`
+- Valid `tafsir_id` values: `ar_mukhtasar`, `ar_muyassar`, `ar_saadi`, `ar_jalalayn`, `ar_ibn_kathir`, `ar_wasit`
+
+### 2. Audio Recitations Endpoints (56 Verified Reciters)
+- Master Catalog: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters.json`
+- Per-Reciter 6,236-Ayah Map: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters/{reciter_id}.json`
+- Key `reciter_id` examples: `ar_alafasy`, `ar_abdulbasit_murattal`, `ar_abdulbasit_mujawwad`, `ar_abdulbasit_warsh`, `ar_minshawi_murattal`, `ar_minshawi_mujawwad`, `ar_minshawi_muallim`, `ar_husary_murattal`, `ar_husary_mujawwad`, `ar_husary_muallim`, `ar_maher_muaiqly`, `ar_sudais`, `ar_shuraym`, `ar_yasser_dosari`, `ar_nasser_qatami`, `ar_saad_ghamdi`, `ar_shatri`, `ar_ajmy`, `ar_hani_rifai`, `ar_muhammad_ayyub`, `ar_muhammad_jibreel`, `ar_ali_jaber`, `ar_hudhaify`, `ar_fares_abbad`, `ar_basfar`, `ar_juhany`, `ar_bukhatir`, `ar_ayman_sowaid`, `ar_dosary_warsh`, `ar_yassin_warsh`.
+
+### 3. Madinah Mushaf Pages (604 Pages)
+- Page PNG (`1`..`604`): `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/madinah-pages/{page}.png`
+- Page Map JSON: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/pages-map.json`
+
+### 4. Hisn al-Muslim Adhkar
+- Complete Book JSON: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json`
+- Categories Index JSON: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/categories.json`
+
+---
+
+## Quick Usage Example (TypeScript)
+
+```ts
+const CDN = "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main";
+
+export async function getSurahTafsir(id: TafsirId, surah: number): Promise<TafsirDocument> {
+  const res = await fetch(`${CDN}/tafsir/surah/${id}/${surah}.json`);
+  return res.json();
+}
+
+export async function getReciterMap(reciterId: string): Promise<ReciterAyahMap> {
+  const res = await fetch(`${CDN}/audio/reciters/${reciterId}.json`);
+  return res.json();
+}
+
+export function getMushafPageUrl(page: number): string {
+  return `${CDN}/mushaf/madinah-pages/${page}.png`;
+}
+
+export async function getHisnAlMuslim(): Promise<HisnAlMuslimDocument> {
+  const res = await fetch(`${CDN}/adhkar/hisn-almuslim.json`);
+  return res.json();
+}
+```

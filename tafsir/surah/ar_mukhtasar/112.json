@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "id": "ar_mukhtasar",
+    "name_ar": "المختصر في التفسير",
+    "name_en": "Al-Mukhtasar fi Tafsir al-Quran",
+    "author_ar": "مركز تفسير للدراسات القرآنية",
+    "author_en": "Tafsir Center for Quranic Studies",
+    "level": "concise",
+    "total_surahs": 114,
+    "total_ayahs": 4,
+    "surah": 112
+  },
+  "ayahs": [
+    {
+      "id": 6222,
+      "surah": 112,
+      "ayah": 1,
+      "text": "قل - أيها الرسول -: هو الله المنفرد بالألوهية، لا إله غيره."
+    },
+    {
+      "id": 6223,
+      "surah": 112,
+      "ayah": 2,
+      "text": "هو السيّد الذي انتهى إليه السُّؤْدَد في صفات الكمال والجمال، الذي تصمد إليه الخلائق."
+    },
+    {
+      "id": 6224,
+      "surah": 112,
+      "ayah": 3,
+      "text": "الذي لم يلد أحدًا، ولم يلده أحد، فلا ولد له - سبحانه - ولا والد."
+    },
+    {
+      "id": 6225,
+      "surah": 112,
+      "ayah": 4,
+      "text": "ولم يكن له مماثل في خلقه."
+    }
+  ]
+}

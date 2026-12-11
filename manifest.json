@@ -1,0 +1,124 @@
+{
+  "name": "islamic-data-json",
+  "version": "1.0.0",
+  "repository": "https://github.com/AhmedElaaserAI/islamic-data-json",
+  "docs_url": "https://AhmedElaaserAI.github.io/islamic-data-json/",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main",
+  "llms_txt_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/llms.txt",
+  "llms_full_txt_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/llms-full.txt",
+  "datasets": {
+    "tafsir": {
+      "description": "6 Arabic Quran Tafsirs normalized into identical UTF-8 JSON schemas (full books + per-surah splits).",
+      "total_books": 6,
+      "total_surahs_per_book": 114,
+      "total_ayahs_per_book": 6236,
+      "schema": "{ metadata: { id, name_ar, name_en, author_ar, author_en, level, total_surahs, total_ayahs }, ayahs: [{ id, surah, ayah, text }] }",
+      "books": [
+        {
+          "id": "ar_mukhtasar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi Tafsir al-Quran",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "level": "concise",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 2169867,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_mukhtasar.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_mukhtasar/{surah}.json"
+        },
+        {
+          "id": "ar_muyassar",
+          "name_ar": "التفسير الميسر",
+          "name_en": "Al-Tafsir al-Muyassar",
+          "author_ar": "مجمع الملك فهد لطباعة المصحف الشريف",
+          "author_en": "King Fahd Glorious Quran Printing Complex",
+          "level": "concise",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 2760561,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_muyassar.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_muyassar/{surah}.json"
+        },
+        {
+          "id": "ar_saadi",
+          "name_ar": "تفسير السعدي - تيسير الكريم الرحمن",
+          "name_en": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+          "author_ar": "الشيخ عبد الرحمن بن ناصر السعدي",
+          "author_en": "Sheikh Abdur-Rahman al-Sa'di",
+          "level": "intermediate",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 6522306,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_saadi.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_saadi/{surah}.json"
+        },
+        {
+          "id": "ar_jalalayn",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "جلال الدين المحلي وجلال الدين السيوطي",
+          "author_en": "Al-Mahalli & Al-Suyuti",
+          "level": "concise",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 3060794,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_jalalayn.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_jalalayn/{surah}.json"
+        },
+        {
+          "id": "ar_ibn_kathir",
+          "name_ar": "تفسير ابن كثير",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "الحافظ عماد الدين إسماعيل بن كثير",
+          "author_en": "Imam Ibn Kathir",
+          "level": "comprehensive",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 20681549,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_ibn_kathir.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_ibn_kathir/{surah}.json"
+        },
+        {
+          "id": "ar_wasit",
+          "name_ar": "التفسير الوسيط",
+          "name_en": "Al-Tafsir al-Wasit",
+          "author_ar": "الشيخ محمد سيد طنطاوي",
+          "author_en": "Sheikh Muhammad Sayyid Tantawi",
+          "level": "comprehensive",
+          "total_surahs": 114,
+          "total_ayahs": 6236,
+          "full_size_bytes": 18224967,
+          "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/ar_wasit.json",
+          "surah_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/ar_wasit/{surah}.json"
+        }
+      ]
+    },
+    "audio": {
+      "description": "Ayah-by-ayah Quran audio recitations across verified Arabic reciters (Hafs & Warsh).",
+      "total_reciters": 56,
+      "total_ayahs_per_reciter": 6236,
+      "catalog_size_bytes": 32842,
+      "catalog_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters.json",
+      "reciter_map_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters/{reciter_id}.json",
+      "docs_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/RECITERS.md"
+    },
+    "mushaf": {
+      "description": "604 Madinah Mushaf page PNGs (1200x1941) with Surah/Ayah/Juz mapping.",
+      "total_pages": 604,
+      "total_images_size_bytes": 164974646,
+      "pages_map_size_bytes": 217476,
+      "pages_map_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/pages-map.json",
+      "page_image_cdn_pattern": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/madinah-pages/{1..604}.png"
+    },
+    "adhkar": {
+      "description": "Complete Hisn al-Muslim (Fortress of the Muslim) chapters, items, counts, and references.",
+      "total_categories": 132,
+      "total_items": 267,
+      "full_size_bytes": 155453,
+      "categories_index_size_bytes": 15743,
+      "full_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json",
+      "categories_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/categories.json"
+    }
+  }
+}

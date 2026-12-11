@@ -1,0 +1,37 @@
+# islamic-data-json
+
+> Unified, zero-auth, UTF-8 open-source Islamic developer dataset served over jsDelivr CDN (`https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/`). Covers 6 Arabic Quran Tafsirs (full + per-surah), 56 verified Ayah-by-Ayah Quran audio reciters, 604 Madinah Mushaf page images + page map, and complete Hisn al-Muslim Adhkar.
+
+## Master Index
+- [Root Manifest](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/manifest.json): Complete index of all datasets, file sizes, schemas, and CDN URLs.
+- [Interactive Explorer](https://AhmedElaaserAI.github.io/islamic-data-json/): Live preview UI for Tafsir, Audio, Mushaf pages, and Adhkar.
+- [Full LLM Reference](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/llms-full.txt): Complete TypeScript interfaces, all 6 Tafsir IDs, all 56 Reciter IDs, and integration snippets.
+
+## 1. Arabic Quran Tafsirs (`tafsir/`)
+6 verified books covering all 114 surahs and 6,236 ayahs:
+- `ar_mukhtasar` — المختصر في التفسير
+- `ar_muyassar` — التفسير الميسر
+- `ar_saadi` — تفسير السعدي (تيسير الكريم الرحمن)
+- `ar_jalalayn` — تفسير الجلالين
+- `ar_ibn_kathir` — تفسير ابن كثير
+- `ar_wasit` — التفسير الوسيط (طنطاوي)
+
+Endpoints:
+- Per-surah (lightweight, recommended for web/mobile): `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/surah/{tafsir_id}/{1..114}.json`
+- Full book (offline sync): `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/tafsir/full/{tafsir_id}.json`
+
+## 2. Ayah-by-Ayah Quran Audio (`audio/`)
+56 verified Arabic reciters (every endpoint verified HTTP 200 on Ayah 1 and Ayah 6,236):
+- Reciters Catalog: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters.json`
+- Per-Reciter 6,236-Ayah Map: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/reciters/{reciter_id}.json`
+- Reciters Documentation: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/RECITERS.md`
+
+## 3. Madinah Mushaf Pages (`mushaf/`)
+604 King Fahd Complex Madinah Mushaf pages (`1200x1941` PNG) + authoritative Surah/Ayah/Juz index:
+- Page Image: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/madinah-pages/{1..604}.png`
+- Page Metadata Map: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/mushaf/pages-map.json`
+
+## 4. Hisn al-Muslim Adhkar (`adhkar/`)
+132 chapters, 267 adhkar items with repetition counts and scholarly references:
+- Full Adhkar Dataset: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json`
+- Lightweight Categories Index: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/categories.json`

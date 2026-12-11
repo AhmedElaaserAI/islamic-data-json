@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "id": "ar_mukhtasar",
+    "name_ar": "المختصر في التفسير",
+    "name_en": "Al-Mukhtasar fi Tafsir al-Quran",
+    "author_ar": "مركز تفسير للدراسات القرآنية",
+    "author_en": "Tafsir Center for Quranic Studies",
+    "level": "concise",
+    "total_surahs": 114,
+    "total_ayahs": 5,
+    "surah": 113
+  },
+  "ayahs": [
+    {
+      "id": 6226,
+      "surah": 113,
+      "ayah": 1,
+      "text": "قل - أيها الرسول -: أعتصم بربّ الصبح، وأستجير به."
+    },
+    {
+      "id": 6227,
+      "surah": 113,
+      "ayah": 2,
+      "text": "من شرّ ما يؤذي من المخلوقات."
+    },
+    {
+      "id": 6228,
+      "surah": 113,
+      "ayah": 3,
+      "text": "وأعتصم بالله من الشرور التي تظهر في الليل من دواب ولصوص."
+    },
+    {
+      "id": 6229,
+      "surah": 113,
+      "ayah": 4,
+      "text": "وأعتصم به من شرّ السواحر اللائي يَنْفُثْن في العُقَد."
+    },
+    {
+      "id": 6230,
+      "surah": 113,
+      "ayah": 5,
+      "text": "وأعتصم به من شرّ حاسد إذا عمل بما يدفعه إليه الحسد."
+    }
+  ]
+}

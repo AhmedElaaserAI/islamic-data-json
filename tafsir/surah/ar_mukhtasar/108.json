@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "id": "ar_mukhtasar",
+    "name_ar": "المختصر في التفسير",
+    "name_en": "Al-Mukhtasar fi Tafsir al-Quran",
+    "author_ar": "مركز تفسير للدراسات القرآنية",
+    "author_en": "Tafsir Center for Quranic Studies",
+    "level": "concise",
+    "total_surahs": 114,
+    "total_ayahs": 3,
+    "surah": 108
+  },
+  "ayahs": [
+    {
+      "id": 6205,
+      "surah": 108,
+      "ayah": 1,
+      "text": "إنا آتيناك - أيها الرسول - الخير الكثير، ومنه نهر الكوثر في الجنة."
+    },
+    {
+      "id": 6206,
+      "surah": 108,
+      "ayah": 2,
+      "text": "فأدّ شكر الله على هذه النعمة، بأن تصلي له وحده وتذبح؛ خلافًا لما يفعله المشركون من التقرّب لأوثانهم بالذبح."
+    },
+    {
+      "id": 6207,
+      "surah": 108,
+      "ayah": 3,
+      "text": "إن مُبْغِضك هو المنقطع عن كل خير المَنْسِي الذي إن ذُكِر ذُكِر بسوء."
+    }
+  ]
+}
