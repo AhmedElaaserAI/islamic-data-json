@@ -1,0 +1,15 @@
+{
+  "version": "1.2.0",
+  "preachers": [
+    {
+      "id": "mustafa_hosny",
+      "name_ar": "مصطفى حسني",
+      "name_en": "Mustafa Hosny",
+      "file": "audio/preachers/mustafa_hosny.json",
+      "taammulat_file": "audio/tafsir/mustafa_hosny_taammulat.json",
+      "total_categories": 5,
+      "total_series": 17,
+      "total_episodes": 1479
+    }
+  ]
+}
