@@ -1,6 +1,6 @@
 {
   "name": "islamic-data-json",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repository": "https://github.com/AhmedElaaserAI/islamic-data-json",
   "docs_url": "https://AhmedElaaserAI.github.io/islamic-data-json/",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main",
@@ -144,5 +144,10 @@
       "timestamps_cdn_url": "https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/ar_shaarawy_timestamps.json",
       "generator_script": "scripts/build_shaarawy_timestamps.py"
     }
+  },
+  "endpoints": {
+    "preachers_index": "audio/preachers/index.json",
+    "mustafa_hosny_series": "audio/preachers/mustafa_hosny.json",
+    "mustafa_hosny_taammulat": "audio/tafsir/mustafa_hosny_taammulat.json"
   }
 }

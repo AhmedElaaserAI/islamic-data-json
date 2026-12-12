@@ -38,3 +38,9 @@ Endpoints:
 132 chapters, 267 adhkar items with repetition counts and scholarly references:
 - Full Adhkar Dataset: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/hisn-almuslim.json`
 - Lightweight Categories Index: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/adhkar/categories.json`
+
+
+## Preachers & Islamic Audio Series (Mustafa Hosny - v1.2.0)
+- **Preachers Index**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/index.json`
+- **Mustafa Hosny Categorized Series (1,479 episodes across 5 categories & 17 series)**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/mustafa_hosny.json`
+- **Mustafa Hosny Ayah-Mapped Quran Reflections (?????? ?? ???? ????)**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/mustafa_hosny_taammulat.json`

@@ -159,3 +159,9 @@ adhkar = requests.get(f"{CDN}/adhkar/hisn-almuslim.json", timeout=15).json()
 - **ملف الفهرس الشامل:** [`manifest.json`](https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/manifest.json)
 
 </div>
+
+
+## Preachers & Islamic Audio Series (Mustafa Hosny - v1.2.0)
+- **Preachers Index**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/index.json`
+- **Mustafa Hosny Categorized Series (1,479 episodes across 5 categories & 17 series)**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/mustafa_hosny.json`
+- **Mustafa Hosny Ayah-Mapped Quran Reflections (?????? ?? ???? ????)**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/mustafa_hosny_taammulat.json`
