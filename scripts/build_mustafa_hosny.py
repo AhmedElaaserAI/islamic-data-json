@@ -45,6 +45,42 @@ CATEGORIES_META = {
     "classic_series": ("سلاسل كلاسيكية", "Classic Series")
 }
 
+SERIES_DESCRIPTIONS_AR = {
+    "taammulat_fi_kitab_allah": "تدبر عميق لمعاني آيات القرآن الكريم وربط هداياتها بواقع الإنسان وتحديات حياته اليومية.\nتساعدك السلسلة على فهم مقاصد السور واستشعار رسائل الله المباشرة لقلبك.",
+    "al_hisn": "سلسلة إيمانية تتناول الأذكار والأدعية والعبادات التي تحفظ قلب المؤمن وتحصّنه من الفتن والهموم.\nتوضح كيف يبني المسلم درعاً روحياً يحميه في تقلبات الحياة ويقرّبه من معية الله.",
+    "kalam_rabbi": "وقفة قلبية وعقلية مع خطاب الله لعباده في القرآن الكريم وكيف نستقبل كلام ربنا بوعي وخشوع.\nترشدك إلى تحويل تلاوة القرآن إلى منهج حياة وسكينة داخلية مستمرة.",
+    "risalah_min_allah": "استكشاف للإشارات والرسائل الربانية التي يبعثها الله للعبد في مواقف حياته المختلفة.\nتمنحك بصيرة لفهم أقدار الله وحكمته في المنع والعطاء والابتلاء.",
+    "noor_seerah": "رحلة شيقة في السيرة النبوية العطرة تستلهم من مواقف النبي ﷺ نوراً يضيء دروب الحياة.\nتربط أحداث السيرة بتزكية النفس وبناء الشخصية المتوازنة في العصر الحديث.",
+    "aswiya": "دراسة في بناء الشخصية السوية نفسياً وإيمانياً من خلال هدي النبي ﷺ وسير الصحابة.\nتعالج أمراض القلوب والعلاقات وتضع خطوات عملية للاتزان النفسي والاجتماعي.",
+    "law_kana_baynana": "تخيل واقعي لكيف كان سيتعامل النبي ﷺ مع قضايانا المعاصرة وأخلاقنا في البيت والعمل والشارع.\nتدعو لإحياء السنة النبوية في المعاملات اليومية والأخلاق قبل المظاهر.",
+    "khadaook_faqaloo": "تصحيح للمفاهيم المغلوطة والشائعات الفكرية والدينية التي تلتبس على الناس في حياتهم.\nتقدم رؤية شرعية وعقلية متزنة تفكك الشبهات وتعيد البوصلة الصحيحة.",
+    "madrasat_al_hubb": "سلسلة تتناول معاني الحب الراقي في الإسلام: حب الله ورسوله وحب الخير للناس.\nترسم خارطة لبناء علاقات أسرية وإنسانية قائمة على المودة والرحمة والصدق.",
+    "al_tareeq_asma": "شرح مبسط وعميق لأسماء الله الحسنى وكيف ينعكس الإيمان بكل اسم على سلوك المسلم وطمأنينته.\nتأخذك في رحلة معرفية وروحية للتقرب إلى الله بأسمائه وصفاته.",
+    "al_tareeq_riyad": "مجالس علمية في شرح أحاديث كتاب رياض الصالحين بأسلوب عصري يجمع بين التأصيل والتطبيق.\nتساعدك على فهم السنة النبوية والعمل بآدابها في عباداتك ومعاملاتك.",
+    "al_tareeq_fiqh": "تبسيط لأحكام الفقه الإسلامي في العبادات والمعاملات اليومية بعيداً عن التعقيد.\nتمكّن المسلم من أداء عباداته على بصيرة وعلم صحيح ميسر.",
+    "al_tareeq_bayan": "مجالس تأسيسية في فهم البيان القرآني والعلوم الشرعية وبناء الوعي الديني الرشيد.\nتجمع بين صفاء المعلومة وعمق الأثر التربوي في نفس السامع.",
+    "rameem": "رسائل أمل وجبر خاطر لإحياء القلوب المنهكة وإعادة بناء النفس بعد الانكسارات والأزمات.\nتستلهم من قدرة الله على إحياء العظام وهي رميم طريقاً للتعافي وبداية حياة جديدة.",
+    "baseer": "تنمية البصيرة الإيمانية والوعي بالذات لفهم حقيقة الدنيا والتمييز بين الحق والباطل.\nتساعدك على رؤية ما وراء الأحداث واتخاذ قرارات حياتية أكثر حكمة واتزاناً.",
+    "nufoos": "غوص في أعماق النفس البشرية لفهم دوافعها ومخاوفها وكيفية تزكيتها والارتقاء بها.\nتقدم أدوات عملية للتخلص من التعلق والقلق والوصول إلى النفس المطمئنة.",
+    "fiker": "دعوة لإعمال العقل والتفكر في سنن الله في الكون والنفس والحياة بعيداً عن التقليد الأعمى.\nتربط بين الإيمان العميق والتفكير الواعي لحل مشكلات الواقع.",
+    "konoz": "استخراج للكنوز الإيمانية والأخلاقية المخفية في العبادات البسيطة والأعمال اليومية.\nتفتح عينيك على أبواب عظيمة للأجر والبركة قد يغفل عنها الكثيرون.",
+    "sehr_al_dunya": "كشف لحقيقة فتنة الدنيا وزينتها وكيف يعيش المؤمن فيها دون أن تسرق قلبه أو تُنسيه الآخرة.\nترسم توازناً عملياً بين السعي والنجاح في الدنيا والحفاظ على سلامة القلب.",
+    "fann_al_hayah": "مهارات وفنون التعامل الراقي مع النفس والناس وضغوط الحياة من منظور إيماني وتربوي.\nتمنحك قواعد عملية للسعادة الأسرية والنجاح المهني والسلام الداخلي.",
+    "al_kanz_al_mafqood": "بحث في القيم والأخلاق الغائبة التي تمثل سر السعادة والبركة في حياة الفرد والمجتمع.\nتعيد إحياء معاني الرضا واليقين والأمانة في تفاصيل الحياة.",
+    "hayah_bila_tawattur": "روشتة إيمانية ونفسية للتعامل مع القلق وضغوط الحياة المتسارعة واستعادة السكينة.\nتجمع بين التوكل الصحيح على الله والأخذ بأسباب الهدوء النفسي.",
+    "thaman_al_rihlah": "تأمل في رحلة الإنسان في الحياة والتحديات التي يواجهها للوصول إلى رضا الله والجنة.\nتشحذ الهمة للصبر على الطاعة وتجاوز العقبات بروح إيجابية.",
+    "tareeq_al_tawbah": "فتح لأبواب الرجاء والأمل لكل من أراد العودة إلى الله مهما كثرت ذنوبه.\nتوضح خطوات التوبة الصادقة وكيف يبدل الله السيئات حسنات.",
+    "ala_abwab_al_fitan": "تحصين عملي للمسلم في أزمنة الفتن وتقلب الموازين وكثرة الشبهات والشهوات.\nتضع علامات واضحة للثبات على الحق وحفظ الدين والقلب.",
+    "insan_jadeed": "خطوات عملية للتغيير الإيجابي والتخلص من العادات السلبية وبناء إنسان جديد يرضي الله.\nتركز على قوة الإرادة والاستعانة بالله في تجديد الحياة.",
+    "ahl_al_jannah": "وصف لأخلاق وصفات أهل الجنة في الدنيا وكيف نتحلى بأعمالهم في بيوتنا ومجتمعاتنا.\nتبعث الشوق للجنة وتحول العمل الصالح إلى متعة يومية.",
+    "eish_al_lahza": "تدريب عملي على استثمار الحاضر والعيش في معية الله دون الغرق في آلام الماضي أو مخاوف المستقبل.\nتساعدك على تذوق حلاوة العبادة والرضا في كل لحظة.",
+    "uhibbuka_rabbi": "مناجاة وتأمل في نعم الله التي تحيط بنا من كل جانب لتعميق محبة الله في القلب.\nتحول العلاقة مع الله من مجرد تكاليف إلى حب وشوق وإقبال.",
+    "madrasat_al_hayah": "دروس مستفادة من تجارب الحياة ومواقفها المختلفة لصقل الحكمة والنضج الإيماني.\nتعلمك كيف تحول كل موقف تمر به إلى درس يقربك من الله.",
+    "ommar_al_ard": "تأصيل لقيمة العمل والإتقان وإعمار الأرض كجزء أصيل من رسالة المسلم وعبادته.\nتربط بين الإيمان بالله والنهضة الحضارية والنفع العام للناس.",
+    "al_hubb_fi_zaman_al_jafaf": "علاج لجفاف المشاعر وقسوة القلوب في زمن الانشغال المادي والتباعد الأسري.\nتعيد الدفء والرحمة إلى العلاقات الإنسانية بهدي الإسلام.",
+    "general_reflections": "مجموعة مختارة من المحاضرات واللقاءات والخواطر الإيمانية والتربوية المتنوعة.\nتتناول موضوعات تزكية النفس، إصلاح القلوب، ومواقف الحياة اليومية بأسلوب مبسط."
+}
+
 SERIES_RULES = [
     ("taammulat_fi_kitab_allah", "تأملات في كتاب الله", "Reflections on the Book of Allah", "quran_reflections",
      ["تأملات في كتاب الله", "تأملات فى كتاب الله", "تأملات قرآنية", "تفسير الآية", "تفسير الاية", "تفسير الآيات", "تفسير الايات", "تفسير سورة"]),
@@ -156,30 +192,77 @@ def clean_filename_title(fname):
     base = re.sub(r"[_\-]+", " ", base)
     return re.sub(r"\s+", " ", base).strip()
 
-def is_generic_episode_title(candidate, series_title_ar):
+def extract_clean_arabic_topic(candidate, series_title_ar):
+    """Extracts a clean, purely Arabic topic title; returns None if text is English/Franco or generic noise."""
     if not candidate:
-        return True
-    cleaned = norm_ar(candidate)
-    for token in [
-        "مصطفي حسني", "mustafa hosny", "mustafahosny", "برنامج", "سلسله",
-        "السيره النبويه", "رمضان", "mp3", "m4a", "track", "audio", "file",
-        "الحلقه", "حلقه", "مجلس", "الجزء الاول", "الجزء الثاني"
-    ]:
-        cleaned = cleaned.replace(token, " ")
-    ns = norm_ar(re.sub(r"\([^)]*\)", "", series_title_ar))
-    if ns:
-        cleaned = cleaned.replace(ns, " ")
-    cleaned = re.sub(r"[\d\-–—_:|/\\()\[\].,]+", " ", cleaned)
-    return len(re.sub(r"\s+", " ", cleaned).strip()) < 2
+        return None
+    txt = unquote(str(candidate))
+    txt = re.sub(r"\.(mp3|m4a|wav|aac|ogg)$", "", txt, flags=re.I)
+    txt = txt.replace("_", " ")
 
-def resolve_best_episode_title(tag_title, base_name, subtitle, series_title_ar, ep_num):
-    if not is_generic_episode_title(tag_title, series_title_ar):
-        return tag_title.strip()
-    if not is_generic_episode_title(base_name, series_title_ar):
-        return base_name.strip()
-    if subtitle and len(subtitle.strip()) <= 110 and not is_generic_episode_title(subtitle, series_title_ar):
-        return subtitle.strip()
-    return f"الحلقة {ep_num} - {series_title_ar}"
+    # Remove Latin words/tags (English/Franco names, kbps, track codes)
+    txt = re.sub(r"[A-Za-z0-9\-]+@[A-Za-z0-9.\-]+", " ", txt)
+    txt = re.sub(r"\b[A-Za-z]+\d*\b", " ", txt)
+
+    # Remove common preacher/program boilerplate in Arabic
+    boilerplate_patterns = [
+        r"(?:للشيخ|للداعية|الداعية|الشيخ)?\s*مصطف[ىي]\s*حسن[ىي]",
+        r"(?:برنامج|سلسلة|سلسله|حلقات|محاضرات|دروس)\s+",
+        r"(?:حصريا|حصرياً|جودة عالية|نسخة كاملة|كاملة|بدون موسيقى|صوت فقط|مترجم)",
+    ]
+    for pat in boilerplate_patterns:
+        txt = re.sub(pat, " ", txt)
+
+    # Strip series title prefix/suffix if separated by delimiters
+    clean_series = re.sub(r"\([^)]*\)", "", series_title_ar).strip()
+    if clean_series and len(clean_series) >= 3:
+        escaped_s = re.escape(clean_series)
+        txt = re.sub(rf"^\s*{escaped_s}\s*[-–—:|/\\]+\s*", " ", txt)
+        txt = re.sub(rf"\s*[-–—:|/\\]+\s*{escaped_s}\s*$", " ", txt)
+        if norm_ar(txt) == norm_ar(clean_series):
+            return None
+
+    # Strip leading/trailing episode numbers & separators so we isolate the actual topic
+    txt = re.sub(r"^\s*[\(\[\-–—:|/\\]*\d{1,3}[\)\]\-–—:|/\\.]+\s*", " ", txt)
+    txt = re.sub(r"^\s*(?:الحلقة|الحلقه|حلقة|حلقه|مجلس|رقم)\s*\(?\d{1,3}\)?\s*[-–—:|/\\.]*\s*", " ", txt)
+    txt = re.sub(r"\s*[-–—:|/\\]+\s*(?:الحلقة|الحلقه|حلقة|حلقه|مجلس|رقم)\s*\(?\d{1,3}\)?\s*$", " ", txt)
+
+    # Clean brackets and stray punctuation
+    txt = re.sub(r"[\(\)\[\]\{\}]", " ", txt)
+    txt = re.sub(r"^[\s\-–—:|/\\.,،؛]+|[\s\-–—:|/\\.,،؛]+$", "", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+
+    # Verify meaningful Arabic content (at least 3 Arabic letters, no leftover generic-only phrases)
+    ar_letters = re.findall(r"[\u0621-\u064A]", txt)
+    if len(ar_letters) < 3:
+        return None
+
+    generic_only = {
+        "الجزء الاول", "الجزء الثاني", "الجزء الثالث", "مقدمه", "مقدمة",
+        "السيره النبويه", "رمضان", "محاضره", "محاضرة", "درس", "خطبه", "خطبة",
+        "مقطع", "فيديو", "صوت", "سلسله", "سلسلة", "برنامج"
+    }
+    if norm_ar(txt) in generic_only:
+        return None
+
+    return txt
+
+def resolve_best_episode_title(tag_title, base_name, subtitle, channel_title, series_id, series_title_ar, ep_num):
+    for cand in [tag_title, base_name, subtitle]:
+        topic = extract_clean_arabic_topic(cand, series_title_ar)
+        if topic:
+            if series_id == "general_reflections":
+                return topic
+            return f"الحلقة {ep_num}: {topic}"
+
+    # For uncategorized collections with an Arabic collection/album title
+    if series_id == "general_reflections":
+        col_topic = extract_clean_arabic_topic(channel_title, series_title_ar)
+        if col_topic:
+            return f"الحلقة {ep_num}: {col_topic}"
+        return f"محاضرة {ep_num} — خواطر إيمانية وتربوية"
+
+    return f"الحلقة {ep_num} — سلسلة {series_title_ar}"
 
 def match_series_from_text(text):
     nt = norm_ar(text)
@@ -255,7 +338,7 @@ def parse_rss_feed(feed_url, fallback_cname):
         if is_excluded(f"{ch_title} {ch_author}"):
             return []
         for item in root.findall(".//item"):
-            title = (item.findtext("title") or "").strip()
+            title = (item.findtext("itunes:title", default="", namespaces=ns) or item.findtext("title") or "").strip()
             if not title or is_excluded(title):
                 continue
             enc = item.find("enclosure")
@@ -272,7 +355,7 @@ def parse_rss_feed(feed_url, fallback_cname):
             episodes.append({
                 "raw_title": title,
                 "base_name": clean_filename_title(urlparse(audio_url).path),
-                "subtitle": subtitle[:140],
+                "subtitle": subtitle[:160],
                 "track_num": None,
                 "channel_title": ch_title,
                 "desc": desc[:300],
@@ -346,7 +429,6 @@ def fetch_all_archive_episodes():
                 ident = d.get("identifier")
                 if ident and ident not in docs_by_id:
                     docs_by_id[ident] = d
-    print(f"Archive.org unique verified candidate collections: {len(docs_by_id)}")
     episodes = []
     with ThreadPoolExecutor(max_workers=8) as ex:
         for eps in ex.map(fetch_archive_item_episodes, docs_by_id.values()):
@@ -355,6 +437,7 @@ def fetch_all_archive_episodes():
 
 def finalize_series_episodes(series_obj):
     eps = series_obj["episodes"]
+    series_id = series_obj["id"]
     series_title_ar = series_obj["title_ar"]
     for ep in eps:
         ep["_sort_num"] = (
@@ -368,22 +451,28 @@ def finalize_series_episodes(series_obj):
         ep_num = ep["_sort_num"] if ep["_sort_num"] != 999999 else idx
         ep["episode_number"] = ep_num
         ep["title_ar"] = resolve_best_episode_title(
-            ep.get("raw_title", ""), ep.get("base_name", ""), ep.get("subtitle", ""), series_title_ar, ep_num
+            ep.get("raw_title", ""),
+            ep.get("base_name", ""),
+            ep.get("subtitle", ""),
+            ep.get("channel_title", ""),
+            series_id,
+            series_title_ar,
+            ep_num
         )
     counts = Counter(norm_ar(ep["title_ar"]) for ep in eps)
     used_norm_titles = set()
     for idx, ep in enumerate(eps, start=1):
         nt = norm_ar(ep["title_ar"])
-        if counts[nt] > 1 or is_generic_episode_title(ep["title_ar"], series_title_ar):
+        if counts[nt] > 1:
             ep_num = ep["episode_number"]
-            bname = ep.get("base_name", "")
-            if bname and not is_generic_episode_title(bname, series_title_ar) and norm_ar(bname) not in used_norm_titles:
-                ep["title_ar"] = f"الحلقة {ep_num} - {bname}"
+            if series_id == "general_reflections":
+                ep["title_ar"] = f"{ep['title_ar']} (جزء {idx})"
             else:
-                ep["title_ar"] = f"الحلقة {ep_num} - {series_title_ar}"
-            if norm_ar(ep["title_ar"]) in used_norm_titles:
-                ep["title_ar"] = f"الحلقة {idx} - {series_title_ar} ({bname or idx})"
+                ep["title_ar"] = f"الحلقة {ep_num} — سلسلة {series_title_ar} ({idx})"
+        if norm_ar(ep["title_ar"]) in used_norm_titles:
+            ep["title_ar"] = f"{ep['title_ar']} ({idx})"
         used_norm_titles.add(norm_ar(ep["title_ar"]))
+
     series_obj["episodes"] = [{
         "episode_number": ep["episode_number"],
         "title_ar": ep["title_ar"],
@@ -392,55 +481,8 @@ def finalize_series_episodes(series_obj):
         "published_date": ep["published_date"]
     } for ep in eps]
 
-def update_repo_docs(total_cats, total_series, total_eps, total_taammulat):
-    if os.path.exists("manifest.json"):
-        with open("manifest.json", "r", encoding="utf-8") as f:
-            m = json.load(f)
-        m["version"] = "1.2.0"
-        m.setdefault("endpoints", {})
-        m["endpoints"]["preachers_index"] = "audio/preachers/index.json"
-        m["endpoints"]["mustafa_hosny_series"] = "audio/preachers/mustafa_hosny.json"
-        m["endpoints"]["mustafa_hosny_taammulat"] = "audio/tafsir/mustafa_hosny_taammulat.json"
-        with open("manifest.json", "w", encoding="utf-8") as f:
-            json.dump(m, f, ensure_ascii=False, indent=2)
-
-    section = (
-        f"\n\n## Preachers & Islamic Audio Series (Mustafa Hosny - v1.2.0)\n"
-        f"- **Preachers Index**: `https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/index.json`\n"
-        f"- **Mustafa Hosny Categorized Series ({total_eps} episodes across {total_cats} categories & {total_series} series)**: "
-        f"`https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/preachers/mustafa_hosny.json`\n"
-        f"- **Mustafa Hosny Ayah-Mapped Quran Reflections ({total_taammulat} entries)**: "
-        f"`https://cdn.jsdelivr.net/gh/AhmedElaaserAI/islamic-data-json@main/audio/tafsir/mustafa_hosny_taammulat.json`\n"
-    )
-    for fn in ["llms.txt", "README.md"]:
-        if os.path.exists(fn):
-            txt = open(fn, "r", encoding="utf-8").read()
-            txt = re.sub(r"\n*## Preachers & Islamic Audio Series[\s\S]*$", "", txt)
-            with open(fn, "w", encoding="utf-8") as f:
-                f.write(txt + section)
-
-    if os.path.exists("docs/index.html"):
-        html = open("docs/index.html", "r", encoding="utf-8").read()
-        html = re.sub(r"<section id=\"mustafa-hosny-api\"[\s\S]*?</section>\s*", "", html)
-        card = (
-            f'<section id="mustafa-hosny-api" style="max-width:900px;margin:2rem auto;padding:1.5rem;border:1px solid #d1d5db;border-radius:12px;font-family:system-ui,sans-serif;">\n'
-            f'  <h2>🎙️ Preachers &amp; Audio Series API (Mustafa Hosny — v1.2.0)</h2>\n'
-            f'  <p>Hierarchical catalog ({total_cats} Categories &rarr; {total_series} Series &rarr; {total_eps} Episodes) + {total_taammulat} Ayah-mapped Quran Reflections:</p>\n'
-            f'  <ul>\n'
-            f'    <li><code>audio/preachers/index.json</code></li>\n'
-            f'    <li><code>audio/preachers/mustafa_hosny.json</code></li>\n'
-            f'    <li><code>audio/tafsir/mustafa_hosny_taammulat.json</code></li>\n'
-            f'  </ul>\n'
-            f'</section>\n</body>'
-        )
-        if "</body>" in html:
-            html = html.replace("</body>", card)
-            with open("docs/index.html", "w", encoding="utf-8") as f:
-                f.write(html)
-
 def main():
     feeds = fetch_all_itunes_feeds()
-    print(f"Discovered {len(feeds)} official Mustafa Hosny podcast RSS feeds.")
     raw_eps = []
     with ThreadPoolExecutor(max_workers=8) as ex:
         for fut in as_completed([ex.submit(parse_rss_feed, url, cname) for url, cname in feeds.items()]):
@@ -458,7 +500,14 @@ def main():
             f"{ep.get('raw_title', '')} {ep.get('base_name', '')}", ep.get("channel_title", ""), ep.get("desc", "")
         )
         if sid not in series_map:
-            series_map[sid] = {"id": sid, "title_ar": tar, "title_en": ten, "category_id": cid, "episodes": []}
+            series_map[sid] = {
+                "id": sid,
+                "title_ar": tar,
+                "title_en": ten,
+                "description_ar": SERIES_DESCRIPTIONS_AR.get(sid, SERIES_DESCRIPTIONS_AR["general_reflections"]),
+                "category_id": cid,
+                "episodes": []
+            }
         series_map[sid]["episodes"].append(ep)
 
     taammulat_entries = []
@@ -488,8 +537,12 @@ def main():
         for s in series_map.values():
             if s["category_id"] == cid and s["episodes"]:
                 cat_series.append({
-                    "id": s["id"], "title_ar": s["title_ar"], "title_en": s["title_en"],
-                    "episode_count": len(s["episodes"]), "episodes": s["episodes"]
+                    "id": s["id"],
+                    "title_ar": s["title_ar"],
+                    "title_en": s["title_en"],
+                    "description_ar": s["description_ar"],
+                    "episode_count": len(s["episodes"]),
+                    "episodes": s["episodes"]
                 })
                 total_series += 1
                 total_episodes += len(s["episodes"])
@@ -519,7 +572,7 @@ def main():
         "entries": taammulat_entries
     }
     index_doc = {
-        "version": "1.2.0",
+        "version": "1.2.2",
         "preachers": [{
             "id": PREACHER_ID, "name_ar": PREACHER_NAME_AR, "name_en": PREACHER_NAME_EN,
             "file": "audio/preachers/mustafa_hosny.json",
@@ -537,8 +590,12 @@ def main():
     with open("audio/tafsir/mustafa_hosny_taammulat.json", "w", encoding="utf-8") as f:
         json.dump(taammulat_doc, f, ensure_ascii=False, indent=2)
 
-    update_repo_docs(len(categories_out), total_series, total_episodes, len(taammulat_entries))
     print(f"DONE -> Categories: {len(categories_out)}, Series: {total_series}, Episodes: {total_episodes}, Taammulat: {len(taammulat_entries)}")
+    for c in categories_out:
+        print(f"\n=== {c['title_ar']} ===")
+        for s in c["series"]:
+            sample = " | ".join(e["title_ar"] for e in s["episodes"][:2])
+            print(f"  * {s['title_ar']} ({s['episode_count']}): {sample}")
 
 if __name__ == "__main__":
     main()
