@@ -116,6 +116,7 @@ SERIES_DESCRIPTIONS_AR = {
 }
 
 SERIES_RULES = [
+    ("rameem", "رميم", "Rameem", "tazkiyah_behavior", ["رميم", "rameem"]),
     ("taammulat_fi_kitab_allah", "تأملات في كتاب الله", "Reflections on the Book of Allah", "quran_reflections",
      ["تأملات في كتاب الله", "تأملات فى كتاب الله", "تأملات قرآنية", "تفسير الآية", "تفسير الاية", "تفسير الآيات", "تفسير الايات", "تفسير سورة"]),
     ("al_hisn", "الحصن", "Al-Hisn", "quran_reflections", ["برنامج الحصن", "سلسلة الحصن", "الحصن -", "الحصن |", "الحصن"]),
@@ -138,7 +139,6 @@ SERIES_RULES = [
     ("al_tareeq_bayan", "الطريق - عنوان البيان", "Al-Tareeq: Unwan Al-Bayan", "scientific_building",
      ["عنوان البيان", "سلسلة الطريق", "مجلس الطريق", "الطريق -"]),
 
-    ("rameem", "رميم", "Rameem", "tazkiyah_behavior", ["رميم", "rameem"]),
     ("baseer", "بصير", "Baseer", "tazkiyah_behavior", ["بصير"]),
     ("nufoos", "نفوس", "Nufoos", "tazkiyah_behavior", ["نفوس"]),
     ("fiker", "فكر", "Fiker (Think)", "tazkiyah_behavior", ["برنامج فكر", "سلسلة فكر", "فكر -", "فكر |", "فكر مع مصطفى"]),
@@ -162,8 +162,7 @@ SERIES_RULES = [
 ]
 
 TARGET_SERIES_QUERIES = [
-    "Rameem", "رميم مصطفي حسني",
-    "رميم", "تأملات في كتاب الله", "كنوز", "عيش اللحظة", "سحر الدنيا",
+    "رميم", "Rameem", "تأملات في كتاب الله", "كنوز", "عيش اللحظة", "سحر الدنيا",
     "فن الحياة", "لو كان بيننا", "خدعوك فقالوا", "كلام ربي", "أحبك ربي",
     "الحصن", "بصير", "نفوس", "نور", "أسوياء", "الطريق", "على أبواب الفتن",
     "إنسان جديد", "أهل الجنة", "الكنز المفقود", "مدرسة الحب", "حياة بلا توتر"
@@ -184,7 +183,8 @@ def is_excluded(text):
 
 def is_mustafa_hosny(text):
     t = norm_ar(text)
-    return ("مصطفي حسني" in t) or ("mustafa hosny" in t) or ("mustafahosny" in t)
+    t_nospace = re.sub(r"\s+", "", t)
+    return ("مصطفي حسني" in t) or ("مصطفيحسني" in t_nospace) or ("mustafahosny" in t_nospace)
 
 def parse_duration(val):
     if not val:
@@ -228,18 +228,14 @@ def clean_filename_title(fname):
     return re.sub(r"\s+", " ", base).strip()
 
 def extract_clean_arabic_topic(candidate, series_title_ar):
-    """Extracts a clean, purely Arabic topic title; returns None if text is English/Franco or generic noise."""
     if not candidate:
         return None
     txt = unquote(str(candidate))
     txt = re.sub(r"\.(mp3|m4a|wav|aac|ogg)$", "", txt, flags=re.I)
     txt = txt.replace("_", " ")
-
-    # Remove Latin words/tags (English/Franco names, kbps, track codes)
     txt = re.sub(r"[A-Za-z0-9\-]+@[A-Za-z0-9.\-]+", " ", txt)
     txt = re.sub(r"\b[A-Za-z]+\d*\b", " ", txt)
 
-    # Remove common preacher/program boilerplate in Arabic
     boilerplate_patterns = [
         r"(?:للشيخ|للداعية|الداعية|الشيخ)?\s*مصطف[ىي]\s*حسن[ىي]",
         r"(?:برنامج|سلسلة|سلسله|حلقات|محاضرات|دروس)\s+",
@@ -248,7 +244,6 @@ def extract_clean_arabic_topic(candidate, series_title_ar):
     for pat in boilerplate_patterns:
         txt = re.sub(pat, " ", txt)
 
-    # Strip series title prefix/suffix if separated by delimiters
     clean_series = re.sub(r"\([^)]*\)", "", series_title_ar).strip()
     if clean_series and len(clean_series) >= 3:
         escaped_s = re.escape(clean_series)
@@ -257,17 +252,13 @@ def extract_clean_arabic_topic(candidate, series_title_ar):
         if norm_ar(txt) == norm_ar(clean_series):
             return None
 
-    # Strip leading/trailing episode numbers & separators so we isolate the actual topic
     txt = re.sub(r"^\s*[\(\[\-–—:|/\\]*\d{1,3}[\)\]\-–—:|/\\.]+\s*", " ", txt)
     txt = re.sub(r"^\s*(?:الحلقة|الحلقه|حلقة|حلقه|مجلس|رقم)\s*\(?\d{1,3}\)?\s*[-–—:|/\\.]*\s*", " ", txt)
     txt = re.sub(r"\s*[-–—:|/\\]+\s*(?:الحلقة|الحلقه|حلقة|حلقه|مجلس|رقم)\s*\(?\d{1,3}\)?\s*$", " ", txt)
-
-    # Clean brackets and stray punctuation
     txt = re.sub(r"[\(\)\[\]\{\}]", " ", txt)
     txt = re.sub(r"^[\s\-–—:|/\\.,،؛]+|[\s\-–—:|/\\.,،؛]+$", "", txt)
     txt = re.sub(r"\s+", " ", txt).strip()
 
-    # Verify meaningful Arabic content (at least 3 Arabic letters, no leftover generic-only phrases)
     ar_letters = re.findall(r"[\u0621-\u064A]", txt)
     if len(ar_letters) < 3:
         return None
@@ -290,7 +281,6 @@ def resolve_best_episode_title(tag_title, base_name, subtitle, channel_title, se
                 return topic
             return f"الحلقة {ep_num}: {topic}"
 
-    # For uncategorized collections with an Arabic collection/album title
     if series_id == "general_reflections":
         col_topic = extract_clean_arabic_topic(channel_title, series_title_ar)
         if col_topic:
@@ -312,7 +302,7 @@ def match_series_from_text(text):
     return None
 
 def classify_episode(title, channel_or_album="", desc=""):
-    for candidate in [title, channel_or_album, desc[:250]]:
+    for candidate in [title, channel_or_album, desc[:1500]]:
         res = match_series_from_text(candidate)
         if res:
             return res
@@ -343,7 +333,7 @@ def extract_surah_ayah(title, desc=""):
 def search_itunes_term(term):
     found = []
     try:
-        r = requests.get(f"https://itunes.apple.com/search?term={quote(term)}&entity=podcast&limit=20", timeout=15)
+        r = requests.get(f"https://itunes.apple.com/search?term={quote(term)}&entity=podcast&limit=25", timeout=15)
         for item in r.json().get("results", []):
             cname = f"{item.get('collectionName', '')} {item.get('artistName', '')}"
             if is_mustafa_hosny(cname) and not is_excluded(cname) and item.get("feedUrl"):
@@ -353,7 +343,9 @@ def search_itunes_term(term):
     return found
 
 def fetch_all_itunes_feeds():
-    terms = ["مصطفى حسني", "مصطفي حسني", "Mustafa Hosny", "رميم", "Rameem Mustafa Hosny", "برنامج رميم"] + [f"{s} مصطفى حسني" for s in TARGET_SERIES_QUERIES]
+    terms = ["مصطفى حسني", "مصطفي حسني", "Mustafa Hosny", "رميم مصطفى حسني", "Rameem Mustafa Hosny"] + [
+        f"{s} مصطفى حسني" for s in TARGET_SERIES_QUERIES
+    ]
     feeds = {}
     with ThreadPoolExecutor(max_workers=8) as ex:
         for fut in as_completed([ex.submit(search_itunes_term, t) for t in terms]):
@@ -393,7 +385,7 @@ def parse_rss_feed(feed_url, fallback_cname):
                 "subtitle": subtitle[:160],
                 "track_num": None,
                 "channel_title": ch_title,
-                "desc": desc[:300],
+                "desc": desc[:1500],
                 "audio_url": audio_url,
                 "duration_sec": dur_sec,
                 "published_date": pub_date
@@ -405,7 +397,7 @@ def parse_rss_feed(feed_url, fallback_cname):
 def search_archive_docs(query):
     try:
         r = requests.get("https://archive.org/advancedsearch.php", params={
-            "q": query, "fl[]": ["identifier", "title", "creator", "description"], "output": "json", "rows": 100
+            "q": query, "fl[]": ["identifier", "title", "creator", "description"], "output": "json", "rows": 120
         }, timeout=20)
         return r.json().get("response", {}).get("docs", [])
     except Exception:
@@ -444,7 +436,7 @@ def fetch_archive_item_episodes(doc):
                 "subtitle": "",
                 "track_num": parse_track_number(f.get("track")),
                 "channel_title": f"{item_title} {album} {ident} {m_meta.get('subject', '')}".strip(),
-                "desc": item_desc[:300],
+                "desc": f"{item_desc} {m_meta.get('description', '')}"[:1500],
                 "audio_url": f"https://archive.org/download/{ident}/{quote(fname)}",
                 "duration_sec": int(float(f.get("length", 0) or 0)),
                 "published_date": str(m_meta.get("date", ""))
@@ -455,10 +447,11 @@ def fetch_archive_item_episodes(doc):
 
 def fetch_all_archive_episodes():
     queries = [
-        '(title:("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny") OR creator:("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny")) AND mediatype:(audio)',
-        '("رميم" OR "Rameem") AND ("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny" OR "حسني" OR "hosny")'
+        '(title:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny") OR creator:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny")) AND mediatype:(audio OR movies)',
+        '(title:("رميم" OR "Rameem") OR identifier:(rameem)) AND mediatype:(audio OR movies)'
     ] + [
-        f'("{s}") AND ("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny") AND mediatype:(audio)' for s in TARGET_SERIES_QUERIES
+        f'("{s}") AND ("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny") AND mediatype:(audio OR movies)'
+        for s in TARGET_SERIES_QUERIES
     ]
     docs_by_id = {}
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -613,7 +606,7 @@ def main():
         "entries": taammulat_entries
     }
     index_doc = {
-        "version": "1.2.2",
+        "version": "1.2.6",
         "preachers": [{
             "id": PREACHER_ID, "name_ar": PREACHER_NAME_AR, "name_en": PREACHER_NAME_EN,
             "file": "audio/preachers/mustafa_hosny.json",
@@ -631,12 +624,9 @@ def main():
     with open("audio/tafsir/mustafa_hosny_taammulat.json", "w", encoding="utf-8") as f:
         json.dump(taammulat_doc, f, ensure_ascii=False, indent=2)
 
-    print(f"DONE -> Categories: {len(categories_out)}, Series: {total_series}, Episodes: {total_episodes}, Taammulat: {len(taammulat_entries)}")
-    for c in categories_out:
-        print(f"\n=== {c['title_ar']} ===")
-        for s in c["series"]:
-            sample = " | ".join(e["title_ar"] for e in s["episodes"][:2])
-            print(f"  * {s['title_ar']} ({s['episode_count']}): {sample}")
+    rameem = [s for c in categories_out for s in c["series"] if s["id"] == "rameem"]
+    print("RAMEEM:", f"{rameem[0]['title_ar']} -> {rameem[0]['episode_count']} حلقة" if rameem else "NOT FOUND")
+    print(f"TOTAL -> Categories: {len(categories_out)}, Series: {total_series}, Episodes: {total_episodes}")
 
 if __name__ == "__main__":
     main()

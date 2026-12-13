@@ -5,8 +5,8 @@
     "name_en": "Mustafa Hosny",
     "bio_ar": "داعية إسلامي مصري، يقدم برامج وسلاسل في تدبر القرآن الكريم والسيرة النبوية وتزكية النفس",
     "total_categories": 5,
-    "total_series": 19,
-    "total_episodes": 1444
+    "total_series": 21,
+    "total_episodes": 1498
   },
   "categories": [
     {
@@ -2934,6 +2934,387 @@
           ]
         },
         {
+          "id": "madrasat_al_hubb",
+          "title_ar": "مدرسة الحب (2011)",
+          "title_en": "School of Love (2011)",
+          "year": "2011",
+          "description_ar": "سلسلة تتناول معاني الحب الراقي في الإسلام: حب الله ورسوله وحب الخير للناس.\nترسم خارطة لبناء علاقات أسرية وإنسانية قائمة على المودة والرحمة والصدق.",
+          "episode_count": 53,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1 — سلسلة مدرسة الحب (1)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/7ala2et-as2ela-ah.mp3",
+              "duration_sec": 2624,
+              "published_date": ""
+            },
+            {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1 — سلسلة مدرسة الحب (2)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_01.mp3",
+              "duration_sec": 2655,
+              "published_date": ""
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة مدرسة الحب (3)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/19-laylat-elkadr-ah.mp3",
+              "duration_sec": 2311,
+              "published_date": ""
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة مدرسة الحب (4)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_02.mp3",
+              "duration_sec": 2636,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "الحلقة 3 — سلسلة مدرسة الحب (5)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/20-etkan-ah.mp3",
+              "duration_sec": 2550,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "الحلقة 3 — سلسلة مدرسة الحب (6)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_03.mp3",
+              "duration_sec": 2701,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "الحلقة 4 — سلسلة مدرسة الحب (7)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_04.mp3",
+              "duration_sec": 2684,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "الحلقة 4 — سلسلة مدرسة الحب (8)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/alrad_3la_alas2la_ah.mp3",
+              "duration_sec": 2306,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
+              "title_ar": "الحلقة 5 — سلسلة مدرسة الحب (9)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/Assi%20Al%20Hillani%20Bahebek%20We%20Bghar%20%20.mp3",
+              "duration_sec": 331,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
+              "title_ar": "الحلقة 5 — سلسلة مدرسة الحب (10)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_05.mp3",
+              "duration_sec": 2600,
+              "published_date": ""
+            },
+            {
+              "episode_number": 6,
+              "title_ar": "الحلقة 6 — سلسلة مدرسة الحب (11)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_06.mp3",
+              "duration_sec": 2682,
+              "published_date": ""
+            },
+            {
+              "episode_number": 6,
+              "title_ar": "الحلقة 6 — سلسلة مدرسة الحب (12)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/eftta7_madrst_al7ob_ah.mp3",
+              "duration_sec": 2684,
+              "published_date": ""
+            },
+            {
+              "episode_number": 7,
+              "title_ar": "الحلقة 7 — سلسلة مدرسة الحب (13)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_07.mp3",
+              "duration_sec": 2641,
+              "published_date": ""
+            },
+            {
+              "episode_number": 7,
+              "title_ar": "الحلقة 7 — سلسلة مدرسة الحب (14)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/elbedaya-ah.mp3",
+              "duration_sec": 2585,
+              "published_date": ""
+            },
+            {
+              "episode_number": 8,
+              "title_ar": "الحلقة 8 — سلسلة مدرسة الحب (15)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_08.mp3",
+              "duration_sec": 2667,
+              "published_date": ""
+            },
+            {
+              "episode_number": 8,
+              "title_ar": "الحلقة 8 — سلسلة مدرسة الحب (16)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elfakeer-ah.mp3",
+              "duration_sec": 2652,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
+              "title_ar": "الحلقة 9 — سلسلة مدرسة الحب (17)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_09.mp3",
+              "duration_sec": 2567,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
+              "title_ar": "الحلقة 9 — سلسلة مدرسة الحب (18)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elmogahed-ah.mp3",
+              "duration_sec": 2637,
+              "published_date": ""
+            },
+            {
+              "episode_number": 10,
+              "title_ar": "الحلقة 10 — سلسلة مدرسة الحب (19)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_10.mp3",
+              "duration_sec": 2596,
+              "published_date": ""
+            },
+            {
+              "episode_number": 10,
+              "title_ar": "الحلقة 10 — سلسلة مدرسة الحب (20)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elnafe3-ah.mp3",
+              "duration_sec": 2669,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
+              "title_ar": "الحلقة 11 — سلسلة مدرسة الحب (21)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_11.mp3",
+              "duration_sec": 2792,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
+              "title_ar": "الحلقة 11 — سلسلة مدرسة الحب (22)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-eltamouh-ah.mp3",
+              "duration_sec": 2653,
+              "published_date": ""
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12 — سلسلة مدرسة الحب (23)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_12.mp3",
+              "duration_sec": 2618,
+              "published_date": ""
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12 — سلسلة مدرسة الحب (24)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_al3adel_ah.mp3",
+              "duration_sec": 2610,
+              "published_date": ""
+            },
+            {
+              "episode_number": 13,
+              "title_ar": "الحلقة 13 — سلسلة مدرسة الحب (25)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_13.mp3",
+              "duration_sec": 2664,
+              "published_date": ""
+            },
+            {
+              "episode_number": 13,
+              "title_ar": "الحلقة 13 — سلسلة مدرسة الحب (26)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alda3ya_ah.mp3",
+              "duration_sec": 2687,
+              "published_date": ""
+            },
+            {
+              "episode_number": 14,
+              "title_ar": "الحلقة 14 — سلسلة مدرسة الحب (27)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_14.mp3",
+              "duration_sec": 2688,
+              "published_date": ""
+            },
+            {
+              "episode_number": 14,
+              "title_ar": "الحلقة 14 — سلسلة مدرسة الحب (28)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alghany_ah.mp3",
+              "duration_sec": 2639,
+              "published_date": ""
+            },
+            {
+              "episode_number": 15,
+              "title_ar": "الحلقة 15 — سلسلة مدرسة الحب (29)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_15.mp3",
+              "duration_sec": 2706,
+              "published_date": ""
+            },
+            {
+              "episode_number": 15,
+              "title_ar": "الحلقة 15 — سلسلة مدرسة الحب (30)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almobtala_ah.mp3",
+              "duration_sec": 2649,
+              "published_date": ""
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16 — سلسلة مدرسة الحب (31)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_16.mp3",
+              "duration_sec": 2648,
+              "published_date": ""
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16 — سلسلة مدرسة الحب (32)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almota2kher_ah.mp3",
+              "duration_sec": 2692,
+              "published_date": ""
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17 — سلسلة مدرسة الحب (33)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_17.mp3",
+              "duration_sec": 2679,
+              "published_date": ""
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17 — سلسلة مدرسة الحب (34)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotawakel_ah.mp3",
+              "duration_sec": 2598,
+              "published_date": ""
+            },
+            {
+              "episode_number": 18,
+              "title_ar": "الحلقة 18 — سلسلة مدرسة الحب",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotfanya_ah.mp3",
+              "duration_sec": 2706,
+              "published_date": ""
+            },
+            {
+              "episode_number": 19,
+              "title_ar": "الحلقة 19 — سلسلة مدرسة الحب",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotwazn_ah.mp3",
+              "duration_sec": 2679,
+              "published_date": ""
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "الحلقة 20 — سلسلة مدرسة الحب (37)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_20.mp3",
+              "duration_sec": 2545,
+              "published_date": ""
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "الحلقة 20 — سلسلة مدرسة الحب (38)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alnafe3_ah.mp3",
+              "duration_sec": 2615,
+              "published_date": ""
+            },
+            {
+              "episode_number": 21,
+              "title_ar": "الحلقة 21 — سلسلة مدرسة الحب (39)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_21.mp3",
+              "duration_sec": 2650,
+              "published_date": ""
+            },
+            {
+              "episode_number": 21,
+              "title_ar": "الحلقة 21 — سلسلة مدرسة الحب (40)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alsa7eb_ah.mp3",
+              "duration_sec": 2626,
+              "published_date": ""
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "الحلقة 22 — سلسلة مدرسة الحب (41)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_22.mp3",
+              "duration_sec": 2632,
+              "published_date": ""
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "الحلقة 22 — سلسلة مدرسة الحب (42)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alzawja_ah.mp3",
+              "duration_sec": 2702,
+              "published_date": ""
+            },
+            {
+              "episode_number": 23,
+              "title_ar": "الحلقة 23 — سلسلة مدرسة الحب (43)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_23.mp3",
+              "duration_sec": 2657,
+              "published_date": ""
+            },
+            {
+              "episode_number": 23,
+              "title_ar": "الحلقة 23 — سلسلة مدرسة الحب (44)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alzwog_ah.mp3",
+              "duration_sec": 2694,
+              "published_date": ""
+            },
+            {
+              "episode_number": 24,
+              "title_ar": "الحلقة 24 — سلسلة مدرسة الحب (45)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_24.mp3",
+              "duration_sec": 2622,
+              "published_date": ""
+            },
+            {
+              "episode_number": 24,
+              "title_ar": "الحلقة 24 — سلسلة مدرسة الحب (46)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_elmotawade3_ah.mp3",
+              "duration_sec": 2659,
+              "published_date": ""
+            },
+            {
+              "episode_number": 25,
+              "title_ar": "الحلقة 25 — سلسلة مدرسة الحب (47)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_25.mp3",
+              "duration_sec": 2608,
+              "published_date": ""
+            },
+            {
+              "episode_number": 25,
+              "title_ar": "الحلقة 25 — سلسلة مدرسة الحب (48)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_elrafed_ah.mp3",
+              "duration_sec": 2714,
+              "published_date": ""
+            },
+            {
+              "episode_number": 26,
+              "title_ar": "الحلقة 26 — سلسلة مدرسة الحب (49)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_26.mp3",
+              "duration_sec": 2609,
+              "published_date": ""
+            },
+            {
+              "episode_number": 26,
+              "title_ar": "الحلقة 26 — سلسلة مدرسة الحب (50)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_talebel3elm_ah.mp3",
+              "duration_sec": 2685,
+              "published_date": ""
+            },
+            {
+              "episode_number": 27,
+              "title_ar": "الحلقة 27 — سلسلة مدرسة الحب (51)",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_27.mp3",
+              "duration_sec": 2592,
+              "published_date": ""
+            },
+            {
+              "episode_number": 27,
+              "title_ar": "الحلقة 27 — سلسلة مدرسة الحب (52)",
+              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/resalet-7ob-ah.mp3",
+              "duration_sec": 2621,
+              "published_date": ""
+            },
+            {
+              "episode_number": 28,
+              "title_ar": "الحلقة 28 — سلسلة مدرسة الحب",
+              "audio_url": "https://archive.org/download/Madrasat_Al7ob/Madrasat_Al7ob_28.mp3",
+              "duration_sec": 2562,
+              "published_date": ""
+            }
+          ]
+        },
+        {
           "id": "noor_seerah",
           "title_ar": "نور (السيرة النبوية) (2022)",
           "title_en": "Noor (Prophetic Biography) (2022)",
@@ -3220,205 +3601,6 @@
               "audio_url": "https://anchor.fm/s/ef0fe82c/podcast/play/92283002/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-27%2F788ae481-dc75-7d6c-2448-bbca82fbda2a.mp3",
               "duration_sec": 2982,
               "published_date": "Fri, 27 Sep 2024 16:30:00 GMT"
-            }
-          ]
-        },
-        {
-          "id": "madrasat_al_hubb",
-          "title_ar": "مدرسة الحب (2011)",
-          "title_en": "School of Love (2011)",
-          "year": "2011",
-          "description_ar": "سلسلة تتناول معاني الحب الراقي في الإسلام: حب الله ورسوله وحب الخير للناس.\nترسم خارطة لبناء علاقات أسرية وإنسانية قائمة على المودة والرحمة والصدق.",
-          "episode_count": 27,
-          "episodes": [
-            {
-              "episode_number": 1,
-              "title_ar": "الحلقة 1 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/7ala2et-as2ela-ah.mp3",
-              "duration_sec": 2624,
-              "published_date": ""
-            },
-            {
-              "episode_number": 2,
-              "title_ar": "الحلقة 2 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/19-laylat-elkadr-ah.mp3",
-              "duration_sec": 2311,
-              "published_date": ""
-            },
-            {
-              "episode_number": 3,
-              "title_ar": "الحلقة 3 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/20-etkan-ah.mp3",
-              "duration_sec": 2550,
-              "published_date": ""
-            },
-            {
-              "episode_number": 4,
-              "title_ar": "الحلقة 4 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/alrad_3la_alas2la_ah.mp3",
-              "duration_sec": 2306,
-              "published_date": ""
-            },
-            {
-              "episode_number": 5,
-              "title_ar": "الحلقة 5 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/Assi%20Al%20Hillani%20Bahebek%20We%20Bghar%20%20.mp3",
-              "duration_sec": 331,
-              "published_date": ""
-            },
-            {
-              "episode_number": 6,
-              "title_ar": "الحلقة 6 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/eftta7_madrst_al7ob_ah.mp3",
-              "duration_sec": 2684,
-              "published_date": ""
-            },
-            {
-              "episode_number": 7,
-              "title_ar": "الحلقة 7 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/elbedaya-ah.mp3",
-              "duration_sec": 2585,
-              "published_date": ""
-            },
-            {
-              "episode_number": 8,
-              "title_ar": "الحلقة 8 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elfakeer-ah.mp3",
-              "duration_sec": 2652,
-              "published_date": ""
-            },
-            {
-              "episode_number": 9,
-              "title_ar": "الحلقة 9 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elmogahed-ah.mp3",
-              "duration_sec": 2637,
-              "published_date": ""
-            },
-            {
-              "episode_number": 10,
-              "title_ar": "الحلقة 10 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-elnafe3-ah.mp3",
-              "duration_sec": 2669,
-              "published_date": ""
-            },
-            {
-              "episode_number": 11,
-              "title_ar": "الحلقة 11 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl-eltamouh-ah.mp3",
-              "duration_sec": 2653,
-              "published_date": ""
-            },
-            {
-              "episode_number": 12,
-              "title_ar": "الحلقة 12 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_al3adel_ah.mp3",
-              "duration_sec": 2610,
-              "published_date": ""
-            },
-            {
-              "episode_number": 13,
-              "title_ar": "الحلقة 13 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alda3ya_ah.mp3",
-              "duration_sec": 2687,
-              "published_date": ""
-            },
-            {
-              "episode_number": 14,
-              "title_ar": "الحلقة 14 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alghany_ah.mp3",
-              "duration_sec": 2639,
-              "published_date": ""
-            },
-            {
-              "episode_number": 15,
-              "title_ar": "الحلقة 15 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almobtala_ah.mp3",
-              "duration_sec": 2649,
-              "published_date": ""
-            },
-            {
-              "episode_number": 16,
-              "title_ar": "الحلقة 16 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almota2kher_ah.mp3",
-              "duration_sec": 2692,
-              "published_date": ""
-            },
-            {
-              "episode_number": 17,
-              "title_ar": "الحلقة 17 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotawakel_ah.mp3",
-              "duration_sec": 2598,
-              "published_date": ""
-            },
-            {
-              "episode_number": 18,
-              "title_ar": "الحلقة 18 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotfanya_ah.mp3",
-              "duration_sec": 2706,
-              "published_date": ""
-            },
-            {
-              "episode_number": 19,
-              "title_ar": "الحلقة 19 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_almotwazn_ah.mp3",
-              "duration_sec": 2679,
-              "published_date": ""
-            },
-            {
-              "episode_number": 20,
-              "title_ar": "الحلقة 20 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alnafe3_ah.mp3",
-              "duration_sec": 2615,
-              "published_date": ""
-            },
-            {
-              "episode_number": 21,
-              "title_ar": "الحلقة 21 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alsa7eb_ah.mp3",
-              "duration_sec": 2626,
-              "published_date": ""
-            },
-            {
-              "episode_number": 22,
-              "title_ar": "الحلقة 22 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alzawja_ah.mp3",
-              "duration_sec": 2702,
-              "published_date": ""
-            },
-            {
-              "episode_number": 23,
-              "title_ar": "الحلقة 23 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_alzwog_ah.mp3",
-              "duration_sec": 2694,
-              "published_date": ""
-            },
-            {
-              "episode_number": 24,
-              "title_ar": "الحلقة 24 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_elmotawade3_ah.mp3",
-              "duration_sec": 2659,
-              "published_date": ""
-            },
-            {
-              "episode_number": 25,
-              "title_ar": "الحلقة 25 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_elrafed_ah.mp3",
-              "duration_sec": 2714,
-              "published_date": ""
-            },
-            {
-              "episode_number": 26,
-              "title_ar": "الحلقة 26 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/fasl_talebel3elm_ah.mp3",
-              "duration_sec": 2685,
-              "published_date": ""
-            },
-            {
-              "episode_number": 27,
-              "title_ar": "الحلقة 27 — سلسلة مدرسة الحب",
-              "audio_url": "https://archive.org/download/madrasatLhob/MAdrasat-Lhob/resalet-7ob-ah.mp3",
-              "duration_sec": 2621,
-              "published_date": ""
             }
           ]
         },
@@ -5453,7 +5635,7 @@
       "id": "tazkiyah_behavior",
       "title_ar": "تزكية وسلوك",
       "title_en": "Tazkiyah & Behavior",
-      "series_count": 7,
+      "series_count": 8,
       "series": [
         {
           "id": "fiker",
@@ -7571,25 +7753,18 @@
           "title_en": "Selected Lectures & Reflections",
           "year": null,
           "description_ar": "مجموعة مختارة من المحاضرات واللقاءات والخواطر الإيمانية والتربوية المتنوعة.\nتتناول موضوعات تزكية النفس، إصلاح القلوب، ومواقف الحياة اليومية بأسلوب مبسط.",
-          "episode_count": 194,
+          "episode_count": 155,
           "episodes": [
             {
               "episode_number": 1,
-              "title_ar": "01 مقدمة عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/01%20-%20%D9%85%D9%82%D8%AF%D9%85%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 379,
-              "published_date": ""
-            },
-            {
-              "episode_number": 1,
-              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 2)",
+              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 1)",
               "audio_url": "https://feeds.soundcloud.com/stream/2269182230-mustafahosny-khatera26-01.mp3",
               "duration_sec": 997,
               "published_date": "Thu, 19 Feb 2026 03:26:25 +0000"
             },
             {
               "episode_number": 1,
-              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 3)",
+              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 2)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115717213/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-19%2F5449ba97-4b3c-e74f-4565-e4a0741e20e5.mp3",
               "duration_sec": 997,
               "published_date": "Thu, 19 Feb 2026 03:00:14 GMT"
@@ -7603,31 +7778,45 @@
             },
             {
               "episode_number": 1,
+              "title_ar": "الحلقة 1: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_01.mp3",
+              "duration_sec": 2260,
+              "published_date": ""
+            },
+            {
+              "episode_number": 1,
               "title_ar": "الحماية الروحانية من الاكتئاب",
               "audio_url": "https://archive.org/download/20220330_1017/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%88%D8%AD%D8%A7%D9%86%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 419,
               "published_date": ""
             },
             {
-              "episode_number": 2,
-              "title_ar": "02 النجاة في العودة إلى الله عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/02%20-%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 295,
+              "episode_number": 1,
+              "title_ar": "ايادى من ذهب فنانة الهاند ميد زينب 22 يونيو 2021",
+              "audio_url": "https://archive.org/download/22-2021_202106/%D8%A7%D9%8A%D8%A7%D8%AF%D9%89%20%D9%85%D9%86%20%D8%B0%D9%87%D8%A8%20%D9%81%D9%86%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D9%87%D8%A7%D9%86%D8%AF%20%D9%85%D9%8A%D8%AF%20%28%20%D8%B2%D9%8A%D9%86%D8%A8%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%89%20%29%2022%20%D9%8A%D9%88%D9%86%D9%8A%D9%88%202021.mp3",
+              "duration_sec": 1197,
+              "published_date": ""
+            },
+            {
+              "episode_number": 1,
+              "title_ar": "حكاية ابن عروس",
+              "audio_url": "https://archive.org/download/2020120/%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%D8%A7%D8%A8%D9%86%20%D8%B9%D8%B1%D9%88%D8%B3.mp3",
+              "duration_sec": 7258,
+              "published_date": ""
+            },
+            {
+              "episode_number": 1,
+              "title_ar": "عيون الليل",
+              "audio_url": "https://archive.org/download/20200125_20200125_1707/%D8%B9%D9%8A%D9%88%D9%86%20%D8%A7%D9%84%D9%84%D9%8A%D9%84.mp3",
+              "duration_sec": 7416,
               "published_date": ""
             },
             {
               "episode_number": 2,
-              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 7)",
-              "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115767726/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F0fec94da-f47f-9049-ee2f-b50913c50df3.mp3",
-              "duration_sec": 1481,
-              "published_date": "Fri, 20 Feb 2026 03:00:00 GMT"
-            },
-            {
-              "episode_number": 2,
-              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 8)",
-              "audio_url": "https://feeds.soundcloud.com/stream/2269976729-mustafahosny-khatera26-02.mp3",
-              "duration_sec": 1481,
-              "published_date": "Fri, 20 Feb 2026 02:53:14 +0000"
+              "title_ar": "الحلقة 2: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_02.mp3",
+              "duration_sec": 2280,
+              "published_date": ""
             },
             {
               "episode_number": 2,
@@ -7635,13 +7824,6 @@
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/99378057/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-4%2Fa70f1fee-9eba-67ee-c19d-67f9c2c3767f.mp3",
               "duration_sec": 1769,
               "published_date": "Sun, 02 Mar 2025 02:00:00 GMT"
-            },
-            {
-              "episode_number": 3,
-              "title_ar": "03 عايز تكون من أولياء الله؟ عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/03%20-%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%83%D9%88%D9%86%20%D9%85%D9%86%20%D8%A3%D9%88%D9%84%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%D8%9F%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 243,
-              "published_date": ""
             },
             {
               "episode_number": 3,
@@ -7666,24 +7848,24 @@
             },
             {
               "episode_number": 3,
-              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 14)",
+              "title_ar": "الحلقة 3: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_03.mp3",
+              "duration_sec": 2315,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 15)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115833003/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-21%2Fa98c1a8c-6c17-544d-d75f-d54b1d3b7094.mp3",
               "duration_sec": 1157,
               "published_date": "Sat, 21 Feb 2026 03:00:01 GMT"
             },
             {
               "episode_number": 3,
-              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 15)",
+              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 16)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116415683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-5%2Fe769984e-b2dd-284f-7f39-8f3efe2426ee.mp3",
               "duration_sec": 1302,
               "published_date": "Thu, 05 Mar 2026 03:03:39 GMT"
-            },
-            {
-              "episode_number": 4,
-              "title_ar": "04 استيقاظ القلب عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/04%20-%20%D8%A7%D8%B3%D8%AA%D9%8A%D9%82%D8%A7%D8%B8%20%D8%A7%D9%84%D9%82%D9%84%D8%A8%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 256,
-              "published_date": ""
             },
             {
               "episode_number": 4,
@@ -7701,17 +7883,17 @@
             },
             {
               "episode_number": 4,
-              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 19)",
+              "title_ar": "الحلقة 4: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_04.mp3",
+              "duration_sec": 2390,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 20)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115851008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-22%2Fb839f08d-fbfe-8187-d85e-c1b4438d1d30.mp3",
               "duration_sec": 1327,
               "published_date": "Sun, 22 Feb 2026 02:34:51 GMT"
-            },
-            {
-              "episode_number": 5,
-              "title_ar": "05 استجب لنداء الله في العودة إليه عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/05%20-%20%D8%A7%D8%B3%D8%AA%D8%AC%D8%A8%20%D9%84%D9%86%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D8%A5%D9%84%D9%8A%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 251,
-              "published_date": ""
             },
             {
               "episode_number": 5,
@@ -7722,17 +7904,17 @@
             },
             {
               "episode_number": 5,
+              "title_ar": "الحلقة 5: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_05.mp3",
+              "duration_sec": 2560,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
               "title_ar": "El3abd Ta3m - هذا العبد ذاق طعم الإيمان",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/99485162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-6%2Fcdba6fb1-d51d-a7e7-4968-1eb6e1054586.mp3",
               "duration_sec": 1914,
               "published_date": "Wed, 05 Mar 2025 02:00:00 GMT"
-            },
-            {
-              "episode_number": 6,
-              "title_ar": "06 افتح قلبك للقرآن عائد الى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/06%20-%20%D8%A7%D9%81%D8%AA%D8%AD%20%D9%82%D9%84%D8%A8%D9%83%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 332,
-              "published_date": ""
             },
             {
               "episode_number": 6,
@@ -7749,18 +7931,18 @@
               "published_date": "Thu, 06 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 7,
-              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 26)",
-              "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117006579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-16%2F0164217c-b9f8-af74-744f-cc86f6073ded.mp3",
-              "duration_sec": 1066,
-              "published_date": "Mon, 16 Mar 2026 02:43:00 GMT"
+              "episode_number": 6,
+              "title_ar": "الحلقة 6: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_06.mp3",
+              "duration_sec": 2439,
+              "published_date": ""
             },
             {
               "episode_number": 7,
-              "title_ar": "07 توبة مالك بن دينار عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/07%20-%20%D8%AA%D9%88%D8%A8%D8%A9%20%D9%85%D8%A7%D9%84%D9%83%20%D8%A8%D9%86%20%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 252,
-              "published_date": ""
+              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 27)",
+              "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117006579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-16%2F0164217c-b9f8-af74-744f-cc86f6073ded.mp3",
+              "duration_sec": 1066,
+              "published_date": "Mon, 16 Mar 2026 02:43:00 GMT"
             },
             {
               "episode_number": 7,
@@ -7784,10 +7966,10 @@
               "published_date": "Fri, 07 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 8,
-              "title_ar": "08 قصة عكرمة بن أبي جهل عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/08%20-%20%D9%82%D8%B5%D8%A9%20%D8%B9%D9%83%D8%B1%D9%85%D8%A9%20%D8%A8%D9%86%20%D8%A3%D8%A8%D9%8A%20%D8%AC%D9%87%D9%84%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 284,
+              "episode_number": 7,
+              "title_ar": "الحلقة 7: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_07.mp3",
+              "duration_sec": 2417,
               "published_date": ""
             },
             {
@@ -7812,10 +7994,10 @@
               "published_date": "Sat, 08 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 9,
-              "title_ar": "09 القبر روضة من رياض الجنة عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/09%20-%20%D8%A7%D9%84%D9%82%D8%A8%D8%B1%20%D8%B1%D9%88%D8%B6%D8%A9%20%D9%85%D9%86%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 227,
+              "episode_number": 8,
+              "title_ar": "الحلقة 8: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_08.mp3",
+              "duration_sec": 2515,
               "published_date": ""
             },
             {
@@ -7827,17 +8009,17 @@
             },
             {
               "episode_number": 9,
+              "title_ar": "الحلقة 9: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_09.mp3",
+              "duration_sec": 2706,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
               "title_ar": "Mo3adlet totam2en - معادلة الرزق التي تطمئن القلب",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/99724473/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-12%2Fda7a094b-309d-8754-616d-77fae106508f.mp3",
               "duration_sec": 1747,
               "published_date": "Sun, 09 Mar 2025 02:00:00 GMT"
-            },
-            {
-              "episode_number": 10,
-              "title_ar": "10 قصة إسلام خالد بن الوليد عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/10%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 317,
-              "published_date": ""
             },
             {
               "episode_number": 10,
@@ -7854,10 +8036,10 @@
               "published_date": "Mon, 10 Mar 2025 02:29:00 GMT"
             },
             {
-              "episode_number": 11,
-              "title_ar": "11 قصة توبة هبار بن الأسود عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/11%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D9%87%D8%A8%D8%A7%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 271,
+              "episode_number": 10,
+              "title_ar": "الحلقة 10: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_10.mp3",
+              "duration_sec": 2557,
               "published_date": ""
             },
             {
@@ -7869,31 +8051,31 @@
             },
             {
               "episode_number": 11,
+              "title_ar": "الحلقة 11: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_11.mp3",
+              "duration_sec": 2389,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
               "title_ar": "O7for 2lbak - احفر الجملة دي في قلبك",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/99725065/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-12%2Faffdda85-a527-ffad-7a91-10ed127872e1.mp3",
               "duration_sec": 1647,
               "published_date": "Tue, 11 Mar 2025 02:28:00 GMT"
             },
             {
-              "episode_number": 11,
-              "title_ar": "الدرس 11 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2011%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 839,
-              "published_date": ""
-            },
-            {
               "episode_number": 12,
-              "title_ar": "12 قصة عبد الرحمن القس عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/12%20-%20%20%D9%82%D8%B5%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%B3%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 281,
-              "published_date": ""
-            },
-            {
-              "episode_number": 12,
-              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 46)",
+              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 45)",
               "audio_url": "https://feeds.soundcloud.com/stream/2275855781-mustafahosny-khatera26-12.mp3",
               "duration_sec": 1082,
               "published_date": "Mon, 02 Mar 2026 02:49:03 +0000"
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_12.mp3",
+              "duration_sec": 2660,
+              "published_date": ""
             },
             {
               "episode_number": 12,
@@ -7903,22 +8085,8 @@
               "published_date": "Wed, 12 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 12,
-              "title_ar": "الدرس 12 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2012%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 834,
-              "published_date": ""
-            },
-            {
               "episode_number": 13,
-              "title_ar": "13 ارجع إلى ربك عائد الى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/13%20-%20%D8%A7%D8%B1%D8%AC%D8%B9%20%D8%A5%D9%84%D9%89%20%D8%B1%D8%A8%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 273,
-              "published_date": ""
-            },
-            {
-              "episode_number": 13,
-              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 50)",
+              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 48)",
               "audio_url": "https://feeds.soundcloud.com/stream/2276550695-mustafahosny-khatera26-13.mp3",
               "duration_sec": 1166,
               "published_date": "Tue, 03 Mar 2026 02:50:16 +0000"
@@ -7932,9 +8100,9 @@
             },
             {
               "episode_number": 13,
-              "title_ar": "الدرس 13 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2013%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 754,
+              "title_ar": "الحلقة 13: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_13.mp3",
+              "duration_sec": 2557,
               "published_date": ""
             },
             {
@@ -7946,23 +8114,16 @@
             },
             {
               "episode_number": 14,
-              "title_ar": "14 من ترك شيئًا لله عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/14%20-%20%D9%85%D9%86%20%D8%AA%D8%B1%D9%83%20%D8%B4%D9%8A%D8%A6%D9%8B%D8%A7%20%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 247,
-              "published_date": ""
-            },
-            {
-              "episode_number": 14,
-              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 55)",
+              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 52)",
               "audio_url": "https://feeds.soundcloud.com/stream/2277147647-mustafahosny-khatera26-14.mp3",
               "duration_sec": 1233,
               "published_date": "Wed, 04 Mar 2026 03:34:29 +0000"
             },
             {
               "episode_number": 14,
-              "title_ar": "الدرس 14 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2014%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 949,
+              "title_ar": "الحلقة 14: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_14.mp3",
+              "duration_sec": 2320,
               "published_date": ""
             },
             {
@@ -7974,31 +8135,24 @@
             },
             {
               "episode_number": 15,
-              "title_ar": "15 الحكم على الغير عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/15%20-%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 240,
-              "published_date": ""
-            },
-            {
-              "episode_number": 15,
-              "title_ar": "الدرس 15 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2015%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 856,
+              "title_ar": "الحلقة 15: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_15.mp3",
+              "duration_sec": 2522,
               "published_date": ""
             },
             {
               "episode_number": 16,
-              "title_ar": "16 لا تجعل الدنيا تتملكك عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/16%20-%20%D9%84%D8%A7%20%D8%AA%D8%AC%D8%B9%D9%84%20%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7%20%D8%AA%D8%AA%D9%85%D9%84%D9%83%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 242,
-              "published_date": ""
-            },
-            {
-              "episode_number": 16,
-              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 61)",
+              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 56)",
               "audio_url": "https://feeds.soundcloud.com/stream/2278449767-mustafahosny-khatera26-16.mp3",
               "duration_sec": 1007,
               "published_date": "Fri, 06 Mar 2026 02:35:50 +0000"
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_16.mp3",
+              "duration_sec": 2289,
+              "published_date": ""
             },
             {
               "episode_number": 16,
@@ -8008,25 +8162,18 @@
               "published_date": "Sun, 16 Mar 2025 02:57:00 GMT"
             },
             {
-              "episode_number": 16,
-              "title_ar": "الدرس 16 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2016%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 911,
-              "published_date": ""
-            },
-            {
               "episode_number": 17,
-              "title_ar": "17 قصة بشر الحافي عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/17%20-%20%D9%82%D8%B5%D8%A9%20%D8%A8%D8%B4%D8%B1%20%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D9%8A%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 239,
-              "published_date": ""
-            },
-            {
-              "episode_number": 17,
-              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 65)",
+              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 59)",
               "audio_url": "https://feeds.soundcloud.com/stream/2279082077-mustafahosny-khatera26-17.mp3",
               "duration_sec": 1280,
               "published_date": "Sat, 07 Mar 2026 02:54:39 +0000"
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_17.mp3",
+              "duration_sec": 2381,
+              "published_date": ""
             },
             {
               "episode_number": 17,
@@ -8036,25 +8183,18 @@
               "published_date": "Mon, 17 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 17,
-              "title_ar": "الدرس 17 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2017-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 837,
-              "published_date": ""
-            },
-            {
               "episode_number": 18,
-              "title_ar": "18 قصة توبة أبو محجن الثقفي عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/18%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%A3%D8%A8%D9%88%20%D9%85%D8%AD%D8%AC%D9%86%20%D8%A7%D9%84%D8%AB%D9%82%D9%81%D9%8A%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 279,
-              "published_date": ""
-            },
-            {
-              "episode_number": 18,
-              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 69)",
+              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 62)",
               "audio_url": "https://feeds.soundcloud.com/stream/2279547332-mustafahosny-khatera26-18.mp3",
               "duration_sec": 1010,
               "published_date": "Sun, 08 Mar 2026 02:39:51 +0000"
+            },
+            {
+              "episode_number": 18,
+              "title_ar": "الحلقة 18: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_18.mp3",
+              "duration_sec": 2569,
+              "published_date": ""
             },
             {
               "episode_number": 18,
@@ -8064,25 +8204,18 @@
               "published_date": "Tue, 18 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 18,
-              "title_ar": "الدرس 18 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2018%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 757,
-              "published_date": ""
-            },
-            {
               "episode_number": 19,
-              "title_ar": "19 إن الله يقبل توبة عباده عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/19%20-%20%D8%A5%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20%D9%8A%D9%82%D8%A8%D9%84%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%B9%D8%A8%D8%A7%D8%AF%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 258,
-              "published_date": ""
-            },
-            {
-              "episode_number": 19,
-              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 73)",
+              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 65)",
               "audio_url": "https://feeds.soundcloud.com/stream/2280006572-mustafahosny-khatera26-19.mp3",
               "duration_sec": 1136,
               "published_date": "Mon, 09 Mar 2026 02:24:44 +0000"
+            },
+            {
+              "episode_number": 19,
+              "title_ar": "الحلقة 19: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_19.mp3",
+              "duration_sec": 2606,
+              "published_date": ""
             },
             {
               "episode_number": 19,
@@ -8092,22 +8225,8 @@
               "published_date": "Wed, 19 Mar 2025 02:22:00 GMT"
             },
             {
-              "episode_number": 19,
-              "title_ar": "الدرس 19 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2019%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 754,
-              "published_date": ""
-            },
-            {
               "episode_number": 20,
-              "title_ar": "20 قصة إسلام عمرو بن الجموح عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/20%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D9%88%D8%AD%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 247,
-              "published_date": ""
-            },
-            {
-              "episode_number": 20,
-              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 77)",
+              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 68)",
               "audio_url": "https://feeds.soundcloud.com/stream/2280745376-mustafahosny-khatera26-20.mp3",
               "duration_sec": 1162,
               "published_date": "Tue, 10 Mar 2026 03:01:58 +0000"
@@ -8121,9 +8240,9 @@
             },
             {
               "episode_number": 20,
-              "title_ar": "الدرس 20 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2020%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 838,
+              "title_ar": "الحلقة 20: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_20.mp3",
+              "duration_sec": 2487,
               "published_date": ""
             },
             {
@@ -8135,38 +8254,31 @@
             },
             {
               "episode_number": 21,
-              "title_ar": "21 قصة توبة دينار العيار عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/21%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 265,
-              "published_date": ""
-            },
-            {
-              "episode_number": 21,
-              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 82)",
+              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 72)",
               "audio_url": "https://feeds.soundcloud.com/stream/2281577990-mustafahosny-khatera26-21.mp3",
               "duration_sec": 1322,
               "published_date": "Wed, 11 Mar 2026 02:40:31 +0000"
             },
             {
               "episode_number": 21,
-              "title_ar": "الدرس 21 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2021%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 775,
+              "title_ar": "الحلقة 21: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_21.mp3",
+              "duration_sec": 2659,
               "published_date": ""
             },
             {
               "episode_number": 22,
-              "title_ar": "22 قصة إسلام أم سيدنا أبو هريرة عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/22%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%A3%D9%85%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%A3%D8%A8%D9%88%20%D9%87%D8%B1%D9%8A%D8%B1%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 209,
-              "published_date": ""
-            },
-            {
-              "episode_number": 22,
-              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 85)",
+              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 74)",
               "audio_url": "https://feeds.soundcloud.com/stream/2282288852-mustafahosny-khatera26-22.mp3",
               "duration_sec": 1109,
               "published_date": "Thu, 12 Mar 2026 12:05:19 +0000"
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "الحلقة 22: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_22.mp3",
+              "duration_sec": 2533,
+              "published_date": ""
             },
             {
               "episode_number": 22,
@@ -8176,25 +8288,11 @@
               "published_date": "Sat, 22 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 22,
-              "title_ar": "الدرس 22 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2022%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 785,
-              "published_date": ""
-            },
-            {
               "episode_number": 23,
-              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 88)",
+              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 77)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283120728-mustafahosny-khatera26-23.mp3",
               "duration_sec": 1157,
               "published_date": "Fri, 13 Mar 2026 14:48:11 +0000"
-            },
-            {
-              "episode_number": 23,
-              "title_ar": "23 بر الوالدين عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/23%20-%20%D8%A8%D8%B1%20%D8%A7%D9%84%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 295,
-              "published_date": ""
             },
             {
               "episode_number": 23,
@@ -8205,23 +8303,23 @@
             },
             {
               "episode_number": 23,
-              "title_ar": "الدرس 23 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2023%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 938,
+              "title_ar": "الحلقة 23: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_23.mp3",
+              "duration_sec": 2666,
               "published_date": ""
             },
             {
               "episode_number": 24,
-              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 92)",
+              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 80)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283715100-mustafahosny-khatera26-24.mp3",
               "duration_sec": 1318,
               "published_date": "Sat, 14 Mar 2026 14:50:11 +0000"
             },
             {
               "episode_number": 24,
-              "title_ar": "24 قصة توبة سيدنا عبد الله الذي أدمن شرب الخمر عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/24%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%AF%D9%85%D9%86%20%D8%B4%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 214,
+              "title_ar": "الحلقة 24: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_24.mp3",
+              "duration_sec": 2223,
               "published_date": ""
             },
             {
@@ -8232,24 +8330,17 @@
               "published_date": "Mon, 24 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 24,
-              "title_ar": "الدرس 24 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2024%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 800,
-              "published_date": ""
-            },
-            {
               "episode_number": 25,
-              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 96)",
+              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 83)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283987848-mustafahosny-khatera26-25.mp3",
               "duration_sec": 335,
               "published_date": "Sun, 15 Mar 2026 02:38:03 +0000"
             },
             {
               "episode_number": 25,
-              "title_ar": "25 إن الحسنات يذهبن السيئات عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/25%20-%20%D8%A5%D9%86%20%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D8%A7%D8%AA%20%D9%8A%D8%B0%D9%87%D8%A8%D9%86%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A6%D8%A7%D8%AA%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 246,
+              "title_ar": "الحلقة 25: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_25.mp3",
+              "duration_sec": 2508,
               "published_date": ""
             },
             {
@@ -8260,20 +8351,6 @@
               "published_date": "Tue, 25 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 25,
-              "title_ar": "الدرس 25 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2025%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 536,
-              "published_date": ""
-            },
-            {
-              "episode_number": 26,
-              "title_ar": "26 إن أكرمكم عند الله أتقاكم عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/26%20-%20%D8%A5%D9%86%20%D8%A3%D9%83%D8%B1%D9%85%D9%83%D9%85%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D8%AA%D9%82%D8%A7%D9%83%D9%85%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 224,
-              "published_date": ""
-            },
-            {
               "episode_number": 26,
               "title_ar": "sa7by - يا صاحبي في شدتي",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/101681433/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F547c0982-31ad-55b1-0328-eb6f4e185b40.mp3",
@@ -8282,59 +8359,45 @@
             },
             {
               "episode_number": 26,
-              "title_ar": "الدرس 26 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2026%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 563,
+              "title_ar": "الحلقة 26: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_26.mp3",
+              "duration_sec": 2465,
               "published_date": ""
             },
             {
               "episode_number": 27,
-              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 103)",
+              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 88)",
               "audio_url": "https://feeds.soundcloud.com/stream/2285429549-mustafahosny-khatera26-27.mp3",
               "duration_sec": 549,
               "published_date": "Tue, 17 Mar 2026 12:57:35 +0000"
             },
             {
               "episode_number": 27,
-              "title_ar": "27 لا تحكم على أحد بالهلاك عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/27%20-%20%D9%84%D8%A7%20%D8%AA%D8%AD%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A3%D8%AD%D8%AF%20%D8%A8%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 208,
-              "published_date": ""
-            },
-            {
-              "episode_number": 27,
-              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 105)",
+              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 89)",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/101688024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F4109c6f3-e07d-f8ce-b5cd-43f2f4886202.mp3",
               "duration_sec": 930,
               "published_date": "Thu, 27 Mar 2025 02:00:00 GMT"
             },
             {
               "episode_number": 27,
-              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 106)",
+              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 90)",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/101682659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F7778487a-5c66-a05a-176e-1a5b87193f7d.mp3",
               "duration_sec": 930,
               "published_date": "Thu, 27 Feb 2025 02:00:00 GMT"
             },
             {
               "episode_number": 27,
-              "title_ar": "الدرس 27 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2027%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 817,
+              "title_ar": "الحلقة 27: قصة حب 9issat 7ob",
+              "audio_url": "https://archive.org/download/9issat_7ob/9issat_7ob_27.mp3",
+              "duration_sec": 2631,
               "published_date": ""
             },
             {
               "episode_number": 28,
-              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 108)",
+              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 92)",
               "audio_url": "https://feeds.soundcloud.com/stream/2286416051-mustafahosny-khatera26-28.mp3",
               "duration_sec": 307,
               "published_date": "Thu, 19 Mar 2026 01:19:55 +0000"
-            },
-            {
-              "episode_number": 28,
-              "title_ar": "28 قصة إسلام قاتل سيدنا حمزة عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/28%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D9%82%D8%A7%D8%AA%D9%84%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%AD%D9%85%D8%B2%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 257,
-              "published_date": ""
             },
             {
               "episode_number": 28,
@@ -8344,25 +8407,11 @@
               "published_date": "Fri, 28 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 28,
-              "title_ar": "الدرس 28 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2028%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 893,
-              "published_date": ""
-            },
-            {
               "episode_number": 29,
-              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 112)",
+              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 94)",
               "audio_url": "https://feeds.soundcloud.com/stream/2286435755-mustafahosny-khatera26-29.mp3",
               "duration_sec": 890,
               "published_date": "Thu, 19 Mar 2026 02:29:21 +0000"
-            },
-            {
-              "episode_number": 29,
-              "title_ar": "29 اليأس من رحمة الله عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/29%20-%20%D8%A7%D9%84%D9%8A%D8%A3%D8%B3%20%D9%85%D9%86%20%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 224,
-              "published_date": ""
             },
             {
               "episode_number": 29,
@@ -8372,67 +8421,11 @@
               "published_date": "Sat, 29 Mar 2025 02:00:00 GMT"
             },
             {
-              "episode_number": 29,
-              "title_ar": "الدرس 29 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2029%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 583,
-              "published_date": ""
-            },
-            {
               "episode_number": 30,
-              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 116)",
+              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 96)",
               "audio_url": "https://feeds.soundcloud.com/stream/2287156112-mustafahosny-khatera26-30.mp3",
               "duration_sec": 1191,
               "published_date": "Fri, 20 Mar 2026 00:25:37 +0000"
-            },
-            {
-              "episode_number": 30,
-              "title_ar": "30 رحمة ربنا عائد إلى الله",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/30%20-%20%D8%B1%D8%AD%D9%85%D8%A9%20%D8%B1%D8%A8%D9%86%D8%A7%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
-              "duration_sec": 280,
-              "published_date": ""
-            },
-            {
-              "episode_number": 30,
-              "title_ar": "الدرس 30 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2030%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 749,
-              "published_date": ""
-            },
-            {
-              "episode_number": 31,
-              "title_ar": "الدرس 31 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2031%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 615,
-              "published_date": ""
-            },
-            {
-              "episode_number": 32,
-              "title_ar": "الدرس 32 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2032%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 710,
-              "published_date": ""
-            },
-            {
-              "episode_number": 33,
-              "title_ar": "الدرس 33 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2033%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 805,
-              "published_date": ""
-            },
-            {
-              "episode_number": 34,
-              "title_ar": "الدرس 34 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2034%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 530,
-              "published_date": ""
-            },
-            {
-              "episode_number": 35,
-              "title_ar": "الدرس 35 شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2035%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 926,
-              "published_date": ""
             },
             {
               "episode_number": 63,
@@ -8659,277 +8652,193 @@
               "published_date": "Thu, 29 Oct 2026 17:00:59 +0000"
             },
             {
-              "episode_number": 156,
-              "title_ar": "00 تتر “عائد إلى الله“ رمضان 2016",
-              "audio_url": "https://archive.org/download/Mostafa.hosny/00%20%D8%AA%D8%AA%D8%B1%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%E2%80%9C%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%E2%80%9C%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202016.mp3",
-              "duration_sec": 42,
-              "published_date": ""
-            },
-            {
-              "episode_number": 157,
-              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 157)",
+              "episode_number": 129,
+              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 129)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115895764/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-23%2F078494ef-8d97-bed7-a60f-1cc9b7aa4104.mp3",
               "duration_sec": 1330,
               "published_date": "Mon, 23 Feb 2026 02:32:34 GMT"
             },
             {
-              "episode_number": 158,
-              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 158)",
+              "episode_number": 130,
+              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 130)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116561230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2F0ca92295-64cd-77a0-2081-c6e0dbc24994.mp3",
               "duration_sec": 1010,
               "published_date": "Sun, 08 Mar 2026 02:37:37 GMT"
             },
             {
-              "episode_number": 159,
-              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 159)",
+              "episode_number": 131,
+              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 131)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117148032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2F13deca84-ef86-15e7-8cc1-7383ebb756e2.mp3",
               "duration_sec": 307,
               "published_date": "Wed, 18 Mar 2026 03:00:00 GMT"
             },
             {
-              "episode_number": 160,
-              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 160)",
+              "episode_number": 132,
+              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 132)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116202488/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2F19ce5506-bc45-1e5a-3c3c-83c62a2f5157.mp3",
               "duration_sec": 1085,
               "published_date": "Sun, 01 Mar 2026 02:42:24 GMT"
             },
             {
-              "episode_number": 161,
+              "episode_number": 133,
               "title_ar": "ما الذي يعين الإنسان على الصبر - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2193592651-mustafahosny-live127.mp3",
               "duration_sec": 1939,
               "published_date": "Sun, 19 Oct 2025 07:29:34 +0000"
             },
             {
-              "episode_number": 162,
+              "episode_number": 134,
               "title_ar": "كيف أتخلص من الغيبة؟ - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2199226931-mustafahosny-live128.mp3",
               "duration_sec": 1975,
               "published_date": "Sun, 26 Oct 2025 13:58:14 +0000"
             },
             {
-              "episode_number": 163,
+              "episode_number": 135,
               "title_ar": "معصيتي.. أضعها بين يدي أستاذي - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2204261035-mustafahosny-live129.mp3",
               "duration_sec": 1723,
               "published_date": "Sat, 01 Nov 2025 20:45:09 +0000"
             },
             {
-              "episode_number": 164,
-              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 164)",
+              "episode_number": 136,
+              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 136)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117059289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-17%2F27b51caf-f024-c00f-0d5f-e37f6c3c9452.mp3",
               "duration_sec": 549,
               "published_date": "Tue, 17 Mar 2026 03:00:01 GMT"
             },
             {
-              "episode_number": 165,
-              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 165)",
+              "episode_number": 137,
+              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 137)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116605030/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-9%2F31716c0a-0fc8-bf5c-3686-9abcea7d9bd0.mp3",
               "duration_sec": 1136,
               "published_date": "Mon, 09 Mar 2026 02:23:58 GMT"
             },
             {
-              "episode_number": 166,
-              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 166)",
+              "episode_number": 138,
+              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 138)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116806723/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-12%2F368b88da-73a3-179a-efb6-ab6cfcc39c3f.mp3",
               "duration_sec": 1109,
               "published_date": "Thu, 12 Mar 2026 12:07:03 GMT"
             },
             {
-              "episode_number": 167,
-              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 167)",
+              "episode_number": 139,
+              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 139)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116911758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-14%2F503eebad-6bce-9ba6-d6aa-e5d4ef8eae4c.mp3",
               "duration_sec": 1318,
               "published_date": "Sat, 14 Mar 2026 02:40:00 GMT"
             },
             {
-              "episode_number": 168,
-              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 168)",
+              "episode_number": 140,
+              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 140)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116523335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-7%2F54ee4eb5-c605-efde-1902-dc2d33513fd6.mp3",
               "duration_sec": 1280,
               "published_date": "Sat, 07 Mar 2026 02:53:49 GMT"
             },
             {
-              "episode_number": 169,
-              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 169)",
+              "episode_number": 141,
+              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 141)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116360870/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-4%2F57a47ad0-a469-e738-f71c-b91c7208a55b.mp3",
               "duration_sec": 1233,
               "published_date": "Wed, 04 Mar 2026 03:34:15 GMT"
             },
             {
-              "episode_number": 170,
-              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 170)",
+              "episode_number": 142,
+              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 142)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116667681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F57e9c1de-a60a-0670-ae3a-6f15f3507ed4.mp3",
               "duration_sec": 1162,
               "published_date": "Tue, 10 Mar 2026 03:01:27 GMT"
             },
             {
-              "episode_number": 171,
-              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 171)",
+              "episode_number": 143,
+              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 143)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116251220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2F61421a26-fa3d-0f42-bfaf-fe59b8f4128e.mp3",
               "duration_sec": 1081,
               "published_date": "Mon, 02 Mar 2026 03:47:54 GMT"
             },
             {
-              "episode_number": 172,
-              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 172)",
+              "episode_number": 144,
+              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 144)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115953093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-24%2F63f225ed-1bc3-8765-c552-ddc94a4325f4.mp3",
               "duration_sec": 1250,
               "published_date": "Tue, 24 Feb 2026 02:40:34 GMT"
             },
             {
-              "episode_number": 173,
-              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 173)",
+              "episode_number": 145,
+              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 145)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116117821/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-27%2F6d2cf054-7732-d4ad-7d4e-9eb2e3ee0b94.mp3",
               "duration_sec": 1305,
               "published_date": "Fri, 27 Feb 2026 03:00:00 GMT"
             },
             {
-              "episode_number": 174,
-              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 174)",
+              "episode_number": 146,
+              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 146)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116305608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-3%2F7129fb52-9ef5-ff51-fdf6-2dc1c44db1a6.mp3",
               "duration_sec": 1166,
               "published_date": "Tue, 03 Mar 2026 02:51:12 GMT"
             },
             {
-              "episode_number": 175,
+              "episode_number": 147,
               "title_ar": "تكبيرات العيد",
               "audio_url": "https://anchor.fm/s/f7809880/podcast/play/87900828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-11%2F85d50e55-9122-7d2c-7672-b286dce0562c.mp3",
               "duration_sec": 3364,
               "published_date": "Tue, 11 Jun 2024 19:24:44 GMT"
             },
             {
-              "episode_number": 176,
-              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 176)",
+              "episode_number": 148,
+              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 148)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116936020/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-15%2F97b1f7e3-de06-18d3-3e66-67777f5d7afb.mp3",
               "duration_sec": 335,
               "published_date": "Sun, 15 Mar 2026 02:38:53 GMT"
             },
             {
-              "episode_number": 177,
-              "title_ar": "محاضرة 177 — خواطر إيمانية وتربوية",
-              "audio_url": "https://archive.org/download/Quran-MustafaHosny.mp3/Quran-MustafaHosny.mp3",
-              "duration_sec": 166,
-              "published_date": ""
-            },
-            {
-              "episode_number": 178,
-              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 178)",
+              "episode_number": 149,
+              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 149)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117204813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2Fa6ccd222-02f3-8c73-03a7-69cd9d8e1052.mp3",
               "duration_sec": 1191,
               "published_date": "Fri, 20 Mar 2026 00:25:15 GMT"
             },
             {
-              "episode_number": 179,
-              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 179)",
+              "episode_number": 150,
+              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 150)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116469817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2Fbac06a02-ad5a-7e9a-2c4d-899ad60fb324.mp3",
               "duration_sec": 1007,
               "published_date": "Fri, 06 Mar 2026 02:31:14 GMT"
             },
             {
-              "episode_number": 180,
-              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 180)",
+              "episode_number": 151,
+              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 151)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116167533/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-28%2Fc202cd7b-0913-06e1-70b6-f6d041e6ec59.mp3",
               "duration_sec": 1342,
               "published_date": "Sat, 28 Feb 2026 02:59:48 GMT"
             },
             {
-              "episode_number": 181,
-              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 181)",
+              "episode_number": 152,
+              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 152)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117150178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2Fd799eaff-29f9-8b5e-9126-abf3b87741f6.mp3",
               "duration_sec": 890,
               "published_date": "Thu, 19 Mar 2026 02:29:41 GMT"
             },
             {
-              "episode_number": 182,
-              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 182)",
+              "episode_number": 153,
+              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 153)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116007683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2Fe9d0e260-fa45-dbd4-eed3-f528917c32ed.mp3",
               "duration_sec": 1313,
               "published_date": "Wed, 25 Feb 2026 02:51:20 GMT"
             },
             {
-              "episode_number": 183,
-              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 183)",
+              "episode_number": 154,
+              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 154)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116868654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2Feec75a1e-30e0-9730-5d90-4d800a855f82.mp3",
               "duration_sec": 1157,
               "published_date": "Fri, 13 Mar 2026 02:45:00 GMT"
             },
             {
-              "episode_number": 184,
-              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 184)",
+              "episode_number": 155,
+              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 155)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116729586/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-11%2Ff0a2ace8-f71c-d6c6-ec43-790175ef6ad2.mp3",
               "duration_sec": 1322,
               "published_date": "Wed, 11 Mar 2026 02:41:14 GMT"
-            },
-            {
-              "episode_number": 185,
-              "title_ar": "الدرس الأول شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 616,
-              "published_date": ""
-            },
-            {
-              "episode_number": 186,
-              "title_ar": "الدرس التاسع شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 1059,
-              "published_date": ""
-            },
-            {
-              "episode_number": 187,
-              "title_ar": "الدرس الثالث شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 866,
-              "published_date": ""
-            },
-            {
-              "episode_number": 188,
-              "title_ar": "الدرس الثامن شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 950,
-              "published_date": ""
-            },
-            {
-              "episode_number": 189,
-              "title_ar": "الدرس الثاني شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 845,
-              "published_date": ""
-            },
-            {
-              "episode_number": 190,
-              "title_ar": "الدرس الخامس شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 1055,
-              "published_date": ""
-            },
-            {
-              "episode_number": 191,
-              "title_ar": "الدرس الرابع شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 760,
-              "published_date": ""
-            },
-            {
-              "episode_number": 192,
-              "title_ar": "الدرس السابع شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 812,
-              "published_date": ""
-            },
-            {
-              "episode_number": 193,
-              "title_ar": "الدرس السادس شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 1142,
-              "published_date": ""
-            },
-            {
-              "episode_number": 194,
-              "title_ar": "الدرس العاشر شرح كتاب العقيدة الطحاوية",
-              "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 1010,
-              "published_date": ""
             }
           ]
         },
@@ -9933,6 +9842,212 @@
           ]
         },
         {
+          "id": "al_kanz_al_mafqood",
+          "title_ar": "الكنز المفقود (2021)",
+          "title_en": "The Lost Treasure (2021)",
+          "year": "2021",
+          "description_ar": "بحث في القيم والأخلاق الغائبة التي تمثل سر السعادة والبركة في حياة الفرد والمجتمع.\nتعيد إحياء معاني الرضا واليقين والأمانة في تفاصيل الحياة.",
+          "episode_count": 28,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_01.mp3",
+              "duration_sec": 1856,
+              "published_date": ""
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_02.mp3",
+              "duration_sec": 1876,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "الحلقة 3 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_03.mp3",
+              "duration_sec": 1942,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "الحلقة 4 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_04.mp3",
+              "duration_sec": 1942,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
+              "title_ar": "الحلقة 5 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_05.mp3",
+              "duration_sec": 1816,
+              "published_date": ""
+            },
+            {
+              "episode_number": 6,
+              "title_ar": "الحلقة 6 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_06.mp3",
+              "duration_sec": 1949,
+              "published_date": ""
+            },
+            {
+              "episode_number": 7,
+              "title_ar": "الحلقة 7 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_07.mp3",
+              "duration_sec": 1822,
+              "published_date": ""
+            },
+            {
+              "episode_number": 8,
+              "title_ar": "الحلقة 8 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_08.mp3",
+              "duration_sec": 1981,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
+              "title_ar": "الحلقة 9 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_09.mp3",
+              "duration_sec": 1967,
+              "published_date": ""
+            },
+            {
+              "episode_number": 10,
+              "title_ar": "الحلقة 10 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_10.mp3",
+              "duration_sec": 1605,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
+              "title_ar": "الحلقة 11 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_11.mp3",
+              "duration_sec": 1801,
+              "published_date": ""
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_12.mp3",
+              "duration_sec": 1974,
+              "published_date": ""
+            },
+            {
+              "episode_number": 13,
+              "title_ar": "الحلقة 13 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_13.mp3",
+              "duration_sec": 1956,
+              "published_date": ""
+            },
+            {
+              "episode_number": 14,
+              "title_ar": "الحلقة 14 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_14.mp3",
+              "duration_sec": 1648,
+              "published_date": ""
+            },
+            {
+              "episode_number": 15,
+              "title_ar": "الحلقة 15 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_15.mp3",
+              "duration_sec": 1747,
+              "published_date": ""
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_16.mp3",
+              "duration_sec": 1705,
+              "published_date": ""
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_17.mp3",
+              "duration_sec": 1881,
+              "published_date": ""
+            },
+            {
+              "episode_number": 18,
+              "title_ar": "الحلقة 18 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_18.mp3",
+              "duration_sec": 1822,
+              "published_date": ""
+            },
+            {
+              "episode_number": 19,
+              "title_ar": "الحلقة 19 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_19.mp3",
+              "duration_sec": 1982,
+              "published_date": ""
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "الحلقة 20 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_20.mp3",
+              "duration_sec": 2006,
+              "published_date": ""
+            },
+            {
+              "episode_number": 21,
+              "title_ar": "الحلقة 21 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_21.mp3",
+              "duration_sec": 2067,
+              "published_date": ""
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "الحلقة 22 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_22.mp3",
+              "duration_sec": 1715,
+              "published_date": ""
+            },
+            {
+              "episode_number": 23,
+              "title_ar": "الحلقة 23 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_23.mp3",
+              "duration_sec": 1813,
+              "published_date": ""
+            },
+            {
+              "episode_number": 24,
+              "title_ar": "الحلقة 24 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_24.mp3",
+              "duration_sec": 1762,
+              "published_date": ""
+            },
+            {
+              "episode_number": 25,
+              "title_ar": "الحلقة 25 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_25.mp3",
+              "duration_sec": 1817,
+              "published_date": ""
+            },
+            {
+              "episode_number": 26,
+              "title_ar": "الحلقة 26 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_26.mp3",
+              "duration_sec": 1754,
+              "published_date": ""
+            },
+            {
+              "episode_number": 27,
+              "title_ar": "الحلقة 27 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_27.mp3",
+              "duration_sec": 1791,
+              "published_date": ""
+            },
+            {
+              "episode_number": 28,
+              "title_ar": "الحلقة 28 — سلسلة الكنز المفقود",
+              "audio_url": "https://archive.org/download/Alkanz_Almaf9od/Alkanz_Almaf9od_28.mp3",
+              "duration_sec": 1820,
+              "published_date": ""
+            }
+          ]
+        },
+        {
           "id": "sehr_al_dunya",
           "title_ar": "سحر الدنيا (2012)",
           "title_en": "Magic of the World (2012)",
@@ -10137,7 +10252,7 @@
       "id": "classic_series",
       "title_ar": "سلاسل كلاسيكية",
       "title_en": "Classic Series",
-      "series_count": 1,
+      "series_count": 2,
       "series": [
         {
           "id": "uhibbuka_rabbi",
@@ -10145,139 +10260,272 @@
           "title_en": "I Love You My Lord (2007)",
           "year": "2007",
           "description_ar": "مناجاة وتأمل في نعم الله التي تحيط بنا من كل جانب لتعميق محبة الله في القلب.\nتحول العلاقة مع الله من مجرد تكاليف إلى حب وشوق وإقبال.",
-          "episode_count": 28,
+          "episode_count": 47,
           "episodes": [
             {
               "episode_number": 1,
-              "title_ar": "الحلقة 1 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 1 — سلسلة أحبك ربي (1)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep1.mp3",
               "duration_sec": 1214,
               "published_date": ""
             },
             {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1 — سلسلة أحبك ربي (2)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_01.mp3",
+              "duration_sec": 1228,
+              "published_date": ""
+            },
+            {
               "episode_number": 2,
-              "title_ar": "الحلقة 2 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 2 — سلسلة أحبك ربي (3)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep2.mp3",
               "duration_sec": 1353,
               "published_date": ""
             },
             {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة أحبك ربي (4)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_02.mp3",
+              "duration_sec": 1368,
+              "published_date": ""
+            },
+            {
               "episode_number": 3,
-              "title_ar": "الحلقة 3 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 3 — سلسلة أحبك ربي (5)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep3.mp3",
               "duration_sec": 1622,
               "published_date": ""
             },
             {
+              "episode_number": 3,
+              "title_ar": "الحلقة 3 — سلسلة أحبك ربي (6)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_03.mp3",
+              "duration_sec": 1648,
+              "published_date": ""
+            },
+            {
               "episode_number": 4,
-              "title_ar": "الحلقة 4 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 4 — سلسلة أحبك ربي (7)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep4.mp3",
               "duration_sec": 1621,
               "published_date": ""
             },
             {
+              "episode_number": 4,
+              "title_ar": "الحلقة 4 — سلسلة أحبك ربي (8)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_04.mp3",
+              "duration_sec": 1658,
+              "published_date": ""
+            },
+            {
               "episode_number": 5,
-              "title_ar": "الحلقة 5 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 5 — سلسلة أحبك ربي (9)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep5.mp3",
               "duration_sec": 1364,
               "published_date": ""
             },
             {
+              "episode_number": 5,
+              "title_ar": "الحلقة 5 — سلسلة أحبك ربي (10)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_05.mp3",
+              "duration_sec": 1382,
+              "published_date": ""
+            },
+            {
               "episode_number": 6,
-              "title_ar": "الحلقة 6 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 6 — سلسلة أحبك ربي (11)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep6.mp3",
               "duration_sec": 1383,
               "published_date": ""
             },
             {
+              "episode_number": 6,
+              "title_ar": "الحلقة 6 — سلسلة أحبك ربي (12)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_06.mp3",
+              "duration_sec": 1408,
+              "published_date": ""
+            },
+            {
               "episode_number": 7,
-              "title_ar": "الحلقة 7 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 7 — سلسلة أحبك ربي (13)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep7.mp3",
               "duration_sec": 1313,
               "published_date": ""
             },
             {
+              "episode_number": 7,
+              "title_ar": "الحلقة 7 — سلسلة أحبك ربي (14)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_07.mp3",
+              "duration_sec": 1329,
+              "published_date": ""
+            },
+            {
               "episode_number": 8,
-              "title_ar": "الحلقة 8 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 8 — سلسلة أحبك ربي (15)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep8.mp3",
               "duration_sec": 1529,
               "published_date": ""
             },
             {
+              "episode_number": 8,
+              "title_ar": "الحلقة 8 — سلسلة أحبك ربي (16)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_08.mp3",
+              "duration_sec": 1568,
+              "published_date": ""
+            },
+            {
               "episode_number": 9,
-              "title_ar": "الحلقة 9 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 9 — سلسلة أحبك ربي (17)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep9.mp3",
               "duration_sec": 1292,
               "published_date": ""
             },
             {
+              "episode_number": 9,
+              "title_ar": "الحلقة 9 — سلسلة أحبك ربي (18)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_09.mp3",
+              "duration_sec": 1272,
+              "published_date": ""
+            },
+            {
               "episode_number": 10,
-              "title_ar": "الحلقة 10 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 10 — سلسلة أحبك ربي (19)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep10.mp3",
               "duration_sec": 1833,
               "published_date": ""
             },
             {
+              "episode_number": 10,
+              "title_ar": "الحلقة 10 — سلسلة أحبك ربي (20)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_10.mp3",
+              "duration_sec": 1845,
+              "published_date": ""
+            },
+            {
               "episode_number": 11,
-              "title_ar": "الحلقة 11 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 11 — سلسلة أحبك ربي (21)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep11.mp3",
               "duration_sec": 1557,
               "published_date": ""
             },
             {
+              "episode_number": 11,
+              "title_ar": "الحلقة 11 — سلسلة أحبك ربي (22)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_11.mp3",
+              "duration_sec": 1569,
+              "published_date": ""
+            },
+            {
               "episode_number": 12,
-              "title_ar": "الحلقة 12 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 12 — سلسلة أحبك ربي (23)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep12.mp3",
               "duration_sec": 1787,
               "published_date": ""
             },
             {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12 — سلسلة أحبك ربي (24)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_12.mp3",
+              "duration_sec": 1812,
+              "published_date": ""
+            },
+            {
               "episode_number": 13,
-              "title_ar": "الحلقة 13 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 13 — سلسلة أحبك ربي (25)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep13.mp3",
               "duration_sec": 1662,
               "published_date": ""
             },
             {
+              "episode_number": 13,
+              "title_ar": "الحلقة 13 — سلسلة أحبك ربي (26)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_13.mp3",
+              "duration_sec": 1672,
+              "published_date": ""
+            },
+            {
               "episode_number": 14,
-              "title_ar": "الحلقة 14 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 14 — سلسلة أحبك ربي (27)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep14.mp3",
               "duration_sec": 1312,
               "published_date": ""
             },
             {
+              "episode_number": 14,
+              "title_ar": "الحلقة 14 — سلسلة أحبك ربي (28)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_14.mp3",
+              "duration_sec": 1325,
+              "published_date": ""
+            },
+            {
               "episode_number": 15,
-              "title_ar": "الحلقة 15 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 15 — سلسلة أحبك ربي (29)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep15.mp3",
               "duration_sec": 1131,
               "published_date": ""
             },
             {
+              "episode_number": 15,
+              "title_ar": "الحلقة 15 — سلسلة أحبك ربي (30)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_15.mp3",
+              "duration_sec": 1148,
+              "published_date": ""
+            },
+            {
               "episode_number": 16,
-              "title_ar": "الحلقة 16 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 16 — سلسلة أحبك ربي (31)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep16.mp3",
               "duration_sec": 1445,
               "published_date": ""
             },
             {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16 — سلسلة أحبك ربي (32)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_16.mp3",
+              "duration_sec": 1470,
+              "published_date": ""
+            },
+            {
               "episode_number": 17,
-              "title_ar": "الحلقة 17 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 17 — سلسلة أحبك ربي (33)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep17.mp3",
               "duration_sec": 1639,
               "published_date": ""
             },
             {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17 — سلسلة أحبك ربي (34)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_17.mp3",
+              "duration_sec": 1610,
+              "published_date": ""
+            },
+            {
               "episode_number": 18,
-              "title_ar": "الحلقة 18 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 18 — سلسلة أحبك ربي (35)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep18.mp3",
               "duration_sec": 1585,
               "published_date": ""
             },
             {
+              "episode_number": 18,
+              "title_ar": "الحلقة 18 — سلسلة أحبك ربي (36)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_18.mp3",
+              "duration_sec": 1596,
+              "published_date": ""
+            },
+            {
               "episode_number": 19,
-              "title_ar": "الحلقة 19 — سلسلة أحبك ربي",
+              "title_ar": "الحلقة 19 — سلسلة أحبك ربي (37)",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep19.mp3",
               "duration_sec": 1344,
+              "published_date": ""
+            },
+            {
+              "episode_number": 19,
+              "title_ar": "الحلقة 19 — سلسلة أحبك ربي (38)",
+              "audio_url": "https://archive.org/download/O7ibboka_Rabbi/O7ibboka_Rabbi_19.mp3",
+              "duration_sec": 1356,
               "published_date": ""
             },
             {
@@ -10341,6 +10589,156 @@
               "title_ar": "الحلقة 28 — سلسلة أحبك ربي",
               "audio_url": "https://archive.org/download/O7ebokaRabi/O7eboka%20Rabi/O7eboka.Rabi.Ep28.mp3",
               "duration_sec": 1466,
+              "published_date": ""
+            }
+          ]
+        },
+        {
+          "id": "ommar_al_ard",
+          "title_ar": "عمار الأرض (2011)",
+          "title_en": "Builders of the Earth (2011)",
+          "year": "2011",
+          "description_ar": "تأصيل لقيمة العمل والإتقان وإعمار الأرض كجزء أصيل من رسالة المسلم وعبادته.\nتربط بين الإيمان بالله والنهضة الحضارية والنفع العام للناس.",
+          "episode_count": 20,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_01.mp3",
+              "duration_sec": 4836,
+              "published_date": ""
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة عمار الأرض (2)",
+              "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115767726/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F0fec94da-f47f-9049-ee2f-b50913c50df3.mp3",
+              "duration_sec": 1481,
+              "published_date": "Fri, 20 Feb 2026 03:00:00 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة عمار الأرض (3)",
+              "audio_url": "https://feeds.soundcloud.com/stream/2269976729-mustafahosny-khatera26-02.mp3",
+              "duration_sec": 1481,
+              "published_date": "Fri, 20 Feb 2026 02:53:14 +0000"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_02.mp3",
+              "duration_sec": 4774,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "الحلقة 3 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_03.mp3",
+              "duration_sec": 4653,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "الحلقة 4 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_04.mp3",
+              "duration_sec": 4693,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
+              "title_ar": "الحلقة 5 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_05.mp3",
+              "duration_sec": 4676,
+              "published_date": ""
+            },
+            {
+              "episode_number": 6,
+              "title_ar": "الحلقة 6 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_06.mp3",
+              "duration_sec": 4759,
+              "published_date": ""
+            },
+            {
+              "episode_number": 7,
+              "title_ar": "الحلقة 7 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_07.mp3",
+              "duration_sec": 4688,
+              "published_date": ""
+            },
+            {
+              "episode_number": 8,
+              "title_ar": "الحلقة 8 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_08.mp3",
+              "duration_sec": 4730,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
+              "title_ar": "الحلقة 9 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_09.mp3",
+              "duration_sec": 4758,
+              "published_date": ""
+            },
+            {
+              "episode_number": 10,
+              "title_ar": "الحلقة 10 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_10.mp3",
+              "duration_sec": 4727,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
+              "title_ar": "الحلقة 11 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_11.mp3",
+              "duration_sec": 4638,
+              "published_date": ""
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "الحلقة 12 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_12.mp3",
+              "duration_sec": 4573,
+              "published_date": ""
+            },
+            {
+              "episode_number": 13,
+              "title_ar": "الحلقة 13 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_13.mp3",
+              "duration_sec": 4646,
+              "published_date": ""
+            },
+            {
+              "episode_number": 14,
+              "title_ar": "الحلقة 14 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_14.mp3",
+              "duration_sec": 4680,
+              "published_date": ""
+            },
+            {
+              "episode_number": 15,
+              "title_ar": "الحلقة 15 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_15.mp3",
+              "duration_sec": 4774,
+              "published_date": ""
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "الحلقة 16 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_16.mp3",
+              "duration_sec": 4659,
+              "published_date": ""
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "الحلقة 17 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_17.mp3",
+              "duration_sec": 4710,
+              "published_date": ""
+            },
+            {
+              "episode_number": 18,
+              "title_ar": "الحلقة 18 — سلسلة عمار الأرض",
+              "audio_url": "https://archive.org/download/3ommarol_Ard/3ommarol_Ard_18.mp3",
+              "duration_sec": 4632,
               "published_date": ""
             }
           ]
