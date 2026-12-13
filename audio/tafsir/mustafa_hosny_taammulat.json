@@ -7,9 +7,18 @@
     "covered_surahs": [
       3
     ],
-    "total_entries": 34
+    "total_entries": 35
   },
   "entries": [
+    {
+      "surah": 3,
+      "ayah_start": 1,
+      "ayah_end": 999,
+      "episode_number": 35,
+      "title_ar": "الحلقة 35: تفسير مبسط عن سورة آل عمران وسر تسميتها بالإسم ده، الحلقة الثالثة من \"حدثني ربي\" مع",
+      "audio_url": "https://feeds.soundcloud.com/stream/2046002660-upodcast1-5efc3a9a-0a2b-4516-9bf0-4f808843ed87.mp3",
+      "duration_sec": 985
+    },
     {
       "surah": 3,
       "ayah_start": 23,

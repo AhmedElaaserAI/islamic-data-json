@@ -184,7 +184,7 @@ def is_excluded(text):
 def is_mustafa_hosny(text):
     t = norm_ar(text)
     t_nospace = re.sub(r"\s+", "", t)
-    return ("مصطفي حسني" in t) or ("مصطفيحسني" in t_nospace) or ("mustafahosny" in t_nospace)
+    return any(k in t_nospace for k in ["مصطفيحسني", "mustafahosny", "mostafahosny", "moustafahosny"])
 
 def parse_duration(val):
     if not val:
@@ -332,14 +332,15 @@ def extract_surah_ayah(title, desc=""):
 
 def search_itunes_term(term):
     found = []
-    try:
-        r = requests.get(f"https://itunes.apple.com/search?term={quote(term)}&entity=podcast&limit=25", timeout=15)
-        for item in r.json().get("results", []):
-            cname = f"{item.get('collectionName', '')} {item.get('artistName', '')}"
-            if is_mustafa_hosny(cname) and not is_excluded(cname) and item.get("feedUrl"):
-                found.append((item["feedUrl"], item.get("collectionName", "")))
-    except Exception:
-        pass
+    for entity in ("podcast", "podcastEpisode"):
+        try:
+            r = requests.get(f"https://itunes.apple.com/search?term={quote(term)}&entity={entity}&limit=50", timeout=15)
+            for item in r.json().get("results", []):
+                cname = f"{item.get('collectionName', '')} {item.get('artistName', '')} {item.get('trackName', '')}"
+                if is_mustafa_hosny(cname) and not is_excluded(cname) and item.get("feedUrl"):
+                    found.append((item["feedUrl"], item.get("collectionName", "")))
+        except Exception:
+            pass
     return found
 
 def fetch_all_itunes_feeds():
@@ -447,10 +448,10 @@ def fetch_archive_item_episodes(doc):
 
 def fetch_all_archive_episodes():
     queries = [
-        '(title:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny") OR creator:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny")) AND mediatype:(audio OR movies)',
-        '(title:("رميم" OR "Rameem") OR identifier:(rameem)) AND mediatype:(audio OR movies)'
+        '(title:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "Mostafa Hosny" OR "MustafaHosny" OR "MostafaHosny") OR creator:("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "Mostafa Hosny" OR "MustafaHosny" OR "MostafaHosny")) AND mediatype:(audio OR movies)',
+        '(title:("رميم" OR "Rameem") OR identifier:(rameem) OR subject:("رميم" OR "Rameem")) AND mediatype:(audio OR movies)'
     ] + [
-        f'("{s}") AND ("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "MustafaHosny") AND mediatype:(audio OR movies)'
+        f'("{s}") AND ("مصطفى حسني" OR "مصطفى حسنى" OR "مصطفي حسني" OR "Mustafa Hosny" OR "Mostafa Hosny") AND mediatype:(audio OR movies)'
         for s in TARGET_SERIES_QUERIES
     ]
     docs_by_id = {}
