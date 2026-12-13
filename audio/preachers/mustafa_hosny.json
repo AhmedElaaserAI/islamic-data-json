@@ -5,8 +5,8 @@
     "name_en": "Mustafa Hosny",
     "bio_ar": "داعية إسلامي مصري، يقدم برامج وسلاسل في تدبر القرآن الكريم والسيرة النبوية وتزكية النفس",
     "total_categories": 5,
-    "total_series": 23,
-    "total_episodes": 1774
+    "total_series": 24,
+    "total_episodes": 1867
   },
   "categories": [
     {
@@ -5394,8 +5394,669 @@
       "id": "tazkiyah_behavior",
       "title_ar": "تزكية وسلوك",
       "title_en": "Tazkiyah & Behavior",
-      "series_count": 8,
+      "series_count": 9,
       "series": [
+        {
+          "id": "rameem",
+          "title_ar": "رميم (2023)",
+          "title_en": "Rameem (2023)",
+          "year": "2023",
+          "description_ar": "رسائل أمل وجبر خاطر لإحياء القلوب المنهكة وإعادة بناء النفس بعد الانكسارات والأزمات.\nتستلهم من قدرة الله على إحياء العظام وهي رميم طريقاً للتعافي وبداية حياة جديدة.",
+          "episode_count": 93,
+          "episodes": [
+            {
+              "episode_number": 1,
+              "title_ar": "الحلقة 1: سبحان من يحي العظام وهي رميم",
+              "audio_url": "https://anchor.fm/s/40ff4b60/podcast/play/23090058/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-10-25%2F131950814-44100-1-fc39d0282fd76.m4a",
+              "duration_sec": 967,
+              "published_date": "Wed, 25 Nov 2020 04:42:17 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (2)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/74748804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-17%2F343447387-44100-2-2fa0950275c89.mp3",
+              "duration_sec": 339,
+              "published_date": "Thu, 17 Aug 2023 18:52:25 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (3)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/84371505/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-21%2F371763875-44100-2-525578e4a89e4.mp3",
+              "duration_sec": 284,
+              "published_date": "Thu, 21 Mar 2024 21:22:47 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (4)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/84435255/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-23%2F371930523-44100-2-c153060e68c85.mp3",
+              "duration_sec": 128,
+              "published_date": "Sat, 23 Mar 2024 12:27:04 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2: نحو الإشراق والتميز",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/99175387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-28%2F395721715-44100-2-b632ecc2801aa.mp3",
+              "duration_sec": 474,
+              "published_date": "Fri, 28 Feb 2025 15:47:28 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (6)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/99243646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-2%2F395806126-44100-2-c9d7b534fe398.mp3",
+              "duration_sec": 348,
+              "published_date": "Sun, 02 Mar 2025 09:26:51 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (7)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/99363447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-4%2F395955999-44100-2-55ef951e69b04.mp3",
+              "duration_sec": 319,
+              "published_date": "Tue, 04 Mar 2025 17:46:06 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (8)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/110192168/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-2%2F410441703-44100-2-f041c70651c22.m4a",
+              "duration_sec": 62,
+              "published_date": "Sat, 25 Oct 2025 12:01:24 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (9)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114859806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417240985-44100-2-811c9f2127226.mp3",
+              "duration_sec": 202,
+              "published_date": "Sun, 01 Feb 2026 13:17:16 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (10)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114861835/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417243741-44100-2-6d72d029f7076.mp3",
+              "duration_sec": 240,
+              "published_date": "Sun, 01 Feb 2026 14:15:32 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (11)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114870296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417254700-44100-2-6bb6e5462086d.mp3",
+              "duration_sec": 63,
+              "published_date": "Sun, 01 Feb 2026 17:53:14 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (12)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114871285/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417256213-44100-2-004e1874cd008.mp3",
+              "duration_sec": 101,
+              "published_date": "Sun, 01 Feb 2026 18:17:51 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (13)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114873698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417259044-44100-2-b9b78f864a7bf.mp3",
+              "duration_sec": 123,
+              "published_date": "Sun, 01 Feb 2026 19:09:57 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (14)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14078367/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-4-21%2F75309206-44100-2-b16b6fbc99215.mp3",
+              "duration_sec": 230,
+              "published_date": "Thu, 21 May 2020 13:10:41 GMT"
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "الحلقة 2 — سلسلة رميم (15)",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/26689049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-02-14%2Fc47060935adee83ec7e6ce0341c8c655.m4a",
+              "duration_sec": 838,
+              "published_date": "Sun, 14 Feb 2021 12:13:48 GMT"
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "الحلقة 20 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/75997317/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F75997317%2Ff2e45438deadeb85335d79d6806c9184.m4a",
+              "duration_sec": 561,
+              "published_date": "Sun, 17 Sep 2023 07:34:35 GMT"
+            },
+            {
+              "episode_number": 90,
+              "title_ar": "الحلقة 90: وهي رَميم",
+              "audio_url": "http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/1214060518-lubna-90-sbnbyfgabtfd.mp3",
+              "duration_sec": 994,
+              "published_date": "Fri, 11 Feb 2022 15:14:24 +0000"
+            },
+            {
+              "episode_number": 90,
+              "title_ar": "الحلقة 90: فزعـــة",
+              "audio_url": "http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2054999080-lubna-90-pyp3s7wrfc68.mp3",
+              "duration_sec": 1242,
+              "published_date": "Sat, 15 Mar 2025 12:43:36 +0000"
+            },
+            {
+              "episode_number": 202,
+              "title_ar": "الحلقة 202 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/29459323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-19%2Ffa7a46bc4a0b2dd563fd3c2fc0ea7560.m4a",
+              "duration_sec": 476,
+              "published_date": "Fri, 19 Mar 2021 22:59:46 GMT"
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "الحلقة 20: َوَ هِيَ رَمِيمٌ",
+              "audio_url": "https://anchor.fm/s/1159f1e40/podcast/play/126209335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F0acadd1b-f5d9-7733-68b2-eaac38ce9e8d.mp3",
+              "duration_sec": 431,
+              "published_date": "Fri, 25 Sep 2026 11:00:00 GMT"
+            },
+            {
+              "episode_number": 21,
+              "title_ar": "الحلقة 21: très algériens &#39;écrivain . 2023 أحمدفاضل",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/78710342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F78710342%2F0b79f6f91c82f92766e19d2c32f16b79.m4a",
+              "duration_sec": 599,
+              "published_date": "Thu, 16 Nov 2023 15:49:20 GMT"
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "الحلقة 22 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14192343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2F1637ce40db79ae3075b5bbcb62febb06.m4a",
+              "duration_sec": 493,
+              "published_date": "Sat, 23 May 2020 22:04:21 GMT"
+            },
+            {
+              "episode_number": 23,
+              "title_ar": "الحلقة 23 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/23013910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-23%2F198087db9fe07c1610c1382e5f664c51.m4a",
+              "duration_sec": 207,
+              "published_date": "Mon, 23 Nov 2020 18:03:34 GMT"
+            },
+            {
+              "episode_number": 24,
+              "title_ar": "الحلقة 24 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/75085667/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-26%2F1b7db45b-5e5a-6378-bd2b-9895b175ccc0.mp3",
+              "duration_sec": 309,
+              "published_date": "Sat, 26 Aug 2023 08:10:12 GMT"
+            },
+            {
+              "episode_number": 25,
+              "title_ar": "الحلقة 25 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/74549912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-12%2F1d1a62fe-c96e-e6ea-57a5-391ed7221028.mp3",
+              "duration_sec": 266,
+              "published_date": "Sat, 12 Aug 2023 17:37:10 GMT"
+            },
+            {
+              "episode_number": 26,
+              "title_ar": "الحلقة 26 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/75699970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F75699970%2F21abdf5b874a9e07f68303d6902d6a73.m4a",
+              "duration_sec": 263,
+              "published_date": "Sun, 10 Sep 2023 05:11:49 GMT"
+            },
+            {
+              "episode_number": 27,
+              "title_ar": "الحلقة 27: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116027312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2F21e7eaca-f3c5-9ae0-ae43-1d00379d6458.mp3",
+              "duration_sec": 53,
+              "published_date": "Wed, 25 Feb 2026 12:37:59 GMT"
+            },
+            {
+              "episode_number": 28,
+              "title_ar": "الحلقة 28 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/76824177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F76824177%2F2317bf1023cb8bdadc08f3ad9bbda768.m4a",
+              "duration_sec": 392,
+              "published_date": "Thu, 05 Oct 2023 16:12:38 GMT"
+            },
+            {
+              "episode_number": 29,
+              "title_ar": "الحلقة 29 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14454014/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-29%2F23e87811779db7656bcfa034f585e3af.m4a",
+              "duration_sec": 305,
+              "published_date": "Fri, 29 May 2020 08:15:53 GMT"
+            },
+            {
+              "episode_number": 30,
+              "title_ar": "الحلقة 30 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14861355/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-06-07%2F2508268b613cd2508b1298a62e28252e.m4a",
+              "duration_sec": 361,
+              "published_date": "Sun, 07 Jun 2020 16:37:51 GMT"
+            },
+            {
+              "episode_number": 31,
+              "title_ar": "الحلقة 31: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116025924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2F257dc68b-0203-aa81-05f8-eff76c2fab95.mp3",
+              "duration_sec": 54,
+              "published_date": "Wed, 25 Feb 2026 12:09:54 GMT"
+            },
+            {
+              "episode_number": 32,
+              "title_ar": "الحلقة 32 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14126121/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2F26fd53a5059676db8683f6bf5b5215b2.m4a",
+              "duration_sec": 550,
+              "published_date": "Fri, 22 May 2020 11:19:37 GMT"
+            },
+            {
+              "episode_number": 33,
+              "title_ar": "الحلقة 33 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14190800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2F274a322042377d428de47f0fae0d4c4d.m4a",
+              "duration_sec": 279,
+              "published_date": "Sat, 23 May 2020 21:11:00 GMT"
+            },
+            {
+              "episode_number": 34,
+              "title_ar": "الحلقة 34 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/74189483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-3%2F296addc2-7de8-de75-ab9b-7b0fc230e41e.mp3",
+              "duration_sec": 263,
+              "published_date": "Thu, 03 Aug 2023 07:40:40 GMT"
+            },
+            {
+              "episode_number": 35,
+              "title_ar": "الحلقة 35 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/22440584/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-11%2F2aa87745cccc129032b5ecc52c523cdd.m4a",
+              "duration_sec": 1128,
+              "published_date": "Wed, 11 Nov 2020 16:33:02 GMT"
+            },
+            {
+              "episode_number": 36,
+              "title_ar": "الحلقة 36 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/68996135/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F68996135%2F30933a2b161752826a676068fff0f1b3.m4a",
+              "duration_sec": 106,
+              "published_date": "Thu, 20 Apr 2023 19:01:04 GMT"
+            },
+            {
+              "episode_number": 37,
+              "title_ar": "الحلقة 37 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14191524/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2F31acadc2eafb48802af7cc8755b5209c.m4a",
+              "duration_sec": 820,
+              "published_date": "Sat, 23 May 2020 21:33:39 GMT"
+            },
+            {
+              "episode_number": 38,
+              "title_ar": "الحلقة 38: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116026962/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2F33a72a09-d8aa-7f4e-5654-98b2d5c76419.mp3",
+              "duration_sec": 55,
+              "published_date": "Wed, 25 Feb 2026 12:29:38 GMT"
+            },
+            {
+              "episode_number": 39,
+              "title_ar": "الحلقة 39 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/117987861/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-5%2F3572a0a6-2225-80d8-ab60-db1d8b2bd81b.mp3",
+              "duration_sec": 849,
+              "published_date": "Sun, 05 Apr 2026 13:51:46 GMT"
+            },
+            {
+              "episode_number": 40,
+              "title_ar": "الحلقة 40: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116531249/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-7%2F37958ef4-c135-c2c3-0e46-1af09eaa8d03.mp3",
+              "duration_sec": 60,
+              "published_date": "Sat, 07 Mar 2026 08:54:19 GMT"
+            },
+            {
+              "episode_number": 41,
+              "title_ar": "الحلقة 41 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/42689065/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-02%2F39b1d266c34c9647ce335433df63ab19.m4a",
+              "duration_sec": 2791,
+              "published_date": "Tue, 02 Nov 2021 08:11:03 GMT"
+            },
+            {
+              "episode_number": 42,
+              "title_ar": "الحلقة 42 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/115527632/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2F3d4445a8-74a9-1ce6-b0db-ace96dd74af8.mp3",
+              "duration_sec": 1215,
+              "published_date": "Sun, 15 Feb 2026 10:17:45 GMT"
+            },
+            {
+              "episode_number": 43,
+              "title_ar": "الحلقة 43 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/68284299/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F68284299%2F43a564b8f6c1de5b2a0908720c4f4730.m4a",
+              "duration_sec": 460,
+              "published_date": "Sun, 09 Apr 2023 17:20:34 GMT"
+            },
+            {
+              "episode_number": 44,
+              "title_ar": "الحلقة 44 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/79149450/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F79149450%2F4645cb842d7bba13a7b1f2d12dc95c51.m4a",
+              "duration_sec": 350,
+              "published_date": "Sun, 26 Nov 2023 13:35:15 GMT"
+            },
+            {
+              "episode_number": 45,
+              "title_ar": "الحلقة 45 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/84122893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F84122893%2F47d99939eeab1a0f58af07a8a3ec0806.m4a",
+              "duration_sec": 133,
+              "published_date": "Sat, 16 Mar 2024 16:31:53 GMT"
+            },
+            {
+              "episode_number": 46,
+              "title_ar": "الحلقة 46 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/69002551/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F69002551%2F488272dc66bb1df9bbdbf5a4c4679323.m4a",
+              "duration_sec": 88,
+              "published_date": "Thu, 20 Apr 2023 20:37:30 GMT"
+            },
+            {
+              "episode_number": 47,
+              "title_ar": "الحلقة 47: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116578876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2F573670d3-6a2c-538b-22da-87b7b8e4b364.mp3",
+              "duration_sec": 58,
+              "published_date": "Sun, 08 Mar 2026 15:14:00 GMT"
+            },
+            {
+              "episode_number": 48,
+              "title_ar": "الحلقة 48 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/76821889/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F76821889%2F6369195ee40b9038017eab4ad70e97c6.m4a",
+              "duration_sec": 384,
+              "published_date": "Thu, 05 Oct 2023 15:13:33 GMT"
+            },
+            {
+              "episode_number": 49,
+              "title_ar": "الحلقة 49 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/117639050/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-29%2F6834d168-ace9-f108-3874-2ea8163844b1.mp3",
+              "duration_sec": 1276,
+              "published_date": "Sun, 29 Mar 2026 15:01:51 GMT"
+            },
+            {
+              "episode_number": 50,
+              "title_ar": "الحلقة 50 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/77202548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F77202548%2F6ce9146e415170d03c2735ed9ed80b5c.m4a",
+              "duration_sec": 347,
+              "published_date": "Sat, 14 Oct 2023 09:25:22 GMT"
+            },
+            {
+              "episode_number": 51,
+              "title_ar": "الحلقة 51: العربية أم اللّغات",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/111245248/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-16%2F71c2e28d-1662-1cb9-3c44-108d8554f5f5.mp3",
+              "duration_sec": 176,
+              "published_date": "Sun, 16 Nov 2025 11:17:01 GMT"
+            },
+            {
+              "episode_number": 52,
+              "title_ar": "الحلقة 52: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116218055/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2F74bc1780-662e-7f51-a559-469cd1d7d924.mp3",
+              "duration_sec": 54,
+              "published_date": "Sun, 01 Mar 2026 13:19:37 GMT"
+            },
+            {
+              "episode_number": 53,
+              "title_ar": "الحلقة 53 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/71474535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F71474535%2F75790a054a27dfd77fa56e8c3ff880bb.m4a",
+              "duration_sec": 150,
+              "published_date": "Fri, 02 Jun 2023 11:34:00 GMT"
+            },
+            {
+              "episode_number": 54,
+              "title_ar": "الحلقة 54: جلسة مع نفسي\" من اعداد و تقديم منصورية بوحجار\"",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/75093424/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-26%2F774e9eb9-0a2e-bce7-b2e5-f782615f7b88.mp3",
+              "duration_sec": 255,
+              "published_date": "Sat, 26 Aug 2023 15:13:31 GMT"
+            },
+            {
+              "episode_number": 55,
+              "title_ar": "الحلقة 55 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/74308284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-6%2F798583c9-243b-96a7-6265-8ebf17c70b66.mp3",
+              "duration_sec": 556,
+              "published_date": "Sun, 06 Aug 2023 17:17:37 GMT"
+            },
+            {
+              "episode_number": 56,
+              "title_ar": "الحلقة 56 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/72507864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F72507864%2F7c8eed38ffbbfbe14dc9d865ac3bce26.m4a",
+              "duration_sec": 117,
+              "published_date": "Fri, 23 Jun 2023 05:32:36 GMT"
+            },
+            {
+              "episode_number": 57,
+              "title_ar": "الحلقة 57 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/24971337/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-09%2F7ccfe37c3e75c066cbfcc788ed6796a3.m4a",
+              "duration_sec": 402,
+              "published_date": "Sat, 09 Jan 2021 19:47:51 GMT"
+            },
+            {
+              "episode_number": 58,
+              "title_ar": "الحلقة 58 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/102124494/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-3%2F7e7cd9cd-7d71-06e5-4c5a-daabbe96bc3d.mp3",
+              "duration_sec": 830,
+              "published_date": "Sat, 03 May 2025 15:31:34 GMT"
+            },
+            {
+              "episode_number": 59,
+              "title_ar": "الحلقة 59: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116577424/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2F815e2942-540f-007f-a1bd-077555f4f4b3.mp3",
+              "duration_sec": 62,
+              "published_date": "Sun, 08 Mar 2026 14:32:24 GMT"
+            },
+            {
+              "episode_number": 60,
+              "title_ar": "الحلقة 60 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/31589090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-17%2F81a1ae8f70c4d49b37894d723473b396.m4a",
+              "duration_sec": 800,
+              "published_date": "Fri, 16 Apr 2021 23:24:20 GMT"
+            },
+            {
+              "episode_number": 61,
+              "title_ar": "الحلقة 61 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14190348/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2F8586bbe1ed0675f5cd713118dd5dec5d.m4a",
+              "duration_sec": 521,
+              "published_date": "Sat, 23 May 2020 20:55:37 GMT"
+            },
+            {
+              "episode_number": 62,
+              "title_ar": "الحلقة 62: \"إذاعة رميم تقدم \"غذاءالروح",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/23070551/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-24%2F89a7321dbb756c088197a08e30e9013b.m4a",
+              "duration_sec": 82,
+              "published_date": "Tue, 24 Nov 2020 20:17:06 GMT"
+            },
+            {
+              "episode_number": 63,
+              "title_ar": "الحلقة 63 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/76003445/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F76003445%2F89f626bfe67ba0f2cc16142345bd8ffe.m4a",
+              "duration_sec": 508,
+              "published_date": "Sun, 17 Sep 2023 12:58:23 GMT"
+            },
+            {
+              "episode_number": 64,
+              "title_ar": "الحلقة 64: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116217662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2F8e058bb7-2322-b30d-6e1f-57f9d80c8267.mp3",
+              "duration_sec": 52,
+              "published_date": "Sun, 01 Mar 2026 13:08:07 GMT"
+            },
+            {
+              "episode_number": 65,
+              "title_ar": "الحلقة 65 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14813393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-06-06%2F94dbc47a4424cce5250bc0f78f069cd3.m4a",
+              "duration_sec": 414,
+              "published_date": "Sat, 06 Jun 2020 09:47:06 GMT"
+            },
+            {
+              "episode_number": 66,
+              "title_ar": "الحلقة 66 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14357499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2Fa545b7275153643d71060328dfbf26f2.m4a",
+              "duration_sec": 328,
+              "published_date": "Wed, 27 May 2020 10:58:02 GMT"
+            },
+            {
+              "episode_number": 67,
+              "title_ar": "الحلقة 67 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/69005139/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F69005139%2Fabf283a2841812d46c4d4890dc48f505.m4a",
+              "duration_sec": 66,
+              "published_date": "Thu, 20 Apr 2023 21:21:20 GMT"
+            },
+            {
+              "episode_number": 68,
+              "title_ar": "الحلقة 68: اليوم العالمي للغة العربية 2025",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/111132985/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-13%2Fadc9055a-cd33-a5ea-a071-bbeb83fbd799.mp3",
+              "duration_sec": 297,
+              "published_date": "Thu, 13 Nov 2025 15:53:53 GMT"
+            },
+            {
+              "episode_number": 69,
+              "title_ar": "الحلقة 69 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/102127656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-3%2Fb51841d7-1121-f687-92e7-b2072985856c.mp3",
+              "duration_sec": 677,
+              "published_date": "Sat, 03 May 2025 17:19:04 GMT"
+            },
+            {
+              "episode_number": 70,
+              "title_ar": "الحلقة 70 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/76620421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F76620421%2Fb61ebedf604c8289acec3337ff4df8fa.m4a",
+              "duration_sec": 299,
+              "published_date": "Sun, 01 Oct 2023 08:55:55 GMT"
+            },
+            {
+              "episode_number": 71,
+              "title_ar": "الحلقة 71 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/86868187/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-17%2Fb8dcc1f0-2df9-c29d-fbaf-efce5bd74f4b.mp3",
+              "duration_sec": 34,
+              "published_date": "Fri, 17 May 2024 14:30:15 GMT"
+            },
+            {
+              "episode_number": 72,
+              "title_ar": "الحلقة 72 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/77558625/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F77558625%2Fb8e04b4bcb8ea24a29e8a9cfb0c509f5.m4a",
+              "duration_sec": 459,
+              "published_date": "Sun, 22 Oct 2023 15:41:47 GMT"
+            },
+            {
+              "episode_number": 73,
+              "title_ar": "الحلقة 73 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114872417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2Fbbe70f4b-0de8-7bcb-44bb-d88aa971161f.mp3",
+              "duration_sec": 672,
+              "published_date": "Sun, 01 Feb 2026 18:41:33 GMT"
+            },
+            {
+              "episode_number": 74,
+              "title_ar": "الحلقة 74 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/114183422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-18%2Fbda9b0f0-f642-e5d3-5594-43a184e75832.mp3",
+              "duration_sec": 1009,
+              "published_date": "Sun, 18 Jan 2026 18:26:08 GMT"
+            },
+            {
+              "episode_number": 75,
+              "title_ar": "الحلقة 75: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116576487/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2Fc80ef384-ea4b-9533-23ad-1786f7936c7b.mp3",
+              "duration_sec": 54,
+              "published_date": "Sun, 08 Mar 2026 14:06:17 GMT"
+            },
+            {
+              "episode_number": 76,
+              "title_ar": "الحلقة 76: بوقالات زمان",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116026361/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2Fd3a89def-74c7-6227-5254-690644eb4f81.mp3",
+              "duration_sec": 55,
+              "published_date": "Wed, 25 Feb 2026 12:19:05 GMT"
+            },
+            {
+              "episode_number": 77,
+              "title_ar": "الحلقة 77 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/102127237/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-3%2Fdbcca8c6-6f2d-213c-c49c-c2e02890e0cf.mp3",
+              "duration_sec": 523,
+              "published_date": "Sat, 03 May 2025 17:04:59 GMT"
+            },
+            {
+              "episode_number": 78,
+              "title_ar": "الحلقة 78: الجهل في الكنية\" للأستاذ عبده التونسي\"",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/75997612/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F75997612%2Fdfb5ca955debdabf43f3b2f8a06e0d59.m4a",
+              "duration_sec": 51,
+              "published_date": "Sun, 17 Sep 2023 08:23:16 GMT"
+            },
+            {
+              "episode_number": 79,
+              "title_ar": "الحلقة 79 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/69008484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F69008484%2Fe00ebb544b8c54b1a1acb6832edbaa4c.m4a",
+              "duration_sec": 41,
+              "published_date": "Thu, 20 Apr 2023 22:21:05 GMT"
+            },
+            {
+              "episode_number": 80,
+              "title_ar": "الحلقة 80 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14141971/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2Fe1374a6bdb9c00fc1f4c1967e2163601.m4a",
+              "duration_sec": 570,
+              "published_date": "Fri, 22 May 2020 17:59:36 GMT"
+            },
+            {
+              "episode_number": 81,
+              "title_ar": "الحلقة 81 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/17388614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-08-01%2Fe412af028f8c354180254ebb42efdc22.m4a",
+              "duration_sec": 298,
+              "published_date": "Sat, 01 Aug 2020 05:41:49 GMT"
+            },
+            {
+              "episode_number": 82,
+              "title_ar": "الحلقة 82 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/70778573/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2F22912090%2F70778573%2Fe8044f2988669ccc809f2561e8a1b5d0.m4a",
+              "duration_sec": 69,
+              "published_date": "Sun, 21 May 2023 15:58:49 GMT"
+            },
+            {
+              "episode_number": 83,
+              "title_ar": "الحلقة 83 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/25368681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-18%2Fe86a9de88e30911250388a7c633c7b87.m4a",
+              "duration_sec": 627,
+              "published_date": "Mon, 18 Jan 2021 16:16:45 GMT"
+            },
+            {
+              "episode_number": 84,
+              "title_ar": "الحلقة 84 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/93288327/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-20%2Fed4b7ff5-90dc-3c5f-f82d-6d5833bbc619.mp3",
+              "duration_sec": 331,
+              "published_date": "Sun, 20 Oct 2024 13:00:37 GMT"
+            },
+            {
+              "episode_number": 85,
+              "title_ar": "الحلقة 85 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/15493462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-06-21%2Fed5d3a31fbc3dcff67e6ad23364dc7b5.m4a",
+              "duration_sec": 454,
+              "published_date": "Sun, 21 Jun 2020 08:58:44 GMT"
+            },
+            {
+              "episode_number": 86,
+              "title_ar": "الحلقة 86 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/88112033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-17%2Fed5fbbfd-1d47-6b08-3462-c69a4595ef0d.mp3",
+              "duration_sec": 129,
+              "published_date": "Mon, 17 Jun 2024 07:44:23 GMT"
+            },
+            {
+              "episode_number": 87,
+              "title_ar": "الحلقة 87 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/116220376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2Ff024663e-17d4-3f9d-b068-1ea1534d2fae.mp3",
+              "duration_sec": 1101,
+              "published_date": "Sun, 01 Mar 2026 14:37:37 GMT"
+            },
+            {
+              "episode_number": 88,
+              "title_ar": "الحلقة 88: العربية هوية و وطن",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/111220000/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-15%2Ff1fffc6e-a579-b2dc-ce82-a4ea7b2a9b77.mp3",
+              "duration_sec": 268,
+              "published_date": "Sat, 15 Nov 2025 16:05:21 GMT"
+            },
+            {
+              "episode_number": 89,
+              "title_ar": "الحلقة 89 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/14417594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-05-28%2Ff3f14e5181c0c6a410e682488448f543.m4a",
+              "duration_sec": 463,
+              "published_date": "Thu, 28 May 2020 15:36:21 GMT"
+            },
+            {
+              "episode_number": 90,
+              "title_ar": "الحلقة 90 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/124900604/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-29%2Ff9f44fea-2e9f-f6d8-d0f9-1aeb4bb9a1aa.mp3",
+              "duration_sec": 1123,
+              "published_date": "Sat, 29 Aug 2026 14:23:31 GMT"
+            },
+            {
+              "episode_number": 91,
+              "title_ar": "الحلقة 91 — سلسلة رميم",
+              "audio_url": "https://anchor.fm/s/22912090/podcast/play/72722429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-17%2Ffd2eaae9-488c-5b62-3e2d-996bbd854479.mp3",
+              "duration_sec": 129,
+              "published_date": "Wed, 28 Jun 2023 09:02:55 GMT"
+            },
+            {
+              "episode_number": 92,
+              "title_ar": "الحلقة 92: موسيقى دموع الحزن ....روووعه بحزنها فقط ؟؟؟؟",
+              "audio_url": "https://archive.org/download/201505_201505/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B2%D9%86%20....%D8%B1%D9%88%D9%88%D9%88%D8%B9%D9%87%20%D8%A8%D8%AD%D8%B2%D9%86%D9%87%D8%A7%20%D9%81%D9%82%D8%B7%20%D8%9F%D8%9F%D8%9F%D8%9F%20-%20YouTube.mp3",
+              "duration_sec": 180,
+              "published_date": "2023"
+            },
+            {
+              "episode_number": 93,
+              "title_ar": "الحلقة 93: موسيقى دموع الحزن ....روووعه بحزنها فقط ؟؟؟؟",
+              "audio_url": "https://archive.org/download/201505_201505/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89%20%D8%AF%D9%85%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B2%D9%86%20....%D8%B1%D9%88%D9%88%D9%88%D8%B9%D9%87%20%D8%A8%D8%AD%D8%B2%D9%86%D9%87%D8%A7%20%D9%81%D9%82%D8%B7%20%D8%9F%D8%9F%D8%9F%D8%9F%20-%20YouTube.ogg",
+              "duration_sec": 180,
+              "published_date": "2023"
+            }
+          ]
+        },
         {
           "id": "general_reflections",
           "title_ar": "محاضرات وخواطر متفرقة",
