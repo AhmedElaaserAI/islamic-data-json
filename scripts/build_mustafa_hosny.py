@@ -45,6 +45,40 @@ CATEGORIES_META = {
     "classic_series": ("سلاسل كلاسيكية", "Classic Series")
 }
 
+SERIES_YEARS = {
+    "al_hisn": "2026",
+    "nufoos": "2025",
+    "baseer": "2024",
+    "aswiya": "2024",
+    "rameem": "2023",
+    "noor_seerah": "2022",
+    "al_kanz_al_mafqood": "2021",
+    "thaman_al_rihlah": "2020",
+    "konoz": "2019",
+    "fiker": "2018",
+    "risalah_min_allah": "2017",
+    "fann_al_hayah": "2016",
+    "insan_jadeed": "2015",
+    "hayah_bila_tawattur": "2015",
+    "eish_al_lahza": "2014",
+    "ahl_al_jannah": "2013",
+    "kalam_rabbi": "2013",
+    "sehr_al_dunya": "2012",
+    "madrasat_al_hubb": "2011",
+    "ommar_al_ard": "2011",
+    "tareeq_al_tawbah": "2011",
+    "khadaook_faqaloo": "2010",
+    "al_hubb_fi_zaman_al_jafaf": "2010",
+    "law_kana_baynana": "2009",
+    "ala_abwab_al_fitan": "2008",
+    "uhibbuka_rabbi": "2007",
+    "madrasat_al_hayah": "2006",
+    "al_tareeq_asma": "2022",
+    "al_tareeq_riyad": "2023",
+    "al_tareeq_fiqh": "2024",
+    "al_tareeq_bayan": "2023"
+}
+
 SERIES_DESCRIPTIONS_AR = {
     "taammulat_fi_kitab_allah": "تدبر عميق لمعاني آيات القرآن الكريم وربط هداياتها بواقع الإنسان وتحديات حياته اليومية.\nتساعدك السلسلة على فهم مقاصد السور واستشعار رسائل الله المباشرة لقلبك.",
     "al_hisn": "سلسلة إيمانية تتناول الأذكار والأدعية والعبادات التي تحفظ قلب المؤمن وتحصّنه من الفتن والهموم.\nتوضح كيف يبني المسلم درعاً روحياً يحميه في تقلبات الحياة ويقرّبه من معية الله.",
@@ -104,7 +138,7 @@ SERIES_RULES = [
     ("al_tareeq_bayan", "الطريق - عنوان البيان", "Al-Tareeq: Unwan Al-Bayan", "scientific_building",
      ["عنوان البيان", "سلسلة الطريق", "مجلس الطريق", "الطريق -"]),
 
-    ("rameem", "رميم", "Rameem", "tazkiyah_behavior", ["رميم"]),
+    ("rameem", "رميم", "Rameem", "tazkiyah_behavior", ["رميم", "rameem"]),
     ("baseer", "بصير", "Baseer", "tazkiyah_behavior", ["بصير"]),
     ("nufoos", "نفوس", "Nufoos", "tazkiyah_behavior", ["نفوس"]),
     ("fiker", "فكر", "Fiker (Think)", "tazkiyah_behavior", ["برنامج فكر", "سلسلة فكر", "فكر -", "فكر |", "فكر مع مصطفى"]),
@@ -128,6 +162,7 @@ SERIES_RULES = [
 ]
 
 TARGET_SERIES_QUERIES = [
+    "Rameem", "رميم مصطفي حسني",
     "رميم", "تأملات في كتاب الله", "كنوز", "عيش اللحظة", "سحر الدنيا",
     "فن الحياة", "لو كان بيننا", "خدعوك فقالوا", "كلام ربي", "أحبك ربي",
     "الحصن", "بصير", "نفوس", "نور", "أسوياء", "الطريق", "على أبواب الفتن",
@@ -318,7 +353,7 @@ def search_itunes_term(term):
     return found
 
 def fetch_all_itunes_feeds():
-    terms = ["مصطفى حسني", "Mustafa Hosny"] + [f"{s} مصطفى حسني" for s in TARGET_SERIES_QUERIES]
+    terms = ["مصطفى حسني", "مصطفي حسني", "Mustafa Hosny", "رميم", "Rameem Mustafa Hosny", "برنامج رميم"] + [f"{s} مصطفى حسني" for s in TARGET_SERIES_QUERIES]
     feeds = {}
     with ThreadPoolExecutor(max_workers=8) as ex:
         for fut in as_completed([ex.submit(search_itunes_term, t) for t in terms]):
@@ -382,14 +417,14 @@ def fetch_archive_item_episodes(doc):
     creator = str(doc.get("creator", ""))
     item_desc = str(doc.get("description", ""))
     combined_meta = f"{item_title} {creator} {item_desc} {ident}"
-    if is_excluded(combined_meta) or not is_mustafa_hosny(combined_meta):
+    if is_excluded(combined_meta):
         return []
     episodes = []
     try:
         meta = requests.get(f"https://archive.org/metadata/{ident}", timeout=18).json()
         m_meta = meta.get("metadata", {})
-        full_context = f"{item_title} {m_meta.get('title', '')} {m_meta.get('subject', '')} {item_desc[:200]}"
-        if is_excluded(full_context):
+        full_context = f"{combined_meta} {m_meta.get('title', '')} {m_meta.get('creator', '')} {m_meta.get('subject', '')} {m_meta.get('description', '')}"
+        if is_excluded(full_context) or not is_mustafa_hosny(full_context):
             return []
         files = meta.get("files", [])
         mp3s = [f for f in files if f.get("name", "").lower().endswith((".mp3", ".m4a")) and not f.get("name", "").endswith("_vbr.mp3")]
@@ -408,7 +443,7 @@ def fetch_archive_item_episodes(doc):
                 "base_name": base_name,
                 "subtitle": "",
                 "track_num": parse_track_number(f.get("track")),
-                "channel_title": f"{item_title} {album}".strip(),
+                "channel_title": f"{item_title} {album} {ident} {m_meta.get('subject', '')}".strip(),
                 "desc": item_desc[:300],
                 "audio_url": f"https://archive.org/download/{ident}/{quote(fname)}",
                 "duration_sec": int(float(f.get("length", 0) or 0)),
@@ -419,8 +454,11 @@ def fetch_archive_item_episodes(doc):
     return episodes
 
 def fetch_all_archive_episodes():
-    queries = ['(title:("مصطفى حسني") OR creator:("مصطفى حسني") OR creator:("Mustafa Hosny")) AND mediatype:(audio)'] + [
-        f'("{s}") AND ("مصطفى حسني" OR "Mustafa Hosny") AND mediatype:(audio)' for s in TARGET_SERIES_QUERIES
+    queries = [
+        '(title:("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny") OR creator:("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny")) AND mediatype:(audio)',
+        '("رميم" OR "Rameem") AND ("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny" OR "حسني" OR "hosny")'
+    ] + [
+        f'("{s}") AND ("مصطفى حسني" OR "مصطفي حسني" OR "Mustafa Hosny") AND mediatype:(audio)' for s in TARGET_SERIES_QUERIES
     ]
     docs_by_id = {}
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -536,10 +574,13 @@ def main():
         cat_series = []
         for s in series_map.values():
             if s["category_id"] == cid and s["episodes"]:
+                yr = SERIES_YEARS.get(s["id"])
+                display_title_ar = f"{s['title_ar']} ({yr})" if yr and f"({yr})" not in s["title_ar"] else s["title_ar"]
                 cat_series.append({
                     "id": s["id"],
-                    "title_ar": s["title_ar"],
-                    "title_en": s["title_en"],
+                    "title_ar": display_title_ar,
+                    "title_en": f"{s['title_en']} ({yr})" if yr else s["title_en"],
+                    "year": yr,
                     "description_ar": s["description_ar"],
                     "episode_count": len(s["episodes"]),
                     "episodes": s["episodes"]

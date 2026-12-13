@@ -6,7 +6,7 @@
     "bio_ar": "داعية إسلامي مصري، يقدم برامج وسلاسل في تدبر القرآن الكريم والسيرة النبوية وتزكية النفس",
     "total_categories": 5,
     "total_series": 19,
-    "total_episodes": 1414
+    "total_episodes": 1444
   },
   "categories": [
     {
@@ -17,8 +17,9 @@
       "series": [
         {
           "id": "al_hisn",
-          "title_ar": "الحصن",
-          "title_en": "Al-Hisn",
+          "title_ar": "الحصن (2026)",
+          "title_en": "Al-Hisn (2026)",
+          "year": "2026",
           "description_ar": "سلسلة إيمانية تتناول الأذكار والأدعية والعبادات التي تحفظ قلب المؤمن وتحصّنه من الفتن والهموم.\nتوضح كيف يبني المسلم درعاً روحياً يحميه في تقلبات الحياة ويقرّبه من معية الله.",
           "episode_count": 60,
           "episodes": [
@@ -448,6 +449,7 @@
           "id": "taammulat_fi_kitab_allah",
           "title_ar": "تأملات في كتاب الله",
           "title_en": "Reflections on the Book of Allah",
+          "year": null,
           "description_ar": "تدبر عميق لمعاني آيات القرآن الكريم وربط هداياتها بواقع الإنسان وتحديات حياته اليومية.\nتساعدك السلسلة على فهم مقاصد السور واستشعار رسائل الله المباشرة لقلبك.",
           "episode_count": 34,
           "episodes": [
@@ -693,8 +695,9 @@
         },
         {
           "id": "risalah_min_allah",
-          "title_ar": "رسالة من الله",
-          "title_en": "A Message from Allah",
+          "title_ar": "رسالة من الله (2017)",
+          "title_en": "A Message from Allah (2017)",
+          "year": "2017",
           "description_ar": "استكشاف للإشارات والرسائل الربانية التي يبعثها الله للعبد في مواقف حياته المختلفة.\nتمنحك بصيرة لفهم أقدار الله وحكمته في المنع والعطاء والابتلاء.",
           "episode_count": 34,
           "episodes": [
@@ -948,8 +951,9 @@
       "series": [
         {
           "id": "aswiya",
-          "title_ar": "أسوياء",
-          "title_en": "Aswiya",
+          "title_ar": "أسوياء (2024)",
+          "title_en": "Aswiya (2024)",
+          "year": "2024",
           "description_ar": "دراسة في بناء الشخصية السوية نفسياً وإيمانياً من خلال هدي النبي ﷺ وسير الصحابة.\nتعالج أمراض القلوب والعلاقات وتضع خطوات عملية للاتزان النفسي والاجتماعي.",
           "episode_count": 282,
           "episodes": [
@@ -2931,8 +2935,9 @@
         },
         {
           "id": "noor_seerah",
-          "title_ar": "نور (السيرة النبوية)",
-          "title_en": "Noor (Prophetic Biography)",
+          "title_ar": "نور (السيرة النبوية) (2022)",
+          "title_en": "Noor (Prophetic Biography) (2022)",
+          "year": "2022",
           "description_ar": "رحلة شيقة في السيرة النبوية العطرة تستلهم من مواقف النبي ﷺ نوراً يضيء دروب الحياة.\nتربط أحداث السيرة بتزكية النفس وبناء الشخصية المتوازنة في العصر الحديث.",
           "episode_count": 40,
           "episodes": [
@@ -3220,8 +3225,9 @@
         },
         {
           "id": "madrasat_al_hubb",
-          "title_ar": "مدرسة الحب",
-          "title_en": "School of Love",
+          "title_ar": "مدرسة الحب (2011)",
+          "title_en": "School of Love (2011)",
+          "year": "2011",
           "description_ar": "سلسلة تتناول معاني الحب الراقي في الإسلام: حب الله ورسوله وحب الخير للناس.\nترسم خارطة لبناء علاقات أسرية وإنسانية قائمة على المودة والرحمة والصدق.",
           "episode_count": 27,
           "episodes": [
@@ -3418,8 +3424,9 @@
         },
         {
           "id": "khadaook_faqaloo",
-          "title_ar": "خدعوك فقالوا",
-          "title_en": "They Deceived You Saying",
+          "title_ar": "خدعوك فقالوا (2010)",
+          "title_en": "They Deceived You Saying (2010)",
+          "year": "2010",
           "description_ar": "تصحيح للمفاهيم المغلوطة والشائعات الفكرية والدينية التي تلتبس على الناس في حياتهم.\nتقدم رؤية شرعية وعقلية متزنة تفكك الشبهات وتعيد البوصلة الصحيحة.",
           "episode_count": 25,
           "episodes": [
@@ -3610,8 +3617,9 @@
       "series": [
         {
           "id": "al_tareeq_bayan",
-          "title_ar": "الطريق - عنوان البيان",
-          "title_en": "Al-Tareeq: Unwan Al-Bayan",
+          "title_ar": "الطريق - عنوان البيان (2023)",
+          "title_en": "Al-Tareeq: Unwan Al-Bayan (2023)",
+          "year": "2023",
           "description_ar": "مجالس تأسيسية في فهم البيان القرآني والعلوم الشرعية وبناء الوعي الديني الرشيد.\nتجمع بين صفاء المعلومة وعمق الأثر التربوي في نفس السامع.",
           "episode_count": 143,
           "episodes": [
@@ -4620,8 +4628,9 @@
         },
         {
           "id": "al_tareeq_riyad",
-          "title_ar": "الطريق - شرح رياض الصالحين",
-          "title_en": "Al-Tareeq: Riyad as-Salihin",
+          "title_ar": "الطريق - شرح رياض الصالحين (2023)",
+          "title_en": "Al-Tareeq: Riyad as-Salihin (2023)",
+          "year": "2023",
           "description_ar": "مجالس علمية في شرح أحاديث كتاب رياض الصالحين بأسلوب عصري يجمع بين التأصيل والتطبيق.\nتساعدك على فهم السنة النبوية والعمل بآدابها في عباداتك ومعاملاتك.",
           "episode_count": 38,
           "episodes": [
@@ -4895,8 +4904,9 @@
         },
         {
           "id": "al_tareeq_asma",
-          "title_ar": "الطريق - شرح أسماء الله الحسنى",
-          "title_en": "Al-Tareeq: Names of Allah",
+          "title_ar": "الطريق - شرح أسماء الله الحسنى (2022)",
+          "title_en": "Al-Tareeq: Names of Allah (2022)",
+          "year": "2022",
           "description_ar": "شرح مبسط وعميق لأسماء الله الحسنى وكيف ينعكس الإيمان بكل اسم على سلوك المسلم وطمأنينته.\nتأخذك في رحلة معرفية وروحية للتقرب إلى الله بأسمائه وصفاته.",
           "episode_count": 38,
           "episodes": [
@@ -5170,8 +5180,9 @@
         },
         {
           "id": "al_tareeq_fiqh",
-          "title_ar": "الطريق - الفقه الواضح",
-          "title_en": "Al-Tareeq: Clear Fiqh",
+          "title_ar": "الطريق - الفقه الواضح (2024)",
+          "title_en": "Al-Tareeq: Clear Fiqh (2024)",
+          "year": "2024",
           "description_ar": "تبسيط لأحكام الفقه الإسلامي في العبادات والمعاملات اليومية بعيداً عن التعقيد.\nتمكّن المسلم من أداء عباداته على بصيرة وعلم صحيح ميسر.",
           "episode_count": 37,
           "episodes": [
@@ -5446,8 +5457,9 @@
       "series": [
         {
           "id": "fiker",
-          "title_ar": "فكر",
-          "title_en": "Fiker (Think)",
+          "title_ar": "فكر (2018)",
+          "title_en": "Fiker (Think) (2018)",
+          "year": "2018",
           "description_ar": "دعوة لإعمال العقل والتفكر في سنن الله في الكون والنفس والحياة بعيداً عن التقليد الأعمى.\nتربط بين الإيمان العميق والتفكير الواعي لحل مشكلات الواقع.",
           "episode_count": 300,
           "episodes": [
@@ -7557,22 +7569,23 @@
           "id": "general_reflections",
           "title_ar": "محاضرات وخواطر متفرقة",
           "title_en": "Selected Lectures & Reflections",
+          "year": null,
           "description_ar": "مجموعة مختارة من المحاضرات واللقاءات والخواطر الإيمانية والتربوية المتنوعة.\nتتناول موضوعات تزكية النفس، إصلاح القلوب، ومواقف الحياة اليومية بأسلوب مبسط.",
-          "episode_count": 164,
+          "episode_count": 194,
           "episodes": [
             {
               "episode_number": 1,
-              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 1)",
-              "audio_url": "https://feeds.soundcloud.com/stream/2269182230-mustafahosny-khatera26-01.mp3",
-              "duration_sec": 997,
-              "published_date": "Thu, 19 Feb 2026 03:26:25 +0000"
+              "title_ar": "01 مقدمة عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/01%20-%20%D9%85%D9%82%D8%AF%D9%85%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 379,
+              "published_date": ""
             },
             {
               "episode_number": 1,
-              "title_ar": "4 خطوات تقوي مناعتك النفسية",
-              "audio_url": "https://archive.org/download/4_20220330_202203/4%20%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D8%AA%D9%82%D9%88%D9%8A%20%D9%85%D9%86%D8%A7%D8%B9%D8%AA%D9%83%20%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
-              "duration_sec": 422,
-              "published_date": ""
+              "title_ar": "قدم في الأرض وقلب في السماء - خاطرة الفجر (جزء 2)",
+              "audio_url": "https://feeds.soundcloud.com/stream/2269182230-mustafahosny-khatera26-01.mp3",
+              "duration_sec": 997,
+              "published_date": "Thu, 19 Feb 2026 03:26:25 +0000"
             },
             {
               "episode_number": 1,
@@ -7597,14 +7610,21 @@
             },
             {
               "episode_number": 2,
-              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 6)",
+              "title_ar": "02 النجاة في العودة إلى الله عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/02%20-%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 295,
+              "published_date": ""
+            },
+            {
+              "episode_number": 2,
+              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 7)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115767726/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F0fec94da-f47f-9049-ee2f-b50913c50df3.mp3",
               "duration_sec": 1481,
               "published_date": "Fri, 20 Feb 2026 03:00:00 GMT"
             },
             {
               "episode_number": 2,
-              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 7)",
+              "title_ar": "قلب معلق بالسماء - خاطرة الفجر (جزء 8)",
               "audio_url": "https://feeds.soundcloud.com/stream/2269976729-mustafahosny-khatera26-02.mp3",
               "duration_sec": 1481,
               "published_date": "Fri, 20 Feb 2026 02:53:14 +0000"
@@ -7618,14 +7638,21 @@
             },
             {
               "episode_number": 3,
-              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 9)",
+              "title_ar": "03 عايز تكون من أولياء الله؟ عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/03%20-%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%83%D9%88%D9%86%20%D9%85%D9%86%20%D8%A3%D9%88%D9%84%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%D8%9F%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 243,
+              "published_date": ""
+            },
+            {
+              "episode_number": 3,
+              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 11)",
               "audio_url": "https://feeds.soundcloud.com/stream/2270790902-mustafahosny-khatera26-03.mp3",
               "duration_sec": 1157,
               "published_date": "Sat, 21 Feb 2026 15:49:54 +0000"
             },
             {
               "episode_number": 3,
-              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 10)",
+              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 12)",
               "audio_url": "https://feeds.soundcloud.com/stream/2277677270-mustafahosny-khatera26-15.mp3",
               "duration_sec": 1302,
               "published_date": "Thu, 05 Mar 2026 02:47:25 +0000"
@@ -7639,21 +7666,28 @@
             },
             {
               "episode_number": 3,
-              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 12)",
+              "title_ar": "السيئة الكبرى كسر الخاطر - خاطرة الفجر (جزء 14)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115833003/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-21%2Fa98c1a8c-6c17-544d-d75f-d54b1d3b7094.mp3",
               "duration_sec": 1157,
               "published_date": "Sat, 21 Feb 2026 03:00:01 GMT"
             },
             {
               "episode_number": 3,
-              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 13)",
+              "title_ar": "٣ صفات نفسية للشيطان - خاطرة الفجر (جزء 15)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116415683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-5%2Fe769984e-b2dd-284f-7f39-8f3efe2426ee.mp3",
               "duration_sec": 1302,
               "published_date": "Thu, 05 Mar 2026 03:03:39 GMT"
             },
             {
               "episode_number": 4,
-              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 14)",
+              "title_ar": "04 استيقاظ القلب عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/04%20-%20%D8%A7%D8%B3%D8%AA%D9%8A%D9%82%D8%A7%D8%B8%20%D8%A7%D9%84%D9%82%D9%84%D8%A8%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 256,
+              "published_date": ""
+            },
+            {
+              "episode_number": 4,
+              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 17)",
               "audio_url": "https://feeds.soundcloud.com/stream/2271065756-mustafahosny-khatera26-04.mp3",
               "duration_sec": 1327,
               "published_date": "Sun, 22 Feb 2026 02:37:49 +0000"
@@ -7667,14 +7701,21 @@
             },
             {
               "episode_number": 4,
-              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 16)",
+              "title_ar": "توبة المتقين - خاطرة الفجر (جزء 19)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115851008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-22%2Fb839f08d-fbfe-8187-d85e-c1b4438d1d30.mp3",
               "duration_sec": 1327,
               "published_date": "Sun, 22 Feb 2026 02:34:51 GMT"
             },
             {
               "episode_number": 5,
-              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 17)",
+              "title_ar": "05 استجب لنداء الله في العودة إليه عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/05%20-%20%D8%A7%D8%B3%D8%AA%D8%AC%D8%A8%20%D9%84%D9%86%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D8%A5%D9%84%D9%8A%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 251,
+              "published_date": ""
+            },
+            {
+              "episode_number": 5,
+              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 21)",
               "audio_url": "https://feeds.soundcloud.com/stream/2271581204-mustafahosny-khatera26-05.mp3",
               "duration_sec": 1330,
               "published_date": "Mon, 23 Feb 2026 02:33:18 +0000"
@@ -7688,7 +7729,14 @@
             },
             {
               "episode_number": 6,
-              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 19)",
+              "title_ar": "06 افتح قلبك للقرآن عائد الى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/06%20-%20%D8%A7%D9%81%D8%AA%D8%AD%20%D9%82%D9%84%D8%A8%D9%83%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 332,
+              "published_date": ""
+            },
+            {
+              "episode_number": 6,
+              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 24)",
               "audio_url": "https://feeds.soundcloud.com/stream/2272312667-mustafahosny-khatera26-06.mp3",
               "duration_sec": 1250,
               "published_date": "Tue, 24 Feb 2026 02:42:40 +0000"
@@ -7702,21 +7750,28 @@
             },
             {
               "episode_number": 7,
-              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 21)",
+              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 26)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117006579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-16%2F0164217c-b9f8-af74-744f-cc86f6073ded.mp3",
               "duration_sec": 1066,
               "published_date": "Mon, 16 Mar 2026 02:43:00 GMT"
             },
             {
               "episode_number": 7,
-              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 22)",
+              "title_ar": "07 توبة مالك بن دينار عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/07%20-%20%D8%AA%D9%88%D8%A8%D8%A9%20%D9%85%D8%A7%D9%84%D9%83%20%D8%A8%D9%86%20%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 252,
+              "published_date": ""
+            },
+            {
+              "episode_number": 7,
+              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 28)",
               "audio_url": "https://feeds.soundcloud.com/stream/2272935095-mustafahosny-khatera26-07.mp3",
               "duration_sec": 1313,
               "published_date": "Wed, 25 Feb 2026 02:51:36 +0000"
             },
             {
               "episode_number": 7,
-              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 23)",
+              "title_ar": "٧ خطوات في ليلة القدر - خاطرة الفجر (جزء 29)",
               "audio_url": "https://feeds.soundcloud.com/stream/2284763129-mustafahosny-khatera26-26.mp3",
               "duration_sec": 1066,
               "published_date": "Mon, 16 Mar 2026 14:50:19 +0000"
@@ -7730,14 +7785,21 @@
             },
             {
               "episode_number": 8,
-              "title_ar": "وحي الشيطان - خاطرة الفجر (جزء 25)",
+              "title_ar": "08 قصة عكرمة بن أبي جهل عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/08%20-%20%D9%82%D8%B5%D8%A9%20%D8%B9%D9%83%D8%B1%D9%85%D8%A9%20%D8%A8%D9%86%20%D8%A3%D8%A8%D9%8A%20%D8%AC%D9%87%D9%84%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 284,
+              "published_date": ""
+            },
+            {
+              "episode_number": 8,
+              "title_ar": "وحي الشيطان - خاطرة الفجر (جزء 32)",
               "audio_url": "https://feeds.soundcloud.com/stream/2273535614-mustafahosny-khatera26-08.mp3",
               "duration_sec": 1116,
               "published_date": "Thu, 26 Feb 2026 02:39:05 +0000"
             },
             {
               "episode_number": 8,
-              "title_ar": "وحي الشيطان - خاطرة الفجر (جزء 26)",
+              "title_ar": "وحي الشيطان - خاطرة الفجر (جزء 33)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116061832/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-26%2F3b64e705-4ebf-9ef2-c21d-434159062779.mp3",
               "duration_sec": 1116,
               "published_date": "Thu, 26 Feb 2026 02:39:44 GMT"
@@ -7751,7 +7813,14 @@
             },
             {
               "episode_number": 9,
-              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 28)",
+              "title_ar": "09 القبر روضة من رياض الجنة عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/09%20-%20%D8%A7%D9%84%D9%82%D8%A8%D8%B1%20%D8%B1%D9%88%D8%B6%D8%A9%20%D9%85%D9%86%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 227,
+              "published_date": ""
+            },
+            {
+              "episode_number": 9,
+              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 36)",
               "audio_url": "https://feeds.soundcloud.com/stream/2274291860-mustafahosny-khatera26-09.mp3",
               "duration_sec": 1305,
               "published_date": "Fri, 27 Feb 2026 02:44:12 +0000"
@@ -7765,7 +7834,14 @@
             },
             {
               "episode_number": 10,
-              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 30)",
+              "title_ar": "10 قصة إسلام خالد بن الوليد عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/10%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 317,
+              "published_date": ""
+            },
+            {
+              "episode_number": 10,
+              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 39)",
               "audio_url": "https://feeds.soundcloud.com/stream/2274896549-mustafahosny-khatera26-10.mp3",
               "duration_sec": 1342,
               "published_date": "Sat, 28 Feb 2026 03:01:49 +0000"
@@ -7779,7 +7855,14 @@
             },
             {
               "episode_number": 11,
-              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 32)",
+              "title_ar": "11 قصة توبة هبار بن الأسود عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/11%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D9%87%D8%A8%D8%A7%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 271,
+              "published_date": ""
+            },
+            {
+              "episode_number": 11,
+              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 42)",
               "audio_url": "https://feeds.soundcloud.com/stream/2275370894-mustafahosny-khatera26-11.mp3",
               "duration_sec": 1085,
               "published_date": "Sun, 01 Mar 2026 02:41:25 +0000"
@@ -7800,7 +7883,14 @@
             },
             {
               "episode_number": 12,
-              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 35)",
+              "title_ar": "12 قصة عبد الرحمن القس عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/12%20-%20%20%D9%82%D8%B5%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%B3%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 281,
+              "published_date": ""
+            },
+            {
+              "episode_number": 12,
+              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 46)",
               "audio_url": "https://feeds.soundcloud.com/stream/2275855781-mustafahosny-khatera26-12.mp3",
               "duration_sec": 1082,
               "published_date": "Mon, 02 Mar 2026 02:49:03 +0000"
@@ -7821,7 +7911,14 @@
             },
             {
               "episode_number": 13,
-              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 38)",
+              "title_ar": "13 ارجع إلى ربك عائد الى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/13%20-%20%D8%A7%D8%B1%D8%AC%D8%B9%20%D8%A5%D9%84%D9%89%20%D8%B1%D8%A8%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 273,
+              "published_date": ""
+            },
+            {
+              "episode_number": 13,
+              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 50)",
               "audio_url": "https://feeds.soundcloud.com/stream/2276550695-mustafahosny-khatera26-13.mp3",
               "duration_sec": 1166,
               "published_date": "Tue, 03 Mar 2026 02:50:16 +0000"
@@ -7849,7 +7946,14 @@
             },
             {
               "episode_number": 14,
-              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 42)",
+              "title_ar": "14 من ترك شيئًا لله عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/14%20-%20%D9%85%D9%86%20%D8%AA%D8%B1%D9%83%20%D8%B4%D9%8A%D8%A6%D9%8B%D8%A7%20%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 247,
+              "published_date": ""
+            },
+            {
+              "episode_number": 14,
+              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 55)",
               "audio_url": "https://feeds.soundcloud.com/stream/2277147647-mustafahosny-khatera26-14.mp3",
               "duration_sec": 1233,
               "published_date": "Wed, 04 Mar 2026 03:34:29 +0000"
@@ -7870,6 +7974,13 @@
             },
             {
               "episode_number": 15,
+              "title_ar": "15 الحكم على الغير عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/15%20-%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 240,
+              "published_date": ""
+            },
+            {
+              "episode_number": 15,
               "title_ar": "الدرس 15 شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2015%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 856,
@@ -7877,7 +7988,14 @@
             },
             {
               "episode_number": 16,
-              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 46)",
+              "title_ar": "16 لا تجعل الدنيا تتملكك عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/16%20-%20%D9%84%D8%A7%20%D8%AA%D8%AC%D8%B9%D9%84%20%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7%20%D8%AA%D8%AA%D9%85%D9%84%D9%83%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 242,
+              "published_date": ""
+            },
+            {
+              "episode_number": 16,
+              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 61)",
               "audio_url": "https://feeds.soundcloud.com/stream/2278449767-mustafahosny-khatera26-16.mp3",
               "duration_sec": 1007,
               "published_date": "Fri, 06 Mar 2026 02:35:50 +0000"
@@ -7898,7 +8016,14 @@
             },
             {
               "episode_number": 17,
-              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 49)",
+              "title_ar": "17 قصة بشر الحافي عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/17%20-%20%D9%82%D8%B5%D8%A9%20%D8%A8%D8%B4%D8%B1%20%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D9%8A%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 239,
+              "published_date": ""
+            },
+            {
+              "episode_number": 17,
+              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 65)",
               "audio_url": "https://feeds.soundcloud.com/stream/2279082077-mustafahosny-khatera26-17.mp3",
               "duration_sec": 1280,
               "published_date": "Sat, 07 Mar 2026 02:54:39 +0000"
@@ -7919,7 +8044,14 @@
             },
             {
               "episode_number": 18,
-              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 52)",
+              "title_ar": "18 قصة توبة أبو محجن الثقفي عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/18%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%A3%D8%A8%D9%88%20%D9%85%D8%AD%D8%AC%D9%86%20%D8%A7%D9%84%D8%AB%D9%82%D9%81%D9%8A%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 279,
+              "published_date": ""
+            },
+            {
+              "episode_number": 18,
+              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 69)",
               "audio_url": "https://feeds.soundcloud.com/stream/2279547332-mustafahosny-khatera26-18.mp3",
               "duration_sec": 1010,
               "published_date": "Sun, 08 Mar 2026 02:39:51 +0000"
@@ -7940,7 +8072,14 @@
             },
             {
               "episode_number": 19,
-              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 55)",
+              "title_ar": "19 إن الله يقبل توبة عباده عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/19%20-%20%D8%A5%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20%D9%8A%D9%82%D8%A8%D9%84%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%B9%D8%A8%D8%A7%D8%AF%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 258,
+              "published_date": ""
+            },
+            {
+              "episode_number": 19,
+              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 73)",
               "audio_url": "https://feeds.soundcloud.com/stream/2280006572-mustafahosny-khatera26-19.mp3",
               "duration_sec": 1136,
               "published_date": "Mon, 09 Mar 2026 02:24:44 +0000"
@@ -7961,7 +8100,14 @@
             },
             {
               "episode_number": 20,
-              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 58)",
+              "title_ar": "20 قصة إسلام عمرو بن الجموح عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/20%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D9%88%D8%AD%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 247,
+              "published_date": ""
+            },
+            {
+              "episode_number": 20,
+              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 77)",
               "audio_url": "https://feeds.soundcloud.com/stream/2280745376-mustafahosny-khatera26-20.mp3",
               "duration_sec": 1162,
               "published_date": "Tue, 10 Mar 2026 03:01:58 +0000"
@@ -7989,7 +8135,14 @@
             },
             {
               "episode_number": 21,
-              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 62)",
+              "title_ar": "21 قصة توبة دينار العيار عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/21%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%B1%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 265,
+              "published_date": ""
+            },
+            {
+              "episode_number": 21,
+              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 82)",
               "audio_url": "https://feeds.soundcloud.com/stream/2281577990-mustafahosny-khatera26-21.mp3",
               "duration_sec": 1322,
               "published_date": "Wed, 11 Mar 2026 02:40:31 +0000"
@@ -8003,7 +8156,14 @@
             },
             {
               "episode_number": 22,
-              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 64)",
+              "title_ar": "22 قصة إسلام أم سيدنا أبو هريرة عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/22%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%A3%D9%85%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%A3%D8%A8%D9%88%20%D9%87%D8%B1%D9%8A%D8%B1%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 209,
+              "published_date": ""
+            },
+            {
+              "episode_number": 22,
+              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 85)",
               "audio_url": "https://feeds.soundcloud.com/stream/2282288852-mustafahosny-khatera26-22.mp3",
               "duration_sec": 1109,
               "published_date": "Thu, 12 Mar 2026 12:05:19 +0000"
@@ -8024,10 +8184,17 @@
             },
             {
               "episode_number": 23,
-              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 67)",
+              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 88)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283120728-mustafahosny-khatera26-23.mp3",
               "duration_sec": 1157,
               "published_date": "Fri, 13 Mar 2026 14:48:11 +0000"
+            },
+            {
+              "episode_number": 23,
+              "title_ar": "23 بر الوالدين عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/23%20-%20%D8%A8%D8%B1%20%D8%A7%D9%84%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 295,
+              "published_date": ""
             },
             {
               "episode_number": 23,
@@ -8045,10 +8212,17 @@
             },
             {
               "episode_number": 24,
-              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 70)",
+              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 92)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283715100-mustafahosny-khatera26-24.mp3",
               "duration_sec": 1318,
               "published_date": "Sat, 14 Mar 2026 14:50:11 +0000"
+            },
+            {
+              "episode_number": 24,
+              "title_ar": "24 قصة توبة سيدنا عبد الله الذي أدمن شرب الخمر عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/24%20-%20%D9%82%D8%B5%D8%A9%20%D8%AA%D9%88%D8%A8%D8%A9%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%AF%D9%85%D9%86%20%D8%B4%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 214,
+              "published_date": ""
             },
             {
               "episode_number": 24,
@@ -8066,10 +8240,17 @@
             },
             {
               "episode_number": 25,
-              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 73)",
+              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 96)",
               "audio_url": "https://feeds.soundcloud.com/stream/2283987848-mustafahosny-khatera26-25.mp3",
               "duration_sec": 335,
               "published_date": "Sun, 15 Mar 2026 02:38:03 +0000"
+            },
+            {
+              "episode_number": 25,
+              "title_ar": "25 إن الحسنات يذهبن السيئات عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/25%20-%20%D8%A5%D9%86%20%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D8%A7%D8%AA%20%D9%8A%D8%B0%D9%87%D8%A8%D9%86%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A6%D8%A7%D8%AA%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 246,
+              "published_date": ""
             },
             {
               "episode_number": 25,
@@ -8083,6 +8264,13 @@
               "title_ar": "الدرس 25 شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2025%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 536,
+              "published_date": ""
+            },
+            {
+              "episode_number": 26,
+              "title_ar": "26 إن أكرمكم عند الله أتقاكم عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/26%20-%20%D8%A5%D9%86%20%D8%A3%D9%83%D8%B1%D9%85%D9%83%D9%85%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D8%AA%D9%82%D8%A7%D9%83%D9%85%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 224,
               "published_date": ""
             },
             {
@@ -8101,21 +8289,28 @@
             },
             {
               "episode_number": 27,
-              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 78)",
+              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 103)",
               "audio_url": "https://feeds.soundcloud.com/stream/2285429549-mustafahosny-khatera26-27.mp3",
               "duration_sec": 549,
               "published_date": "Tue, 17 Mar 2026 12:57:35 +0000"
             },
             {
               "episode_number": 27,
-              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 79)",
+              "title_ar": "27 لا تحكم على أحد بالهلاك عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/27%20-%20%D9%84%D8%A7%20%D8%AA%D8%AD%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A3%D8%AD%D8%AF%20%D8%A8%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%83%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 208,
+              "published_date": ""
+            },
+            {
+              "episode_number": 27,
+              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 105)",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/101688024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F4109c6f3-e07d-f8ce-b5cd-43f2f4886202.mp3",
               "duration_sec": 930,
               "published_date": "Thu, 27 Mar 2025 02:00:00 GMT"
             },
             {
               "episode_number": 27,
-              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 80)",
+              "title_ar": "A5fa - لماذا أخفى الله ليلة القدر (جزء 106)",
               "audio_url": "https://anchor.fm/s/101df0c58/podcast/play/101682659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F7778487a-5c66-a05a-176e-1a5b87193f7d.mp3",
               "duration_sec": 930,
               "published_date": "Thu, 27 Feb 2025 02:00:00 GMT"
@@ -8129,10 +8324,17 @@
             },
             {
               "episode_number": 28,
-              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 82)",
+              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 108)",
               "audio_url": "https://feeds.soundcloud.com/stream/2286416051-mustafahosny-khatera26-28.mp3",
               "duration_sec": 307,
               "published_date": "Thu, 19 Mar 2026 01:19:55 +0000"
+            },
+            {
+              "episode_number": 28,
+              "title_ar": "28 قصة إسلام قاتل سيدنا حمزة عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/28%20-%20%D9%82%D8%B5%D8%A9%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D9%82%D8%A7%D8%AA%D9%84%20%D8%B3%D9%8A%D8%AF%D9%86%D8%A7%20%D8%AD%D9%85%D8%B2%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 257,
+              "published_date": ""
             },
             {
               "episode_number": 28,
@@ -8150,10 +8352,17 @@
             },
             {
               "episode_number": 29,
-              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 85)",
+              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 112)",
               "audio_url": "https://feeds.soundcloud.com/stream/2286435755-mustafahosny-khatera26-29.mp3",
               "duration_sec": 890,
               "published_date": "Thu, 19 Mar 2026 02:29:21 +0000"
+            },
+            {
+              "episode_number": 29,
+              "title_ar": "29 اليأس من رحمة الله عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/29%20-%20%D8%A7%D9%84%D9%8A%D8%A3%D8%B3%20%D9%85%D9%86%20%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 224,
+              "published_date": ""
             },
             {
               "episode_number": 29,
@@ -8171,10 +8380,17 @@
             },
             {
               "episode_number": 30,
-              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 88)",
+              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 116)",
               "audio_url": "https://feeds.soundcloud.com/stream/2287156112-mustafahosny-khatera26-30.mp3",
               "duration_sec": 1191,
               "published_date": "Fri, 20 Mar 2026 00:25:37 +0000"
+            },
+            {
+              "episode_number": 30,
+              "title_ar": "30 رحمة ربنا عائد إلى الله",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/30%20-%20%D8%B1%D8%AD%D9%85%D8%A9%20%D8%B1%D8%A8%D9%86%D8%A7%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87.mp3",
+              "duration_sec": 280,
+              "published_date": ""
             },
             {
               "episode_number": 30,
@@ -8443,266 +8659,273 @@
               "published_date": "Thu, 29 Oct 2026 17:00:59 +0000"
             },
             {
-              "episode_number": 127,
-              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 127)",
+              "episode_number": 156,
+              "title_ar": "00 تتر “عائد إلى الله“ رمضان 2016",
+              "audio_url": "https://archive.org/download/Mostafa.hosny/00%20%D8%AA%D8%AA%D8%B1%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%E2%80%9C%D8%B9%D8%A7%D8%A6%D8%AF%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%E2%80%9C%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A%20-%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202016.mp3",
+              "duration_sec": 42,
+              "published_date": ""
+            },
+            {
+              "episode_number": 157,
+              "title_ar": "هذا الشخص لا إيمان له - خاطرة الفجر (جزء 157)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115895764/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-23%2F078494ef-8d97-bed7-a60f-1cc9b7aa4104.mp3",
               "duration_sec": 1330,
               "published_date": "Mon, 23 Feb 2026 02:32:34 GMT"
             },
             {
-              "episode_number": 128,
-              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 128)",
+              "episode_number": 158,
+              "title_ar": "قاعدة مريحة في التعامل مع الله - خاطرة الفجر (جزء 158)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116561230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2F0ca92295-64cd-77a0-2081-c6e0dbc24994.mp3",
               "duration_sec": 1010,
               "published_date": "Sun, 08 Mar 2026 02:37:37 GMT"
             },
             {
-              "episode_number": 129,
-              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 129)",
+              "episode_number": 159,
+              "title_ar": "كيف ترد مظالم العباد - خاطرة الفجر (جزء 159)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117148032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2F13deca84-ef86-15e7-8cc1-7383ebb756e2.mp3",
               "duration_sec": 307,
               "published_date": "Wed, 18 Mar 2026 03:00:00 GMT"
             },
             {
-              "episode_number": 130,
-              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 130)",
+              "episode_number": 160,
+              "title_ar": "صاحب الدين يتبرأ من هذه الصفة - خاطرة الفجر (جزء 160)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116202488/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2F19ce5506-bc45-1e5a-3c3c-83c62a2f5157.mp3",
               "duration_sec": 1085,
               "published_date": "Sun, 01 Mar 2026 02:42:24 GMT"
             },
             {
-              "episode_number": 131,
+              "episode_number": 161,
               "title_ar": "ما الذي يعين الإنسان على الصبر - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2193592651-mustafahosny-live127.mp3",
               "duration_sec": 1939,
               "published_date": "Sun, 19 Oct 2025 07:29:34 +0000"
             },
             {
-              "episode_number": 132,
+              "episode_number": 162,
               "title_ar": "كيف أتخلص من الغيبة؟ - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2199226931-mustafahosny-live128.mp3",
               "duration_sec": 1975,
               "published_date": "Sun, 26 Oct 2025 13:58:14 +0000"
             },
             {
-              "episode_number": 133,
+              "episode_number": 163,
               "title_ar": "معصيتي.. أضعها بين يدي أستاذي - لايف السبت",
               "audio_url": "https://feeds.soundcloud.com/stream/2204261035-mustafahosny-live129.mp3",
               "duration_sec": 1723,
               "published_date": "Sat, 01 Nov 2025 20:45:09 +0000"
             },
             {
-              "episode_number": 134,
-              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 134)",
+              "episode_number": 164,
+              "title_ar": "ليلة السكينة وجبر القلوب - خاطرة الفجر (جزء 164)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117059289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-17%2F27b51caf-f024-c00f-0d5f-e37f6c3c9452.mp3",
               "duration_sec": 549,
               "published_date": "Tue, 17 Mar 2026 03:00:01 GMT"
             },
             {
-              "episode_number": 135,
-              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 135)",
+              "episode_number": 165,
+              "title_ar": "‏علامة ‏إذا وجدتها في الشيخ فاتخذه قدوة - خاطرة الفجر (جزء 165)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116605030/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-9%2F31716c0a-0fc8-bf5c-3686-9abcea7d9bd0.mp3",
               "duration_sec": 1136,
               "published_date": "Mon, 09 Mar 2026 02:23:58 GMT"
             },
             {
-              "episode_number": 136,
-              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 136)",
+              "episode_number": 166,
+              "title_ar": "اوعى تشيل ذنب حد - خاطرة الفجر (جزء 166)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116806723/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-12%2F368b88da-73a3-179a-efb6-ab6cfcc39c3f.mp3",
               "duration_sec": 1109,
               "published_date": "Thu, 12 Mar 2026 12:07:03 GMT"
             },
             {
-              "episode_number": 137,
-              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 137)",
+              "episode_number": 167,
+              "title_ar": "النبي ﷺ أولى بك من نفسك - خاطرة الفجر (جزء 167)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116911758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-14%2F503eebad-6bce-9ba6-d6aa-e5d4ef8eae4c.mp3",
               "duration_sec": 1318,
               "published_date": "Sat, 14 Mar 2026 02:40:00 GMT"
             },
             {
-              "episode_number": 138,
-              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 138)",
+              "episode_number": 168,
+              "title_ar": "‏تعلم الفضفضة مع ربنا - خاطرة الفجر (جزء 168)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116523335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-7%2F54ee4eb5-c605-efde-1902-dc2d33513fd6.mp3",
               "duration_sec": 1280,
               "published_date": "Sat, 07 Mar 2026 02:53:49 GMT"
             },
             {
-              "episode_number": 139,
-              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 139)",
+              "episode_number": 169,
+              "title_ar": "سُنة عظيمة مَنسية - خاطرة الفجر (جزء 169)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116360870/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-4%2F57a47ad0-a469-e738-f71c-b91c7208a55b.mp3",
               "duration_sec": 1233,
               "published_date": "Wed, 04 Mar 2026 03:34:15 GMT"
             },
             {
-              "episode_number": 140,
-              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 140)",
+              "episode_number": 170,
+              "title_ar": "عبادة بسيطة لكن أجرها كبير في العشر الأواخر من رمضان - خاطرة الفجر (جزء 170)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116667681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F57e9c1de-a60a-0670-ae3a-6f15f3507ed4.mp3",
               "duration_sec": 1162,
               "published_date": "Tue, 10 Mar 2026 03:01:27 GMT"
             },
             {
-              "episode_number": 141,
-              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 141)",
+              "episode_number": 171,
+              "title_ar": "هل انت مطمئن لربنا - خاطرة الفجر (جزء 171)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116251220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2F61421a26-fa3d-0f42-bfaf-fe59b8f4128e.mp3",
               "duration_sec": 1081,
               "published_date": "Mon, 02 Mar 2026 03:47:54 GMT"
             },
             {
-              "episode_number": 142,
-              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 142)",
+              "episode_number": 172,
+              "title_ar": "أكبر سرقة تحصل معك - خاطرة الفجر (جزء 172)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/115953093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-24%2F63f225ed-1bc3-8765-c552-ddc94a4325f4.mp3",
               "duration_sec": 1250,
               "published_date": "Tue, 24 Feb 2026 02:40:34 GMT"
             },
             {
-              "episode_number": 143,
-              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 143)",
+              "episode_number": 173,
+              "title_ar": "ليه دينه مش غالي عليه - خاطرة الفجر (جزء 173)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116117821/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-27%2F6d2cf054-7732-d4ad-7d4e-9eb2e3ee0b94.mp3",
               "duration_sec": 1305,
               "published_date": "Fri, 27 Feb 2026 03:00:00 GMT"
             },
             {
-              "episode_number": 144,
-              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 144)",
+              "episode_number": 174,
+              "title_ar": "من أجمل مواساة القرآن - خاطرة الفجر (جزء 174)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116305608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-3%2F7129fb52-9ef5-ff51-fdf6-2dc1c44db1a6.mp3",
               "duration_sec": 1166,
               "published_date": "Tue, 03 Mar 2026 02:51:12 GMT"
             },
             {
-              "episode_number": 145,
+              "episode_number": 175,
               "title_ar": "تكبيرات العيد",
               "audio_url": "https://anchor.fm/s/f7809880/podcast/play/87900828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-11%2F85d50e55-9122-7d2c-7672-b286dce0562c.mp3",
               "duration_sec": 3364,
               "published_date": "Tue, 11 Jun 2024 19:24:44 GMT"
             },
             {
-              "episode_number": 146,
-              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 146)",
+              "episode_number": 176,
+              "title_ar": "بماذا ندعو فيما تبقى من رمضان - خاطرة الفجر (جزء 176)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116936020/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-15%2F97b1f7e3-de06-18d3-3e66-67777f5d7afb.mp3",
               "duration_sec": 335,
               "published_date": "Sun, 15 Mar 2026 02:38:53 GMT"
             },
             {
-              "episode_number": 147,
-              "title_ar": "محاضرة 147 — خواطر إيمانية وتربوية",
+              "episode_number": 177,
+              "title_ar": "محاضرة 177 — خواطر إيمانية وتربوية",
               "audio_url": "https://archive.org/download/Quran-MustafaHosny.mp3/Quran-MustafaHosny.mp3",
               "duration_sec": 166,
               "published_date": ""
             },
             {
-              "episode_number": 148,
-              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 148)",
+              "episode_number": 178,
+              "title_ar": "‏سنن وآداب عيد الفطر.. قضي العيد على سنة النبي ﷺ - خاطرة الفجر (جزء 178)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117204813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2Fa6ccd222-02f3-8c73-03a7-69cd9d8e1052.mp3",
               "duration_sec": 1191,
               "published_date": "Fri, 20 Mar 2026 00:25:15 GMT"
             },
             {
-              "episode_number": 149,
-              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 149)",
+              "episode_number": 179,
+              "title_ar": "من رفيقك يوم القيامة - خاطرة الفجر (جزء 179)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116469817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2Fbac06a02-ad5a-7e9a-2c4d-899ad60fb324.mp3",
               "duration_sec": 1007,
               "published_date": "Fri, 06 Mar 2026 02:31:14 GMT"
             },
             {
-              "episode_number": 150,
-              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 150)",
+              "episode_number": 180,
+              "title_ar": "صفة تصعب معها العِشرة - خاطرة الفجر (جزء 180)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116167533/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-28%2Fc202cd7b-0913-06e1-70b6-f6d041e6ec59.mp3",
               "duration_sec": 1342,
               "published_date": "Sat, 28 Feb 2026 02:59:48 GMT"
             },
             {
-              "episode_number": 151,
-              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 151)",
+              "episode_number": 181,
+              "title_ar": "كيف تقهر الوسواس - خاطرة الفجر (جزء 181)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/117150178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2Fd799eaff-29f9-8b5e-9126-abf3b87741f6.mp3",
               "duration_sec": 890,
               "published_date": "Thu, 19 Mar 2026 02:29:41 GMT"
             },
             {
-              "episode_number": 152,
-              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 152)",
+              "episode_number": 182,
+              "title_ar": "اتغير قبل فوات الأوان - خاطرة الفجر (جزء 182)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116007683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2Fe9d0e260-fa45-dbd4-eed3-f528917c32ed.mp3",
               "duration_sec": 1313,
               "published_date": "Wed, 25 Feb 2026 02:51:20 GMT"
             },
             {
-              "episode_number": 153,
-              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 153)",
+              "episode_number": 183,
+              "title_ar": "مفيش حاجة بتغيب عن ربنا - خاطرة الفجر (جزء 183)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116868654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2Feec75a1e-30e0-9730-5d90-4d800a855f82.mp3",
               "duration_sec": 1157,
               "published_date": "Fri, 13 Mar 2026 02:45:00 GMT"
             },
             {
-              "episode_number": 154,
-              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 154)",
+              "episode_number": 184,
+              "title_ar": "ليه بقينا قلقانين معظم الوقت؟ - خاطرة الفجر - - عمرو مهران (جزء 184)",
               "audio_url": "https://anchor.fm/s/10f3e22e4/podcast/play/116729586/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-11%2Ff0a2ace8-f71c-d6c6-ec43-790175ef6ad2.mp3",
               "duration_sec": 1322,
               "published_date": "Wed, 11 Mar 2026 02:41:14 GMT"
             },
             {
-              "episode_number": 155,
+              "episode_number": 185,
               "title_ar": "الدرس الأول شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 616,
               "published_date": ""
             },
             {
-              "episode_number": 156,
+              "episode_number": 186,
               "title_ar": "الدرس التاسع شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 1059,
               "published_date": ""
             },
             {
-              "episode_number": 157,
+              "episode_number": 187,
               "title_ar": "الدرس الثالث شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 866,
               "published_date": ""
             },
             {
-              "episode_number": 158,
+              "episode_number": 188,
               "title_ar": "الدرس الثامن شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 950,
               "published_date": ""
             },
             {
-              "episode_number": 159,
+              "episode_number": 189,
               "title_ar": "الدرس الثاني شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 845,
               "published_date": ""
             },
             {
-              "episode_number": 160,
+              "episode_number": 190,
               "title_ar": "الدرس الخامس شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 1055,
               "published_date": ""
             },
             {
-              "episode_number": 161,
+              "episode_number": 191,
               "title_ar": "الدرس الرابع شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 760,
               "published_date": ""
             },
             {
-              "episode_number": 162,
+              "episode_number": 192,
               "title_ar": "الدرس السابع شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 812,
               "published_date": ""
             },
             {
-              "episode_number": 163,
+              "episode_number": 193,
               "title_ar": "الدرس السادس شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 1142,
               "published_date": ""
             },
             {
-              "episode_number": 164,
+              "episode_number": 194,
               "title_ar": "الدرس العاشر شرح كتاب العقيدة الطحاوية",
               "audio_url": "https://archive.org/download/islami-567_202506/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%20-%20%D8%B4%D8%B1%D8%AD%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%AD%D8%B3%D9%86%D9%8A.mp3",
               "duration_sec": 1010,
@@ -8712,8 +8935,9 @@
         },
         {
           "id": "konoz",
-          "title_ar": "كنوز",
-          "title_en": "Konoz",
+          "title_ar": "كنوز (2019)",
+          "title_en": "Konoz (2019)",
+          "year": "2019",
           "description_ar": "استخراج للكنوز الإيمانية والأخلاقية المخفية في العبادات البسيطة والأعمال اليومية.\nتفتح عينيك على أبواب عظيمة للأجر والبركة قد يغفل عنها الكثيرون.",
           "episode_count": 45,
           "episodes": [
@@ -9036,8 +9260,9 @@
         },
         {
           "id": "nufoos",
-          "title_ar": "نفوس",
-          "title_en": "Nufoos",
+          "title_ar": "نفوس (2025)",
+          "title_en": "Nufoos (2025)",
+          "year": "2025",
           "description_ar": "غوص في أعماق النفس البشرية لفهم دوافعها ومخاوفها وكيفية تزكيتها والارتقاء بها.\nتقدم أدوات عملية للتخلص من التعلق والقلق والوصول إلى النفس المطمئنة.",
           "episode_count": 31,
           "episodes": [
@@ -9262,8 +9487,9 @@
         },
         {
           "id": "fann_al_hayah",
-          "title_ar": "فن الحياة",
-          "title_en": "Art of Life",
+          "title_ar": "فن الحياة (2016)",
+          "title_en": "Art of Life (2016)",
+          "year": "2016",
           "description_ar": "مهارات وفنون التعامل الراقي مع النفس والناس وضغوط الحياة من منظور إيماني وتربوي.\nتمنحك قواعد عملية للسعادة الأسرية والنجاح المهني والسلام الداخلي.",
           "episode_count": 31,
           "episodes": [
@@ -9488,8 +9714,9 @@
         },
         {
           "id": "baseer",
-          "title_ar": "بصير",
-          "title_en": "Baseer",
+          "title_ar": "بصير (2024)",
+          "title_en": "Baseer (2024)",
+          "year": "2024",
           "description_ar": "تنمية البصيرة الإيمانية والوعي بالذات لفهم حقيقة الدنيا والتمييز بين الحق والباطل.\nتساعدك على رؤية ما وراء الأحداث واتخاذ قرارات حياتية أكثر حكمة واتزاناً.",
           "episode_count": 30,
           "episodes": [
@@ -9707,8 +9934,9 @@
         },
         {
           "id": "sehr_al_dunya",
-          "title_ar": "سحر الدنيا",
-          "title_en": "Magic of the World",
+          "title_ar": "سحر الدنيا (2012)",
+          "title_en": "Magic of the World (2012)",
+          "year": "2012",
           "description_ar": "كشف لحقيقة فتنة الدنيا وزينتها وكيف يعيش المؤمن فيها دون أن تسرق قلبه أو تُنسيه الآخرة.\nترسم توازناً عملياً بين السعي والنجاح في الدنيا والحفاظ على سلامة القلب.",
           "episode_count": 27,
           "episodes": [
@@ -9913,8 +10141,9 @@
       "series": [
         {
           "id": "uhibbuka_rabbi",
-          "title_ar": "أحبك ربي",
-          "title_en": "I Love You My Lord",
+          "title_ar": "أحبك ربي (2007)",
+          "title_en": "I Love You My Lord (2007)",
+          "year": "2007",
           "description_ar": "مناجاة وتأمل في نعم الله التي تحيط بنا من كل جانب لتعميق محبة الله في القلب.\nتحول العلاقة مع الله من مجرد تكاليف إلى حب وشوق وإقبال.",
           "episode_count": 28,
           "episodes": [
